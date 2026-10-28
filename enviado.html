@@ -1,54 +1,39 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mensagem enviada</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Arvo:ital@0;1&family=Open+Sans:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="imagens/mario-ferreira.jpg" type="image/jpg">
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="2; url=index.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acervo Mário Ferreira dos Santos</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 2rem;
+    }
+    .redirect-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+      max-width: 540px;
+      box-shadow: var(--shadow-md);
+    }
+  </style>
 </head>
-<style>
-html, body{
-    position: relative;
-    margin: 0;
-    padding: 0;
-    border: 0;
-    font-size: 18px;
-    height: 100vh;
-    background-color: rgb(248, 247, 247);
-    overflow-X: hidden;
-    min-width: 300px;
-    box-sizing: 0;
-    text-align: center;
-}
-:root {
-    --fonte-de-titulo: 'Arvo', serif;
-    --font-de-artigos: 'Open Sans', sans-serif;
-}
-h2{
-    max-width: 700px;
-    margin: 2rem auto;
-    font-family: var(--fonte-de-titulo);
-    line-height: 2.5rem;
-    font-size: 2.5rem;
-    color: #424241;
-}
-p, a{
-    font-family: var(--font-de-artigos);
-    font-size: 1.2rem;
-    margin-top: 1rem;
-    color:goldenrod;
-    font-weight: bold;
-}
-</style>
 <body>
-     <div style="position: absolute; width: 90%; top: 50%; left: 50%; transform: translate(-50%, -50%);">
-       <h2>Cadastro efetuado com sucesso!</h2>
-       <p><a href="https://acervomarioferreira.com.br/">VOLTAR</a></p>
-     </div>
+  <div class="redirect-card">
+    <h1 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-primary);">
+      Acervo Mário Ferreira dos Santos
+    </h1>
+    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+      Redirecionando para o portal principal...
+    </p>
+    <a href="index.html" class="btn btn-primary">Acessar Portal Agora</a>
+  </div>
 </body>
 </html>

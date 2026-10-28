@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tese-vargas-pucsp-2015",
+    "titulo": "Contribuições filosóficas de Mário Ferreira dos Santos à metodologia da pesquisa sobre religião",
+    "autor": "Carlos Eduardo de Carvalho Vargas",
+    "ano": 2015,
+    "tipo": "Artigo em Periódico Científico",
+    "instituicao": "Pontifícia Universidade Católica de São Paulo (PUC-SP)",
+    "publicacao": "Revista NURES (Núcleo de Estudos de Religião e Sociedade), n. 30",
+    "resumo": "Examina as bases epistemológicas da Filosofia Concreta, da Mathesis Megiste e da noção de tímese parabólica formulada por Mário Ferreira dos Santos, demonstrando sua aplicabilidade ao estudo rigoroso do fenômeno religioso sem reducionismos sociologizantes.",
+    "palavras_chave": ["Filosofia Concreta", "Mathesis Megiste", "Religião", "Tímese Parabólica", "Epistemologia"],
+    "link": "https://revistas.pucsp.br/index.php/nures/article/view/24911"
+  },
+  {
+    "id": "dissertacao-basso-mackenzie-2021",
+    "titulo": "O pensamento educacional de Mário Ferreira dos Santos: filosofia concreta e formação integral do ser",
+    "autor": "Daniel Alessandro Alves Basso",
+    "ano": 2021,
+    "tipo": "Dissertação de Mestrado",
+    "instituicao": "Universidade Presbiteriana Mackenzie",
+    "publicacao": "Programa de Pós-Graduação em Educação, Arte e História da Cultura",
+    "resumo": "Investiga a proposta pedagógica implícita e explícita na vasta obra de Mário Ferreira dos Santos. Analisa a crítica do filósofo à massificação educacional moderna e sua defesa do autodidatismo e da formação integral do ser humano sob a ótica da Filosofia Concreta.",
+    "palavras_chave": ["Educação", "Filosofia Concreta", "Autodidatismo", "Formação Integral", "Pedagogia"],
+    "link": "https://dspace.mackenzie.br/handle/10899/29676"
+  },
+  {
+    "id": "dissertacao-matese-ufpb-2018",
+    "titulo": "A via simbólica na fundamentação da matese de Mário Ferreira dos Santos",
+    "autor": "Marcus Vinicius Ramos",
+    "ano": 2018,
+    "tipo": "Dissertação de Mestrado",
+    "instituicao": "Universidade Federal da Paraíba (UFPB)",
+    "publicacao": "Programa de Pós-Graduação em Filosofia",
+    "resumo": "Analisa o Tratado de Simbólica e a fundamentação da Mathesis Megiste na tradição platônico-pitagórica, examinando a passagem da dialética dos conceitos para a contemplação das estruturas numéricas e arquetípicas da realidade.",
+    "palavras_chave": ["Mathesis Megiste", "Simbólica", "Pitagorismo", "Metafísica", "Platonismo"],
+    "link": "https://repositorio.ufpb.br"
+  },
+  {
+    "id": "dissertacao-dialetica-ufsc-2014",
+    "titulo": "A dialéctica-ontológica de Mário Ferreira dos Santos",
+    "autor": "Rodrigo de Jesus Santos",
+    "ano": 2014,
+    "tipo": "Dissertação de Mestrado",
+    "instituicao": "Universidade Federal de Santa Catarina (UFSC)",
+    "publicacao": "Departamento de Filosofia",
+    "resumo": "Investigação sistemática do método decadentílico e pentadialético exposto em Métodos Lógicos e Dialéticos e Filosofia Concreta, examinando como Mário articula a intuição intelectual com a demonstração geométrica apodítica.",
+    "palavras_chave": ["Decadialética", "Ontologia", "Filosofia Positiva", "Lógica", "Dialética Concreta"],
+    "link": "https://repositorio.ufsc.br"
+  },
+  {
+    "id": "ensaio-olavo-dicta-2009",
+    "titulo": "Mário Ferreira dos Santos e o Nosso Futuro",
+    "autor": "Olavo de Carvalho",
+    "ano": 2009,
+    "tipo": "Ensaio Filosófico e Crítica",
+    "instituicao": "Revista Dicta & Contradicta",
+    "publicacao": "Edição nº 3, junho de 2009",
+    "resumo": "Ensaio seminal que resgata a grandeza e a singularidade monumental da obra de Mário Ferreira dos Santos no panorama intelectual brasileiro e universal. Analisa as três etapas da produção do filósofo: a divulgação ensaística, a fundação da Filosofia Concreta apodítica e o salto metafísico final rumo à Mathesis Megiste e à teologia racional.",
+    "palavras_chave": ["Filosofia Brasileira", "Filosofia Concreta", "Mathesis Megiste", "Enciclopédia", "Fortuna Crítica"],
+    "link": "mario-ferreira-dos-santos-e-o-nosso-futuro/index.html"
+  }
+]

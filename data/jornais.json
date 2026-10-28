@@ -1,0 +1,38 @@
+[
+  {
+    "id": "jornal-folha-1954",
+    "titulo": "O Pensamento Filosófico e o Destino Humano",
+    "periodico": "Folha da Manhã (atual Folha de S.Paulo)",
+    "data": "1954-08-15",
+    "autor": "Mário Ferreira dos Santos",
+    "descricao": "Artigo dominical discutindo o papel do filósofo independente em épocas de crise civilizacional e a decadência das ideologias mecanicistas frente à espiritualidade clássica.",
+    "topicos": ["Crise da Cultura", "Filosofia e Vida", "Espiritualismo"]
+  },
+  {
+    "id": "jornal-diario-noticias-1958",
+    "titulo": "Crítica à Dialética Materialista e aos Dogmas Soviéticos",
+    "periodico": "Diário de Notícias",
+    "data": "1958-11-03",
+    "autor": "Mário Ferreira dos Santos",
+    "descricao": "Síntese dos argumentos de 'Análise Dialética do Marxismo', demonstrando as contradições intrínsecas da dialética hegeliana transposta mecanicamente à matéria por Marx e Engels.",
+    "topicos": ["Marxismo", "Dialética Concreta", "Crítica Filosófica"]
+  },
+  {
+    "id": "debate-caio-prado-1952",
+    "titulo": "O Famoso Debate com Caio Prado Júnior no Centro Anarquista",
+    "periodico": "Registros Históricos e Testemunhos Orais",
+    "data": "1952-05-20",
+    "autor": "Crônica Histórica",
+    "descricao": "O memorável encontro e debate público onde Mário Ferreira dos Santos redarguiu de improviso o principal teórico comunista brasileiro da época, demonstrando domínio incomparável sobre os próprios textos de Marx e Proudhon.",
+    "topicos": ["História Intelectual", "Caio Prado Júnior", "Anarquismo Social", "Proudhon"]
+  },
+  {
+    "id": "inquerito-ladusans-1967",
+    "titulo": "Inquérito Filosófico Nacional: Diálogo com Pe. Stanislavs Ladusãns",
+    "periodico": "Pesquisa Filosófica no Brasil / Revista Convivium",
+    "data": "1967-09-12",
+    "autor": "Pe. Stanislavs Ladusãns e Mário Ferreira dos Santos",
+    "descricao": "Gravação histórica em que Mário responde minuciosamente ao questionário sobre o estado da filosofia no Brasil, sua teoria da Mathesis e a relação entre Filosofia Concreta e a Escolástica Tomista.",
+    "topicos": ["Tomismo", "Filosofia no Brasil", "Inquérito Nacional"]
+  }
+]

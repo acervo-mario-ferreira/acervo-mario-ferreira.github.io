@@ -1,0 +1,21 @@
+# Ambientes Virtuais e Cache Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Mídias pesadas locais (3.5 GB baixados via scripts/download_acervo.py)
+acervo/pdfs/*
+!acervo/pdfs/.gitkeep
+acervo/audios/*
+!acervo/audios/.gitkeep
+
+# Arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

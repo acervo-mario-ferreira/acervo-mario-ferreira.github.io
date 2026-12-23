@@ -15,7 +15,7 @@
             title="Alternar Tela Cheia (Tecla F)"
             aria-label="Alternar Tela Cheia"
           >
-            <svg id="iconFullscreen" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <svg id="iconFullscreen" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" class="inline-icon" aria-hidden="true">
               <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" />
             </svg>
             <span id="textFullscreen" class="btn-text-hide-sm">Tela Cheia</span>
@@ -29,9 +29,7 @@
             rel="noopener noreferrer"
             title="Abrir no leitor nativo do navegador em nova aba"
           >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-            </svg>
+            <IconExternalLink :size="15" />
             <span class="btn-text-hide-sm">Nova Aba</span>
           </a>
 
@@ -44,9 +42,7 @@
             rel="noopener noreferrer"
             title="Baixar arquivo PDF"
           >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
-            </svg>
+            <IconDownload :size="15" />
             Baixar
           </a>
 
@@ -58,22 +54,19 @@
             title="Fechar (ESC)"
             autofocus
           >
-            ✕
+            <IconClose :size="18" />
           </button>
         </div>
       </div>
 
       <div class="modal-mobile-hint">
-        <span>Melhor leitura no celular?</span>
-        <a
-          id="btnModalMobileTab"
-          class="btn btn-primary btn-sm"
-          href="#"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Abrir PDF Nativo ↗
-        </a>
+        <span id="pdfModalHintText">Modo nativo do navegador</span>
+        <div class="modal-mobile-hint-actions">
+          <button id="btnModalSwitchViewer" type="button" class="btn btn-outline btn-sm">
+            <IconSwap :size="14" />
+            <span id="textSwitchViewer">Leitor Alternativo</span>
+          </button>
+        </div>
       </div>
 
       <div class="modal-body">

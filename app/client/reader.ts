@@ -1,6 +1,7 @@
 /**
  * Controlador global do leitor de PDF nativo (<dialog id="pdfModal">).
- * Funciona em qualquer página via delegação de cliques em [data-open-pdf-url].
+ * Seleciona automaticamente o Google Docs Viewer em dispositivos móveis ou navegadores
+ * sem visualizador nativo inline (`navigator.pdfViewerEnabled === false`), com alternância manual.
  */
 
 const ICON_ENTER_FS =
@@ -8,21 +9,38 @@ const ICON_ENTER_FS =
 const ICON_EXIT_FS =
   '<path d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"/>';
 
+const GOOGLE_VIEWER_MAX_BYTES = 25 * 1024 * 1024;
+
+type ViewerMode = 'native' | 'google';
+
+export function buildPdfViewerUrl(rawUrl: string, mode: ViewerMode): string {
+  if (mode === 'google') {
+    return `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(rawUrl)}`;
+  }
+  return `${rawUrl}#view=FitH`;
+}
+
 export class PdfReaderController {
   private readonly dialog: HTMLDialogElement | null;
   private readonly modalWindow: HTMLElement | null;
   private readonly frame: HTMLIFrameElement | null;
   private readonly loadingEl: HTMLElement | null;
   private readonly titleEl: HTMLElement | null;
+  private readonly hintTextEl: HTMLElement | null;
   private readonly downloadLink: HTMLAnchorElement | null;
   private readonly openTabLink: HTMLAnchorElement | null;
-  private readonly mobileTabLink: HTMLAnchorElement | null;
+  private readonly switchViewerBtn: HTMLElement | null;
+  private readonly switchViewerText: HTMLElement | null;
   private readonly btnFullscreen: HTMLElement | null;
   private readonly iconFullscreen: HTMLElement | null;
   private readonly textFullscreen: HTMLElement | null;
   private readonly btnClose: HTMLElement | null;
+
   private isFullscreen = false;
   private loadingTimer: number | null = null;
+  private currentUrl = '';
+  private currentSizeBytes = 0;
+  private viewerMode: ViewerMode = 'native';
 
   constructor() {
     this.dialog = document.getElementById('pdfModal') as HTMLDialogElement | null;
@@ -30,9 +48,11 @@ export class PdfReaderController {
     this.frame = document.getElementById('pdfModalFrame') as HTMLIFrameElement | null;
     this.loadingEl = document.getElementById('pdfModalLoading');
     this.titleEl = document.getElementById('pdfModalTitle');
+    this.hintTextEl = document.getElementById('pdfModalHintText');
     this.downloadLink = document.getElementById('pdfModalDownload') as HTMLAnchorElement | null;
     this.openTabLink = document.getElementById('btnModalOpenTab') as HTMLAnchorElement | null;
-    this.mobileTabLink = document.getElementById('btnModalMobileTab') as HTMLAnchorElement | null;
+    this.switchViewerBtn = document.getElementById('btnModalSwitchViewer');
+    this.switchViewerText = document.getElementById('textSwitchViewer');
     this.btnFullscreen = document.getElementById('btnModalFullscreen');
     this.iconFullscreen = document.getElementById('iconFullscreen');
     this.textFullscreen = document.getElementById('textFullscreen');
@@ -41,13 +61,39 @@ export class PdfReaderController {
     this.bindEvents();
   }
 
-  public open(url: string, title: string): void {
+  private detectPreferredMode(sizeBytes: number): ViewerMode {
+    const coarsePointer = window.matchMedia?.('(pointer: coarse)').matches ?? false;
+    const isMobileUa = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+    const nativeSupported =
+      'pdfViewerEnabled' in navigator ? Boolean(navigator.pdfViewerEnabled) : !isMobileUa;
+
+    // Em celulares ou sem suporte nativo a PDF embutido, usa Google Docs Viewer (exceto PDFs > 25MB)
+    if (!nativeSupported || coarsePointer || isMobileUa) {
+      return sizeBytes > GOOGLE_VIEWER_MAX_BYTES ? 'native' : 'google';
+    }
+    return 'native';
+  }
+
+  public open(url: string, title: string, sizeBytes = 0): void {
     if (!this.dialog || !this.frame) return;
+
+    this.currentUrl = url;
+    this.currentSizeBytes = sizeBytes;
+    this.viewerMode = this.detectPreferredMode(sizeBytes);
 
     if (this.titleEl) this.titleEl.textContent = title;
     if (this.downloadLink) this.downloadLink.href = url;
     if (this.openTabLink) this.openTabLink.href = url;
-    if (this.mobileTabLink) this.mobileTabLink.href = url;
+
+    this.loadCurrentMode();
+
+    if (!this.dialog.open) {
+      this.dialog.showModal();
+    }
+  }
+
+  private loadCurrentMode(): void {
+    if (!this.frame || !this.currentUrl) return;
 
     if (this.loadingEl) {
       this.loadingEl.hidden = false;
@@ -62,12 +108,30 @@ export class PdfReaderController {
         this.loadingEl.hidden = true;
         this.loadingEl.classList.add('is-hidden');
       }
-    }, 3500);
+    }, 4000);
 
-    this.frame.src = url;
-    if (!this.dialog.open) {
-      this.dialog.showModal();
+    if (this.switchViewerText) {
+      this.switchViewerText.textContent =
+        this.viewerMode === 'google' ? 'Leitor Nativo' : 'Leitor Alternativo';
     }
+
+    if (this.hintTextEl) {
+      if (this.currentSizeBytes > GOOGLE_VIEWER_MAX_BYTES) {
+        this.hintTextEl.textContent = 'Arquivo >25 MB: use Nova Aba ou Baixar se necessário.';
+      } else if (this.viewerMode === 'google') {
+        this.hintTextEl.textContent = 'Modo compatível (mobile)';
+      } else {
+        this.hintTextEl.textContent = 'Modo nativo do navegador';
+      }
+    }
+
+    this.frame.src = buildPdfViewerUrl(this.currentUrl, this.viewerMode);
+  }
+
+  private switchViewerMode(): void {
+    if (!this.currentUrl) return;
+    this.viewerMode = this.viewerMode === 'google' ? 'native' : 'google';
+    this.loadCurrentMode();
   }
 
   public close(): void {
@@ -111,21 +175,22 @@ export class PdfReaderController {
   private bindEvents(): void {
     if (!this.dialog) return;
 
-    // Delegação global para qualquer botão [data-open-pdf-url] em qualquer rota
     document.addEventListener('click', (event) => {
       const target = event.target as HTMLElement | null;
       const trigger = target?.closest<HTMLElement>('[data-open-pdf-url]');
       if (!trigger) return;
       const url = trigger.dataset.openPdfUrl;
       const title = trigger.dataset.openPdfTitle || 'Leitura de Obra';
+      const sizeBytes = Number(trigger.dataset.openPdfSize || 0);
       if (url) {
         event.preventDefault();
-        this.open(url, title);
+        this.open(url, title, Number.isFinite(sizeBytes) ? sizeBytes : 0);
       }
     });
 
     this.btnClose?.addEventListener('click', () => this.close());
     this.btnFullscreen?.addEventListener('click', () => this.toggleFullscreen());
+    this.switchViewerBtn?.addEventListener('click', () => this.switchViewerMode());
 
     this.frame?.addEventListener('load', () => {
       if (this.loadingTimer !== null) window.clearTimeout(this.loadingTimer);

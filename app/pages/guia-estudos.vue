@@ -55,12 +55,16 @@ const enrichedLevels = GUIA_ESTUDOS.map((level) => ({
                 class="timeline-book-btn"
                 :data-open-pdf-url="book.matched.url_download"
                 :data-open-pdf-title="book.matched.titulo"
+                :data-open-pdf-size="book.matched.tamanho_bytes"
               >
                 <span>
                   <strong>{{ book.titulo }}</strong>:
                   <span class="timeline-book-reason">{{ book.motivo }}</span>
                 </span>
-                <span class="timeline-book-cta">Ler PDF &rarr;</span>
+                <span class="timeline-book-cta">
+                  <span>Ler PDF</span>
+                  <IconArrowRight :size="14" />
+                </span>
               </button>
 
               <NuxtLink
@@ -72,7 +76,10 @@ const enrichedLevels = GUIA_ESTUDOS.map((level) => ({
                   <strong>{{ book.titulo }}</strong>:
                   <span class="timeline-book-reason">{{ book.motivo }}</span>
                 </span>
-                <span class="timeline-book-cta">Ver na Biblioteca &rarr;</span>
+                <span class="timeline-book-cta">
+                  <span>Ver na Biblioteca</span>
+                  <IconArrowRight :size="14" />
+                </span>
               </NuxtLink>
             </template>
           </div>
@@ -91,9 +98,7 @@ const enrichedLevels = GUIA_ESTUDOS.map((level) => ({
                   :data-audio-series="audio.matched.serie"
                   :data-audio-url="audio.matched.url_stream"
                 >
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
+                  <IconPlay :size="13" />
                   <span>{{ audio.label }}</span>
                 </button>
               </template>

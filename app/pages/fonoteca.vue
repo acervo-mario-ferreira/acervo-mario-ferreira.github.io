@@ -61,31 +61,19 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
 
             <div class="player-buttons">
               <button id="btnPrevTrack" type="button" class="btn-ctrl" title="Aula anterior" aria-label="Aula anterior">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
-                </svg>
+                <IconPrev :size="20" />
               </button>
               <button id="btnRewind15" type="button" class="btn-ctrl" title="Voltar 15 segundos" aria-label="Voltar 15 segundos">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.2 3.16-1.93 5.12-1.93 3.53 0 6.47 2.39 7.34 5.65l2.45-.8C21.08 11.03 17.15 8 12.5 8z" />
-                  <text x="12" y="16" font-size="7" font-weight="bold" text-anchor="middle" fill="currentColor">15</text>
-                </svg>
+                <IconRewind15 :size="22" />
               </button>
               <button id="btnPlayPause" type="button" class="btn-ctrl btn-play-pause" title="Reproduzir ou Pausar" aria-label="Reproduzir">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M8 5v14l11-7z" />
-                </svg>
+                <IconPlay :size="24" />
               </button>
               <button id="btnForward15" type="button" class="btn-ctrl" title="Avançar 15 segundos" aria-label="Avançar 15 segundos">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M10 4v3.38A9.95 9.95 0 0 1 12 7c4.65 0 8.58 3.03 9.79 7.28l-2.45.8c-.87-3.26-3.81-5.65-7.34-5.65-1.96 0-3.73.73-5.12 1.93L10.5 15H1.5V6l3.6 3.6A11.9 11.9 0 0 1 10 4z" />
-                  <text x="12" y="16" font-size="7" font-weight="bold" text-anchor="middle" fill="currentColor">15</text>
-                </svg>
+                <IconForward15 :size="22" />
               </button>
               <button id="btnNextTrack" type="button" class="btn-ctrl" title="Próxima aula" aria-label="Próxima aula">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
-                </svg>
+                <IconNext :size="20" />
               </button>
             </div>
 
@@ -101,9 +89,7 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
             <div class="player-secondary-row">
               <div class="volume-control">
                 <button id="btnMuteToggle" type="button" class="btn-ctrl" title="Silenciar ou ativar som" aria-label="Silenciar som">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
-                  </svg>
+                  <IconVolume :size="18" />
                 </button>
                 <label for="audioVolumeSlider" class="sr-only">Volume</label>
                 <input
@@ -127,9 +113,7 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
                 rel="noopener noreferrer"
                 title="Baixar arquivo MP3 da aula atual"
               >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
-                </svg>
+                <IconDownload :size="14" />
                 MP3
               </a>
             </div>
@@ -141,9 +125,7 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
           <div class="catalog-controls">
             <div class="search-box">
               <label for="searchAudioInput" class="sr-only">Pesquisar aulas em áudio</label>
-              <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
-              </svg>
+              <IconSearch :size="20" />
               <input
                 id="searchAudioInput"
                 type="search"
@@ -158,7 +140,7 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
                 aria-label="Limpar busca de áudios"
                 hidden
               >
-                ✕
+                <IconClose :size="15" />
               </button>
             </div>
 
@@ -205,16 +187,14 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
               :data-search="normalizeText(`${track.displayTitle} ${track.titulo} ${track.displayCode} ${track.codigo} ${track.serie}`)"
             >
               <div class="track-info">
-                <span class="track-indicator" aria-hidden="true">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
+                <span class="track-indicator">
+                  <IconPlay :size="13" />
                 </span>
                 <div class="track-text">
                   <span class="track-name">{{ track.displayTitle }}</span>
                   <span class="track-sub">
                     <span class="track-code">{{ track.displayCode }}</span>
-                    <span aria-hidden="true">•</span>
+                    <span aria-hidden="true">/</span>
                     <span>{{ track.serie }}</span>
                   </span>
                 </div>

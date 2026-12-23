@@ -37,9 +37,7 @@ const baseURL = config.public.baseURL as string;
           aria-label="Alternar tema claro ou escuro"
           title="Alternar tema"
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-2.98 0-5.4-2.42-5.4-5.4 0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z" />
-          </svg>
+          <IconMoon :size="20" />
         </button>
 
         <button
@@ -50,9 +48,7 @@ const baseURL = config.public.baseURL as string;
           aria-expanded="false"
           aria-controls="mobileNavDrawer"
         >
-          <span class="hamburger-line" />
-          <span class="hamburger-line" />
-          <span class="hamburger-line" />
+          <IconMenu :size="20" />
         </button>
       </div>
     </div>

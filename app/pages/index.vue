@@ -1,9 +1,6 @@
 <script setup lang="ts">
 import { AUDIOS, CATALOG_COUNTS, OBRAS } from '~/utils/catalog';
 
-const config = useRuntimeConfig();
-const baseURL = config.public.baseURL as string;
-
 usePageSeo({
   title: 'Acervo Mário Ferreira dos Santos | Filosofia Concreta',
   description:
@@ -32,11 +29,11 @@ const featuredAudios = featuredAudioCodes
 
 <template>
   <div>
-    <!-- Hero Editorial -->
+    <!-- Hero Editorial (sem foto vertical) -->
     <section class="hero-section">
       <div class="hero-container">
         <div class="hero-text">
-          <span class="hero-quote-badge">Filosofia Brasileira Universal</span>
+          <span class="hero-quote-badge">Filosofia Brasileira Universal (1907 – 1968)</span>
           <h1 class="hero-title">O Pensamento Vivo de Mário Ferreira dos Santos</h1>
           <blockquote class="hero-quote">
             "Podes perder até a tua última esperança, mas nunca deves perder a tua dignidade."
@@ -49,19 +46,16 @@ const featuredAudios = featuredAudioCodes
 
           <div class="hero-cta">
             <NuxtLink to="/biblioteca/" class="btn btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
-              </svg>
+              <IconBook :size="18" />
               Explorar Biblioteca
             </NuxtLink>
             <NuxtLink to="/fonoteca/" class="btn btn-outline">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
-              </svg>
+              <IconAudio :size="18" />
               Ouvir Fonoteca
             </NuxtLink>
             <NuxtLink to="/guia-estudos/" class="btn btn-ghost">
-              Começar pelo Guia &rarr;
+              <span>Começar pelo Guia</span>
+              <IconArrowRight :size="16" />
             </NuxtLink>
           </div>
 
@@ -83,18 +77,6 @@ const featuredAudios = featuredAudioCodes
               <span class="hero-metric-label">Níveis de Estudo</span>
             </div>
           </div>
-        </div>
-
-        <div class="hero-portrait">
-          <img
-            :src="`${baseURL}imagens/Mário-Ferreira-dos-Santos.jpg`"
-            alt="Fotografia histórica do filósofo Mário Ferreira dos Santos"
-            class="hero-img"
-            width="290"
-            height="362"
-            fetchpriority="high"
-          >
-          <p class="hero-caption">Mário Ferreira dos Santos (1907 – 1968)</p>
         </div>
       </div>
     </section>
@@ -143,11 +125,7 @@ const featuredAudios = featuredAudioCodes
         <NuxtLink to="/biblioteca/" class="hub-card">
           <div>
             <div class="hub-card-top">
-              <span class="hub-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
-                </svg>
-              </span>
+              <span class="hub-icon"><IconBook :size="22" /></span>
               <span class="hub-count">{{ CATALOG_COUNTS.books }} volumes</span>
             </div>
             <h3 class="hub-title">Biblioteca Digital</h3>
@@ -155,17 +133,16 @@ const featuredAudios = featuredAudioCodes
               Tomos da Enciclopédia de Ciências Filosóficas, tratados de metafísica, lógica, psicologia e traduções comentadas.
             </p>
           </div>
-          <span class="hub-cta">Acessar Biblioteca &rarr;</span>
+          <span class="hub-cta">
+            <span>Acessar Biblioteca</span>
+            <IconArrowRight :size="15" />
+          </span>
         </NuxtLink>
 
         <NuxtLink to="/fonoteca/" class="hub-card">
           <div>
             <div class="hub-card-top">
-              <span class="hub-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
-                </svg>
-              </span>
+              <span class="hub-icon"><IconAudio :size="22" /></span>
               <span class="hub-count">{{ CATALOG_COUNTS.audios }} aulas</span>
             </div>
             <h3 class="hub-title">Fonoteca Histórica</h3>
@@ -173,17 +150,16 @@ const featuredAudios = featuredAudioCodes
               Gravações originais da voz do filósofo (1950–1967), incluindo conferências MFS01–32 e cursos completos de Matese e Dialética.
             </p>
           </div>
-          <span class="hub-cta">Ouvir Conferências &rarr;</span>
+          <span class="hub-cta">
+            <span>Ouvir Conferências</span>
+            <IconArrowRight :size="15" />
+          </span>
         </NuxtLink>
 
         <NuxtLink to="/guia-estudos/" class="hub-card">
           <div>
             <div class="hub-card-top">
-              <span class="hub-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3z" />
-                </svg>
-              </span>
+              <span class="hub-icon"><IconAcademicCap :size="22" /></span>
               <span class="hub-count">{{ CATALOG_COUNTS.niveis }} níveis</span>
             </div>
             <h3 class="hub-title">Guia de Estudos</h3>
@@ -191,17 +167,16 @@ const featuredAudios = featuredAudioCodes
               Trilha pedagógica progressiva desde a propedêutica filosófica até a demonstração ontológica e a alta metafísica.
             </p>
           </div>
-          <span class="hub-cta">Seguir Roteiro &rarr;</span>
+          <span class="hub-cta">
+            <span>Seguir Roteiro</span>
+            <IconArrowRight :size="15" />
+          </span>
         </NuxtLink>
 
         <NuxtLink to="/fortuna-critica/" class="hub-card">
           <div>
             <div class="hub-card-top">
-              <span class="hub-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
-                </svg>
-              </span>
+              <span class="hub-icon"><IconDocument :size="22" /></span>
               <span class="hub-count">{{ CATALOG_COUNTS.critica }} registros</span>
             </div>
             <h3 class="hub-title">Fortuna Crítica &amp; Hemeroteca</h3>
@@ -209,17 +184,16 @@ const featuredAudios = featuredAudioCodes
               Dissertações, artigos universitários, imprensa histórica de época e o ensaio seminal de Olavo de Carvalho.
             </p>
           </div>
-          <span class="hub-cta">Consultar Pesquisas &rarr;</span>
+          <span class="hub-cta">
+            <span>Consultar Pesquisas</span>
+            <IconArrowRight :size="15" />
+          </span>
         </NuxtLink>
 
         <NuxtLink to="/cronologia/" class="hub-card">
           <div>
             <div class="hub-card-top">
-              <span class="hub-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
-                </svg>
-              </span>
+              <span class="hub-icon"><IconClock :size="22" /></span>
               <span class="hub-count">1907 – 1968</span>
             </div>
             <h3 class="hub-title">Cronologia Biográfica</h3>
@@ -227,17 +201,16 @@ const featuredAudios = featuredAudioCodes
               A trajetória de Tietê a São Paulo, os dois milagres intelectuais, a Editora Logos e o legado filosófico universal.
             </p>
           </div>
-          <span class="hub-cta">Ver Linha do Tempo &rarr;</span>
+          <span class="hub-cta">
+            <span>Ver Linha do Tempo</span>
+            <IconArrowRight :size="15" />
+          </span>
         </NuxtLink>
 
         <NuxtLink to="/mario-ferreira-dos-santos-e-o-nosso-futuro/" class="hub-card">
           <div>
             <div class="hub-card-top">
-              <span class="hub-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z" />
-                </svg>
-              </span>
+              <span class="hub-icon"><IconBookmark :size="22" /></span>
               <span class="hub-count">Ensaio Completo</span>
             </div>
             <h3 class="hub-title">Mário Ferreira e o Nosso Futuro</h3>
@@ -245,7 +218,10 @@ const featuredAudios = featuredAudioCodes
               Leia integralmente o célebre ensaio de Olavo de Carvalho (<em>Dicta &amp; Contradicta</em>, 2009) sobre a estatura de MFS.
             </p>
           </div>
-          <span class="hub-cta">Ler Ensaio &rarr;</span>
+          <span class="hub-cta">
+            <span>Ler Ensaio</span>
+            <IconArrowRight :size="15" />
+          </span>
         </NuxtLink>
       </div>
     </section>
@@ -261,7 +237,8 @@ const featuredAudios = featuredAudioCodes
           </p>
         </div>
         <NuxtLink to="/biblioteca/" class="btn btn-outline btn-sm">
-          Ver todos os {{ CATALOG_COUNTS.books }} volumes &rarr;
+          <span>Ver todos os {{ CATALOG_COUNTS.books }} volumes</span>
+          <IconArrowRight :size="15" />
         </NuxtLink>
       </div>
 
@@ -281,7 +258,8 @@ const featuredAudios = featuredAudioCodes
           </p>
         </div>
         <NuxtLink to="/fonoteca/" class="btn btn-outline btn-sm">
-          Ver todas as {{ CATALOG_COUNTS.audios }} aulas &rarr;
+          <span>Ver todas as {{ CATALOG_COUNTS.audios }} aulas</span>
+          <IconArrowRight :size="15" />
         </NuxtLink>
       </div>
 
@@ -298,16 +276,14 @@ const featuredAudios = featuredAudioCodes
           :data-audio-url="audio.url_stream"
         >
           <div class="track-info">
-            <span class="track-indicator" aria-hidden="true">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M8 5v14l11-7z" />
-              </svg>
+            <span class="track-indicator">
+              <IconPlay :size="14" />
             </span>
             <div class="track-text">
               <span class="track-name">{{ audio.displayTitle }}</span>
               <span class="track-sub">
                 <span class="track-code">{{ audio.displayCode }}</span>
-                <span aria-hidden="true">•</span>
+                <span aria-hidden="true">/</span>
                 <span>{{ audio.serie }}</span>
               </span>
             </div>

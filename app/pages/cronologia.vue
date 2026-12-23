@@ -37,7 +37,8 @@ usePageSeo({
 
       <div class="catalog-load-more">
         <NuxtLink to="/mario-ferreira-dos-santos-e-o-nosso-futuro/" class="btn btn-primary">
-          Ler Ensaio: Mário Ferreira dos Santos e o Nosso Futuro &rarr;
+          <span>Ler Ensaio: Mário Ferreira dos Santos e o Nosso Futuro</span>
+          <IconArrowRight :size="16" />
         </NuxtLink>
         <NuxtLink to="/guia-estudos/" class="btn btn-outline btn-sm">
           Acessar Roteiro de Estudos

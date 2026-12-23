@@ -8,9 +8,7 @@
 
       <div class="mini-player-controls">
         <button id="miniPrevBtn" type="button" class="btn-ctrl" aria-label="Aula anterior" title="Aula anterior">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
-          </svg>
+          <IconPrev :size="18" />
         </button>
 
         <button
@@ -20,15 +18,11 @@
           aria-label="Reproduzir ou pausar"
           title="Reproduzir ou pausar"
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M8 5v14l11-7z" />
-          </svg>
+          <IconPlay :size="20" />
         </button>
 
         <button id="miniNextBtn" type="button" class="btn-ctrl" aria-label="Próxima aula" title="Próxima aula">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
-          </svg>
+          <IconNext :size="18" />
         </button>
       </div>
 
@@ -57,7 +51,7 @@
           aria-label="Fechar mini-player"
           title="Pausar e ocultar mini-player"
         >
-          ✕
+          <IconClose :size="18" />
         </button>
       </div>
     </div>

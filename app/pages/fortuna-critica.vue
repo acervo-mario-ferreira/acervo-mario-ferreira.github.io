@@ -72,14 +72,16 @@ function isExternalLink(url: string): boolean {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Acessar Publicação ↗
+              <span>Acessar Publicação</span>
+              <IconExternalLink :size="14" />
             </a>
             <NuxtLink
               v-else
               class="btn btn-primary btn-sm"
               to="/mario-ferreira-dos-santos-e-o-nosso-futuro/"
             >
-              Ler Ensaio Completo &rarr;
+              <span>Ler Ensaio Completo</span>
+              <IconArrowRight :size="15" />
             </NuxtLink>
           </div>
         </article>

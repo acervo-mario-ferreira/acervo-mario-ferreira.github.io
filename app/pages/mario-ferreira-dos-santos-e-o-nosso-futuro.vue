@@ -11,7 +11,8 @@ usePageSeo({
   <div class="section">
     <div class="article-page">
       <NuxtLink to="/fortuna-critica/" class="back-nav">
-        &larr; Voltar para Fortuna Crítica
+        <IconArrowLeft :size="16" />
+        <span>Voltar para Fortuna Crítica</span>
       </NuxtLink>
 
       <article class="article-content">

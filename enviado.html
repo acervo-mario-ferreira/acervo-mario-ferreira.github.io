@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta http-equiv="refresh" content="2; url=index.html">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('mfs_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <title>Acervo Mário Ferreira dos Santos</title>
   <link rel="stylesheet" href="assets/css/main.css">
   <style>
@@ -23,17 +36,23 @@
       max-width: 540px;
       box-shadow: var(--shadow-md);
     }
+    .redirect-title {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+    .redirect-desc {
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+    }
   </style>
 </head>
 <body>
-  <div class="redirect-card">
-    <h1 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-primary);">
-      Acervo Mário Ferreira dos Santos
-    </h1>
-    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
-      Redirecionando para o portal principal...
-    </p>
+  <main class="redirect-card" role="main">
+    <h1 class="redirect-title">Acervo Mário Ferreira dos Santos</h1>
+    <p class="redirect-desc">Redirecionando para o portal principal...</p>
     <a href="index.html" class="btn btn-primary">Acessar Portal Agora</a>
-  </div>
+  </main>
 </body>
 </html>

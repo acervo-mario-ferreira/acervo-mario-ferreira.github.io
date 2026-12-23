@@ -15,7 +15,8 @@ def load(name: str) -> list[dict[str, Any]]:
     path = DATA_DIR / name
     assert path.is_file(), f"Arquivo não encontrado: {path}"
     with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        data: list[dict[str, Any]] = json.load(f)
+    return data
 
 
 def test_obras_catalog_structure() -> None:

@@ -1,5 +1,5 @@
 /**
- * Controlador de Tema Claro/Escuro sincronizado com <meta name="color-scheme">,
+ * Controlador de tema claro/escuro sincronizado com <meta name="color-scheme">,
  * preferência do sistema operacional e sincronização entre abas.
  */
 
@@ -11,17 +11,23 @@ const ICON_MOON =
 const ICON_SUN =
   '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0a.996.996 0 0 0 0-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>';
 
+type ThemeScheme = 'light' | 'dark';
+
 export class ThemeController {
+  private readonly toggleBtn: HTMLElement | null;
+  private readonly metaColorScheme: HTMLMetaElement | null;
+  private readonly mediaQuery: MediaQueryList;
+
   constructor(buttonId = 'btnThemeToggle') {
     this.toggleBtn = document.getElementById(buttonId);
-    this.metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+    this.metaColorScheme = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
     this.mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
 
-    this._applyStoredOrSystem();
-    this._bindEvents();
+    this.applyStoredOrSystem();
+    this.bindEvents();
   }
 
-  _getStoredPreference() {
+  private getStoredPreference(): ThemeScheme | null {
     try {
       const value = localStorage.getItem(STORAGE_KEY);
       return value === 'light' || value === 'dark' ? value : null;
@@ -30,46 +36,42 @@ export class ThemeController {
     }
   }
 
-  _getSystemScheme() {
+  private getSystemScheme(): ThemeScheme {
     return this.mediaQuery.matches ? 'dark' : 'light';
   }
 
-  getResolvedScheme() {
-    return this._getStoredPreference() || this._getSystemScheme();
+  public getResolvedScheme(): ThemeScheme {
+    return this.getStoredPreference() ?? this.getSystemScheme();
   }
 
-  _applyStoredOrSystem() {
-    const stored = this._getStoredPreference();
-    const resolved = stored || this._getSystemScheme();
+  private applyStoredOrSystem(): void {
+    const stored = this.getStoredPreference();
+    const resolved = stored ?? this.getSystemScheme();
 
     if (stored) {
       document.documentElement.setAttribute('data-theme', stored);
-      if (this.metaColorScheme) {
-        this.metaColorScheme.setAttribute('content', stored);
-      }
+      this.metaColorScheme?.setAttribute('content', stored);
     } else {
       document.documentElement.removeAttribute('data-theme');
-      if (this.metaColorScheme) {
-        this.metaColorScheme.setAttribute('content', 'light dark');
-      }
+      this.metaColorScheme?.setAttribute('content', 'light dark');
     }
 
-    this._updateButton(resolved);
+    this.updateButton(resolved);
   }
 
-  _updateButton(resolvedScheme) {
+  private updateButton(resolved: ThemeScheme): void {
     if (!this.toggleBtn) return;
-    const isDark = resolvedScheme === 'dark';
+    const isDark = resolved === 'dark';
     this.toggleBtn.innerHTML = isDark ? ICON_SUN : ICON_MOON;
     const label = isDark ? 'Alternar para tema claro' : 'Alternar para tema escuro';
     this.toggleBtn.setAttribute('aria-label', label);
     this.toggleBtn.setAttribute('title', label);
   }
 
-  toggle() {
-    const currentResolved = this.getResolvedScheme();
-    const target = currentResolved === 'dark' ? 'light' : 'dark';
-    const system = this._getSystemScheme();
+  public toggle(): void {
+    const current = this.getResolvedScheme();
+    const target: ThemeScheme = current === 'dark' ? 'light' : 'dark';
+    const system = this.getSystemScheme();
 
     try {
       if (target === system) {
@@ -82,26 +84,22 @@ export class ThemeController {
     }
 
     document.documentElement.setAttribute('data-theme', target);
-    if (this.metaColorScheme) {
-      this.metaColorScheme.setAttribute('content', target === system ? 'light dark' : target);
-    }
-    this._updateButton(target);
+    this.metaColorScheme?.setAttribute('content', target === system ? 'light dark' : target);
+    this.updateButton(target);
   }
 
-  _bindEvents() {
-    if (this.toggleBtn) {
-      this.toggleBtn.addEventListener('click', () => this.toggle());
-    }
+  private bindEvents(): void {
+    this.toggleBtn?.addEventListener('click', () => this.toggle());
 
     this.mediaQuery.addEventListener('change', () => {
-      if (!this._getStoredPreference()) {
-        this._applyStoredOrSystem();
+      if (!this.getStoredPreference()) {
+        this.applyStoredOrSystem();
       }
     });
 
     window.addEventListener('storage', (event) => {
       if (event.key === STORAGE_KEY) {
-        this._applyStoredOrSystem();
+        this.applyStoredOrSystem();
       }
     });
   }

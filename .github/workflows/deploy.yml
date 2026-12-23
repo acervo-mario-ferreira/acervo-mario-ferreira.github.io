@@ -1,0 +1,74 @@
+name: Deploy Acervo (Nuxt + nuxt-lite) para GitHub Pages
+
+on:
+  push:
+    branches: ['master']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup uv (Python)
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Validar catálogos e testes Python
+        run: |
+          uv sync --extra dev
+          uv run python scripts/validate_catalog.py
+          uv run pytest tests/ -v
+          uv run ruff check .
+          uv run mypy scripts/ tests/
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Instalar dependências Nuxt
+        run: bun install --frozen-lockfile
+
+      - name: Executar Typecheck, Lint e Testes Vitest
+        run: |
+          bun run typecheck
+          bun run lint
+          bun run test
+
+      - name: Gerar site estático com nuxt-lite
+        env:
+          NUXT_APP_BASE_URL: /acervo-mario-ferreira/
+          NUXT_PUBLIC_SITE_URL: https://helenosalgado.github.io/acervo-mario-ferreira
+        run: bun run generate
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artefato estático (dist/)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy para GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

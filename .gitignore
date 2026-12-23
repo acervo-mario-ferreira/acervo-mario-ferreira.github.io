@@ -8,6 +8,18 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 
+# Nuxt / Node / Bun
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+.data/
+dist/
+public/js/acervo.js
+seo-report.json
+seo-report.md
+
 # Mídias pesadas locais (3.5 GB baixados via scripts/download_acervo.py)
 acervo/pdfs/*
 !acervo/pdfs/.gitkeep

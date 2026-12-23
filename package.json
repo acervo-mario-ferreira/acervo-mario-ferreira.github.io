@@ -1,0 +1,31 @@
+{
+  "name": "acervo-mario-ferreira",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "build:client": "bun build app/client/main.ts --outfile=public/js/acervo.js --target=browser --minify",
+    "dev": "bun run build:client && nuxt dev",
+    "build": "bun run build:client && nuxt build",
+    "generate": "bun run build:client && nuxt generate && bun scripts/finalize_pages.mjs",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "nuxt": "^4.3.1",
+    "nuxt-lite": "^0.0.10",
+    "vue": "^3.5.28"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.15.1",
+    "@types/node": "^25.3.0",
+    "eslint": "^9.39.0",
+    "happy-dom": "^20.7.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0",
+    "vue-tsc": "^3.3.13"
+  }
+}

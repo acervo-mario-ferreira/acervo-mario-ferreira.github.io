@@ -1,6 +1,6 @@
 """
-Testes automatizados de integridade entre os catálogos JSON e a interface web (HTML/CSS/JS).
-Garante que não existam categorias órfãs, links internos quebrados ou regressões de acessibilidade.
+Testes automatizados de integridade entre os catálogos JSON e a aplicação Nuxt + nuxt-lite.
+Garante que não existam categorias órfãs, assets ausentes ou regressões estruturais.
 """
 
 from __future__ import annotations
@@ -13,6 +13,8 @@ from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
+APP_DIR = ROOT_DIR / "app"
+PUBLIC_DIR = ROOT_DIR / "public"
 
 
 def _normalize(text: str) -> str:
@@ -27,32 +29,20 @@ def _load_json(name: str) -> list[dict[str, Any]]:
     return data
 
 
-def test_all_book_categories_have_filter_chips() -> None:
-    html = (ROOT_DIR / "index.html").read_text(encoding="utf-8")
+def test_all_catalog_categories_registered_in_ui_labels() -> None:
+    text_ts = (APP_DIR / "utils" / "text.ts").read_text(encoding="utf-8")
     obras = _load_json("obras.json")
-
-    match = re.search(r'id="booksCategories"[^>]*>(.*?)</div>', html, re.DOTALL)
-    assert match is not None, "Contêiner #booksCategories ausente em index.html"
-
-    chip_categories = set(re.findall(r'data-category="([^"]+)"', match.group(1)))
-    data_categories = {o["categoria"] for o in obras}
-
-    missing = data_categories - chip_categories
-    assert not missing, f"Categorias de obras sem filtro na UI: {sorted(missing)}"
-
-
-def test_all_audio_categories_have_filter_chips() -> None:
-    html = (ROOT_DIR / "index.html").read_text(encoding="utf-8")
     audios = _load_json("audios.json")
 
-    match = re.search(r'id="audioCategories"[^>]*>(.*?)</div>', html, re.DOTALL)
-    assert match is not None, "Contêiner #audioCategories ausente em index.html"
+    book_block = re.search(r"BOOK_CATEGORY_LABELS[^=]*=\s*\{(.*?)\};", text_ts, re.DOTALL)
+    assert book_block is not None, "BOOK_CATEGORY_LABELS ausente em app/utils/text.ts"
+    for cat in {o["categoria"] for o in obras}:
+        assert cat in book_block.group(1), f"Categoria de obra sem rótulo na UI: {cat}"
 
-    chip_categories = set(re.findall(r'data-category="([^"]+)"', match.group(1)))
-    data_categories = {a["categoria"] for a in audios}
-
-    missing = data_categories - chip_categories
-    assert not missing, f"Categorias de áudios sem filtro na UI: {sorted(missing)}"
+    audio_block = re.search(r"AUDIO_CATEGORY_LABELS[^=]*=\s*\{(.*?)\};", text_ts, re.DOTALL)
+    assert audio_block is not None, "AUDIO_CATEGORY_LABELS ausente em app/utils/text.ts"
+    for cat in {a["categoria"] for a in audios}:
+        assert cat in audio_block.group(1), f"Categoria de áudio sem rótulo na UI: {cat}"
 
 
 def test_study_guide_recommendations_resolve_in_catalogs() -> None:
@@ -77,30 +67,24 @@ def test_study_guide_recommendations_resolve_in_catalogs() -> None:
             ), f"Áudio recomendado no guia não encontrado em audios.json: {audio_label}"
 
 
-def test_local_assets_and_modern_html_semantics() -> None:
-    pages = [
-        ROOT_DIR / "index.html",
-        ROOT_DIR / "enviado.html",
-        ROOT_DIR / "mario-ferreira-dos-santos-e-o-nosso-futuro" / "index.html",
+def test_nuxt_pages_assets_and_workflow_exist() -> None:
+    expected_pages = [
+        "index.vue",
+        "biblioteca.vue",
+        "fonoteca.vue",
+        "fortuna-critica.vue",
+        "guia-estudos.vue",
+        "cronologia.vue",
+        "mario-ferreira-dos-santos-e-o-nosso-futuro.vue",
     ]
-    for page in pages:
-        content = page.read_text(encoding="utf-8")
-        assert '<meta name="color-scheme" content="light dark">' in content, (
-            f"Meta color-scheme ausente em {page.name}"
-        )
+    for page in expected_pages:
+        assert (APP_DIR / "pages" / page).is_file(), f"Página Nuxt ausente: {page}"
 
-        # Verifica caminhos locais de src/href para assets e imagens
-        for attr_val in re.findall(r'(?:src|href)="([^"]+)"', content):
-            if attr_val.startswith(("http://", "https://", "mailto:", "#")):
-                continue
-            clean_path = attr_val.split("#")[0].split("?")[0]
-            if not clean_path or clean_path.endswith("/"):
-                continue
-            target = (page.parent / clean_path).resolve()
-            assert target.exists(), f"Asset local ausente referenciado em {page}: {attr_val}"
+    assert (PUBLIC_DIR / "imagens" / "mario-ferreira.jpg").is_file()
+    assert (PUBLIC_DIR / "imagens" / "Mário-Ferreira-dos-Santos.jpg").is_file()
+    assert (ROOT_DIR / "nuxt.config.ts").is_file()
+    assert (ROOT_DIR / ".github" / "workflows" / "deploy.yml").is_file()
 
-    index_html = (ROOT_DIR / "index.html").read_text(encoding="utf-8")
-    assert '<dialog id="pdfModal"' in index_html
-    assert '<dialog id="mobileNavDrawer"' in index_html
-    assert 'id="miniPlayer"' in index_html
-    assert "https://github.com/HelenoSalgado/acervo-mario-ferreira" in index_html
+    nuxt_cfg = (ROOT_DIR / "nuxt.config.ts").read_text(encoding="utf-8")
+    assert "'nuxt-lite'" in nuxt_cfg
+    assert "color-scheme" in nuxt_cfg

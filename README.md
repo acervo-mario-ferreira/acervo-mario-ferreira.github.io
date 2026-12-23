@@ -3,126 +3,60 @@
 > *"Podes perder até a tua última esperança, mas nunca deves perder a tua dignidade."*  
 > — **Mário Ferreira dos Santos (1907 – 1968)**
 
-Portal de pesquisa, preservação cultural e centro de estudos dedicado à vida e à obra de **Mário Ferreira dos Santos**, um dos maiores e mais fecundos filósofos das Américas, criador da **Filosofia Concreta**, da **Decadialética** e da **Mathesis Megiste**.
+Portal de pesquisa, preservação cultural e centro de estudos dedicado à vida e à obra de **Mário Ferreira dos Santos**, criador da **Filosofia Concreta**, da **Decadialética** e da **Mathesis Megiste**.
 
 ---
 
-## 🏛️ O que compõe o Acervo
+## 🏛️ Estrutura do Portal (Nuxt 4 + `nuxt-lite`)
 
-- **📚 Mais de 130 Volumes Escritos (PDFs & E-books):**
-  - A monumental *Enciclopédia de Ciências Filosóficas e Sociais* (composta por mais de 50 tomos);
-  - Tratados de Alta Metafísica: *A Sabedoria dos Princípios*, *A Sabedoria das Leis Eternas*, *Filosofia Concreta*, *Tratado de Simbólica*, *Pitágoras e o Tema do Número*;
-  - Tratados de Lógica e Dialética: *Métodos Lógicos e Dialéticos* (Vols. I a III), *Lógica e Dialética*, *Teoria Geral das Tensões*;
-  - Ensaios Sociopolíticos, Teológicos e Culturais: *Invasão Vertical dos Bárbaros*, *Filosofia da Crise*, *O Homem perante o Infinito*;
-  - Traduções e Comentários Clássicos: Aristóteles (*Das Categorias*), Porfírio (*Isagoge*), Platão (*Protágoras*), Pitágoras e Friedrich Nietzsche (*Zaratustra*, *Além do Bem e do Mal*).
-- **🎙️ Fonoteca Histórica (90 Aulas & Palestras Gravadas):**
-  - Mais de 90 fitas gravadas da voz autêntica do filósofo ministrando aulas em sua residência na Vila Olímpia (SP) e em centros de estudos (décadas de 1950/60);
-  - As 32 *Conferências Temáticas Numeradas* (`MFS01` a `MFS32`), incluindo temas como Abstração e Metafísica, Infinito, Filosofia Especulativa e a histórica entrevista ao Pe. Stanislavs Ladusãns;
-  - Cursos completos de *Mathesis Megiste* (aulas 72 a 112), *Dialética Concreta*, *Psicologia* e *Economia Moderna*.
-- **🎓 Fortuna Crítica & Hemeroteca:**
-  - Teses de doutorado e dissertações de mestrado universitárias (USP, Mackenzie, PUC-SP, UFSC, UFPB, UFPE);
-  - Artigos históricos de periódicos de época (*Folha da Manhã*, *Diário de Notícias*);
-  - Ensaio crítico de Olavo de Carvalho (*Mário Ferreira dos Santos e o Nosso Futuro*, revista *Dicta & Contradicta*, 2009).
-- **🧭 Roteiro Formativo de Estudos:**
-  - Guia pedagógico estruturado em quatro níveis graduais de aprendizagem, desde a introdução propedêutica até a contemplação metafísica do ser.
+O site é desenvolvido com **Nuxt 4 + Bun + TypeScript estrito** e compilado para HTML estático ultraleve com **[`nuxt-lite`](https://github.com/HelenoSalgado/nuxt-lite)** (runtime SPA de ~6 KB, CSS crítico inline e SEO otimizado), com deploy automático via **GitHub Actions** para o **GitHub Pages**:
+
+- **`/` (Home Editorial):** Apresentação, pilares filosóficos, acesso rápido por módulo e obras/conferências em destaque.
+- **`/biblioteca/` (131 Volumes):** Busca instantânea sem acentos, filtros por categoria e formato, ordenação, paginação progressiva e leitor de PDF em `<dialog>` nativo.
+- **`/fonoteca/` (90 Aulas):** Player histórico com controle de velocidade (`0.75x`–`2.0x`), volume, persistência em `localStorage` e **mini-player global contínuo** que permanece tocando durante a navegação entre páginas.
+- **`/fortuna-critica/`:** Teses, dissertações, imprensa histórica e o ensaio completo *Mário Ferreira dos Santos e o Nosso Futuro* (`/mario-ferreira-dos-santos-e-o-nosso-futuro/`).
+- **`/guia-estudos/`:** Roteiro pedagógico interativo em 4 níveis com abertura direta de PDFs e aulas.
+- **`/cronologia/`:** Linha do tempo biográfica e intelectual (1907–1968).
 
 ---
 
-## 💻 Recursos da Interface Web
-
-- **Busca Instantânea & Filtros Temáticos:** Localize qualquer livro por título, tomo ou categoria em tempo real.
-- **Player de Áudio Contínuo:** Ouça as conferências históricas diretamente no navegador com controle de velocidade ajustável (0.75x, 1x, 1.25x, 1.5x e 2.0x), barra de seek e persistência.
-- **Leitor de Documentos Embutido:** Leia qualquer obra no navegador sem sair do portal, com botão para download direto.
-- **Modo Escuro / Modo Claro:** Alternância suave com preservação de preferência no `localStorage`.
-- **100% Compatível com GitHub Pages:** Desenvolvido em Vanilla JS modular e CSS clássico com caminhos relativos robustos.
-
----
-
-## 🛠️ Ferramental de Download & Gestão (`uv`)
-
-O acervo totaliza mais de **3.5 GB** de materiais digitalizados. Para respeitar os limites do Git sem abrir mão de permitir o estudo offline, disponibilizamos ferramentas de linha de comando desenvolvidas em Python (com tipagem estrita) e gerenciadas via `uv`.
-
-### 1. Pré-requisitos
-Certifique-se de ter o [uv](https://github.com/astral-sh/uv) instalado no seu sistema (no Arch Linux: `pacman -S uv` ou `curl -LsSf https://astral.sh/uv/install.sh | sh`).
+## 💻 Desenvolvimento Web (`bun`)
 
 ```bash
-# Sincronizar o ambiente virtual e dependências de desenvolvimento
+# Instalar dependências
+bun install
+
+# Ambiente de desenvolvimento
+bun run dev
+
+# Checagem estrita de tipos, lint e testes Vitest
+bun run typecheck
+bun run lint
+bun run test
+
+# Gerar site estático otimizado em dist/ (Nuxt + nuxt-lite)
+bun run generate
+```
+
+---
+
+## 🛠️ Ferramental de Download & Gestão do Acervo (`uv`)
+
+Os catálogos em `data/*.json` são a fonte única de verdade tanto para o site Nuxt quanto para a CLI Python de download offline (~3.5 GB):
+
+```bash
+# Sincronizar dependências Python
 uv sync --extra dev
-```
 
-### 2. Download do Acervo Local
-
-Você pode baixar os livros e áudios de forma seletiva para as pastas `acervo/pdfs/` e `acervo/audios/`:
-
-```bash
-# Baixar uma amostra rápida para teste (ex: 3 itens)
+# Baixar amostra ou acervo completo
 uv run python scripts/download_acervo.py --amostra 3
-
-# Baixar apenas os Livros e Textos em PDF
-uv run python scripts/download_acervo.py --tipo pdf
-
-# Baixar apenas os Áudios das Aulas em MP3
-uv run python scripts/download_acervo.py --tipo audio
-
-# Filtrar por categoria específica (ex: mathesis-megiste, filosofia-concreta)
-uv run python scripts/download_acervo.py --categoria mathesis-megiste
-
-# Baixar todo o acervo completo (3.5 GB)
 uv run python scripts/download_acervo.py --tipo all
-```
 
-### 3. Validação de Integridade e Testes Automatizados
-
-O projeto conta com suíte de testes unitários (`pytest`), validação estrita de tipos (`mypy`) e formatação/linting (`ruff`):
-
-```bash
-# Executar a validação dos catálogos JSON
+# Validação de catálogos, testes, lint e tipagem estrita
 uv run python scripts/validate_catalog.py
-
-# Verificar disponibilidade das URLs remotas (amostra de 5 links)
-uv run python scripts/check_media_links.py --sample 5
-
-# Executar a suíte de testes com pytest
 uv run pytest tests/ -v
-
-# Verificar conformidade com o linter ruff
 uv run ruff check .
-
-# Checagem de tipagem estrita com mypy
-uv run mypy scripts/
-```
-
----
-
-## 📂 Arquitetura do Repositório
-
-```
-acervo-mario-ferreira/
-├── pyproject.toml              # Configuração uv e dependências
-├── data/                       # Camada de Dados (JSONs tipados)
-│   ├── obras.json              # 131 livros catalogados com metadados
-│   ├── audios.json             # 90 conferências históricas catalogadas
-│   ├── artigos_teses.json      # Teses universitárias e fortuna crítica
-│   ├── jornais.json            # Imprensa histórica e debates
-│   ├── cronologia.json         # Linha do tempo biográfica
-│   └── guia_estudos.json       # Trilha de aprendizagem em 4 níveis
-├── scripts/                    # Utilitários de automação em Python
-│   ├── download_acervo.py      # CLI profissional para download local
-│   ├── build_catalog.py        # Gerador dos catálogos canônicos
-│   ├── validate_catalog.py     # Validador de consistência dos dados
-│   └── check_media_links.py    # Testador de saúde das URLs remotas
-├── tests/                      # Suíte de testes automatizados (pytest)
-│   ├── test_catalog_schema.py
-│   ├── test_downloader.py
-│   └── test_audio_metadata.py
-├── acervo/                     # Destino dos downloads locais (ignorado no git)
-│   ├── pdfs/
-│   └── audios/
-├── assets/                     # Estilos, scripts modulares e imagens
-│   ├── css/                    # Design System clássico (variables.css, main.css)
-│   └── js/                     # JS modular (app.js, library.js, player.js, data-service.js)
-├── index.html                  # Portal Web Principal
-└── README.md                   # Documentação do projeto
+uv run mypy scripts/ tests/
 ```
 
 ---

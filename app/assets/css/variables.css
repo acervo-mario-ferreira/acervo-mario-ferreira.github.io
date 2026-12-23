@@ -8,7 +8,7 @@
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Tema Claro (Padrão: Pergaminho & Bronze com contraste WCAG AA+) */
+  /* Tema Claro (Pergaminho & Bronze — WCAG AA+) */
   --bg-primary: #f8f6f0;
   --bg-secondary: #efeae0;
   --bg-card: #ffffff;
@@ -44,10 +44,10 @@
   --radius-md: 10px;
   --radius-lg: 14px;
   --transition: 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-  --header-height: 74px;
+  --header-height: 70px;
+  --bottom-nav-height: 62px;
 }
 
-/* Mapeamento da preferência do sistema quando não há override explícito para claro */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg-primary: #111419;
@@ -83,7 +83,6 @@
   }
 }
 
-/* Override explícito de esquema de cor sincronizado com <meta name="color-scheme"> */
 :root[data-theme="light"] {
   color-scheme: light;
 }

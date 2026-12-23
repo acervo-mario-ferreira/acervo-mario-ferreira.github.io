@@ -50,8 +50,8 @@ jobs:
 
       - name: Gerar site estático com nuxt-lite
         env:
-          NUXT_APP_BASE_URL: /acervo-mario-ferreira/
-          NUXT_PUBLIC_SITE_URL: https://helenosalgado.github.io/acervo-mario-ferreira
+          NUXT_APP_BASE_URL: /
+          NUXT_PUBLIC_SITE_URL: https://acervo-mario-ferreira.github.io
         run: bun run generate
 
       - name: Setup GitHub Pages

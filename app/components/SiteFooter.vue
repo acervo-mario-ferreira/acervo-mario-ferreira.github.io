@@ -26,7 +26,7 @@
         <ul class="footer-links">
           <li><strong>Mantido por:</strong> <a href="https://heleno.dev" target="_blank" rel="noopener noreferrer">heleno.dev</a></li>
           <li><strong>E-mail:</strong> <a href="mailto:contato@heleno.dev">contato@heleno.dev</a></li>
-          <li><strong>Código-fonte:</strong> <a href="https://github.com/HelenoSalgado/acervo-mario-ferreira" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+          <li><strong>Código-fonte:</strong> <a href="https://github.com/acervo-mario-ferreira/acervo-mario-ferreira.github.io" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
           <li><strong>Downloader CLI:</strong> <code>uv run python scripts/download_acervo.py</code></li>
         </ul>
       </div>

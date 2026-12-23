@@ -3,7 +3,7 @@ import { defineNuxtConfig } from 'nuxt/config';
 const rawBase = process.env.NUXT_APP_BASE_URL || '/';
 const baseURL = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 const siteUrl = (
-  process.env.NUXT_PUBLIC_SITE_URL || 'https://helenosalgado.github.io/acervo-mario-ferreira'
+  process.env.NUXT_PUBLIC_SITE_URL || 'https://acervo-mario-ferreira.github.io'
 ).replace(/\/+$/, '');
 
 const antiFoucScript = `(function(){try{var s=localStorage.getItem('mfs_theme');if(s==='light'||s==='dark'){document.documentElement.setAttribute('data-theme',s);var m=document.querySelector('meta[name="color-scheme"]');if(m)m.setAttribute('content',s);}}catch(e){}})();`;

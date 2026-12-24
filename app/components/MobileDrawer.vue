@@ -57,6 +57,13 @@ import { CATALOG_COUNTS } from '~/utils/catalog';
         <span class="mobile-nav-badge">{{ CATALOG_COUNTS.niveis }} níveis</span>
       </NuxtLink>
 
+      <NuxtLink to="/busca/" class="mobile-nav-link" data-nav-path="/busca/">
+        <span class="mobile-nav-link-main">
+          <IconSearch :size="20" />
+          Busca no Acervo
+        </span>
+      </NuxtLink>
+
       <NuxtLink to="/cronologia/" class="mobile-nav-link" data-nav-path="/cronologia/">
         <span class="mobile-nav-link-main">
           <IconClock :size="20" />

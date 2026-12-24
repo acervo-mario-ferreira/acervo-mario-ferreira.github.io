@@ -34,6 +34,7 @@ export class PdfReaderController {
   private readonly btnFullscreen: HTMLElement | null;
   private readonly iconFullscreen: HTMLElement | null;
   private readonly textFullscreen: HTMLElement | null;
+  private readonly btnExitFullscreen: HTMLElement | null;
   private readonly btnClose: HTMLElement | null;
 
   private isFullscreen = false;
@@ -56,6 +57,7 @@ export class PdfReaderController {
     this.btnFullscreen = document.getElementById('btnModalFullscreen');
     this.iconFullscreen = document.getElementById('iconFullscreen');
     this.textFullscreen = document.getElementById('textFullscreen');
+    this.btnExitFullscreen = document.getElementById('btnModalExitFullscreen');
     this.btnClose = document.getElementById('btnModalClose');
 
     this.bindEvents();
@@ -160,6 +162,8 @@ export class PdfReaderController {
     });
     if (this.textFullscreen) this.textFullscreen.textContent = 'Restaurar';
     if (this.iconFullscreen) this.iconFullscreen.innerHTML = ICON_EXIT_FS;
+    if (this.btnExitFullscreen) this.btnExitFullscreen.hidden = false;
+    this.btnExitFullscreen?.focus();
   }
 
   private exitFullscreen(): void {
@@ -170,6 +174,8 @@ export class PdfReaderController {
     }
     if (this.textFullscreen) this.textFullscreen.textContent = 'Tela Cheia';
     if (this.iconFullscreen) this.iconFullscreen.innerHTML = ICON_ENTER_FS;
+    if (this.btnExitFullscreen) this.btnExitFullscreen.hidden = true;
+    this.btnFullscreen?.focus();
   }
 
   private bindEvents(): void {
@@ -190,6 +196,7 @@ export class PdfReaderController {
 
     this.btnClose?.addEventListener('click', () => this.close());
     this.btnFullscreen?.addEventListener('click', () => this.toggleFullscreen());
+    this.btnExitFullscreen?.addEventListener('click', () => this.exitFullscreen());
     this.switchViewerBtn?.addEventListener('click', () => this.switchViewerMode());
 
     this.frame?.addEventListener('load', () => {
@@ -198,6 +205,12 @@ export class PdfReaderController {
         this.loadingEl.hidden = true;
         this.loadingEl.classList.add('is-hidden');
       }
+    });
+
+    this.dialog.addEventListener('cancel', (event) => {
+      if (!this.isFullscreen) return;
+      event.preventDefault();
+      this.exitFullscreen();
     });
 
     this.dialog.addEventListener('close', () => {
@@ -233,14 +246,22 @@ export class PdfReaderController {
       });
     }
 
-    window.addEventListener('keydown', (event) => {
-      if (!this.dialog?.open) return;
-      const tag = (event.target as HTMLElement | null)?.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-      if (event.key === 'f' || event.key === 'F') {
-        event.preventDefault();
-        this.toggleFullscreen();
-      }
-    });
+    window.addEventListener(
+      'keydown',
+      (event) => {
+        if (!this.dialog?.open) return;
+        const tag = (event.target as HTMLElement | null)?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (event.key === 'f' || event.key === 'F') {
+          event.preventDefault();
+          this.toggleFullscreen();
+        }
+        if (event.key === 'Escape' && this.isFullscreen) {
+          event.preventDefault();
+          this.exitFullscreen();
+        }
+      },
+      true,
+    );
   }
 }

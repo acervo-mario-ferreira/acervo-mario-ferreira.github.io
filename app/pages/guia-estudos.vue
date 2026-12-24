@@ -12,7 +12,7 @@ const enrichedLevels = GUIA_ESTUDOS.map((level) => ({
   ...level,
   books: level.obras_recomendadas.map((b) => ({
     ...b,
-    matched: findBookForGuide(b.titulo),
+    matched: findBookForGuide(b.titulo, b.obra_id),
   })),
   audios: level.audios_recomendados.map((label) => ({
     label,
@@ -48,7 +48,7 @@ const enrichedLevels = GUIA_ESTUDOS.map((level) => ({
 
           <div class="timeline-books-list">
             <h3 class="timeline-subhead">Obras Recomendadas</h3>
-            <template v-for="book in g.books" :key="book.titulo">
+            <template v-for="book in g.books" :key="book.obra_id">
               <button
                 v-if="book.matched && book.matched.formato === 'PDF'"
                 type="button"
@@ -69,7 +69,7 @@ const enrichedLevels = GUIA_ESTUDOS.map((level) => ({
 
               <NuxtLink
                 v-else
-                :to="`/biblioteca/?busca=${encodeURIComponent(book.titulo.split('(')[0]?.trim() || book.titulo)}`"
+                :to="`/biblioteca/?busca=${encodeURIComponent(book.titulo)}`"
                 class="timeline-book-btn"
               >
                 <span>

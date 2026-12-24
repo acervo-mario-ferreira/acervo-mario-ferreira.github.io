@@ -4,7 +4,7 @@ import { AUDIOS, CATALOG_COUNTS, OBRAS } from '~/utils/catalog';
 usePageSeo({
   title: 'Acervo Mário Ferreira dos Santos | Filosofia Concreta',
   description:
-    'Portal de pesquisa, biblioteca digital com 131 volumes, fonoteca com 90 aulas gravadas, fortuna crítica e guia de estudos de Mário Ferreira dos Santos.',
+    `Portal de pesquisa, biblioteca digital com ${CATALOG_COUNTS.books} obras, fonoteca com ${CATALOG_COUNTS.audios} aulas gravadas, fortuna crítica e guia de estudos de Mário Ferreira dos Santos.`,
   path: '/',
 });
 
@@ -62,7 +62,7 @@ const featuredAudios = featuredAudioCodes
           <div class="hero-metrics" aria-label="Resumo quantitativo do acervo">
             <div class="hero-metric">
               <span class="hero-metric-value">{{ CATALOG_COUNTS.books }}</span>
-              <span class="hero-metric-label">Volumes &amp; Textos</span>
+              <span class="hero-metric-label">Obras &amp; Textos</span>
             </div>
             <div class="hero-metric">
               <span class="hero-metric-value">{{ CATALOG_COUNTS.audios }}</span>
@@ -126,7 +126,7 @@ const featuredAudios = featuredAudioCodes
           <div>
             <div class="hub-card-top">
               <span class="hub-icon"><IconBook :size="22" /></span>
-              <span class="hub-count">{{ CATALOG_COUNTS.books }} volumes</span>
+              <span class="hub-count">{{ CATALOG_COUNTS.books }} obras</span>
             </div>
             <h3 class="hub-title">Biblioteca Digital</h3>
             <p class="hub-desc">
@@ -237,7 +237,7 @@ const featuredAudios = featuredAudioCodes
           </p>
         </div>
         <NuxtLink to="/biblioteca/" class="btn btn-outline btn-sm">
-          <span>Ver todos os {{ CATALOG_COUNTS.books }} volumes</span>
+          <span>Ver todas as {{ CATALOG_COUNTS.books }} obras</span>
           <IconArrowRight :size="15" />
         </NuxtLink>
       </div>
@@ -288,7 +288,7 @@ const featuredAudios = featuredAudioCodes
               </span>
             </div>
           </div>
-          <span class="track-dur">{{ audio.tamanho_formatado }}</span>
+          <span class="track-dur">{{ audio.duracao_formatada }}</span>
         </button>
       </div>
     </section>

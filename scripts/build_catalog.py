@@ -48,7 +48,11 @@ def sanitize_title(filename: str) -> str:
     name = re.sub(r"^Mário_Ferreira_dos_Santos[_-]", "", name, flags=re.IGNORECASE)
     name = re.sub(r"[-_]+", " ", name)
     name = re.sub(r"\s+", " ", name)
-    return name.strip()
+    name = name.replace("Ã©", "é").replace("Ã³", "ó").replace("Ã¡", "á")
+    name = re.sub(r"\s*\(?[A-Fa-f0-9]{8}\)?\s*", " ", name)
+    name = re.sub(r"\blivro completo\b", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"\s+", " ", name)
+    return name.strip(" -")
 
 
 def determine_category_obra(title: str, path: str) -> str:
@@ -244,7 +248,7 @@ def build_audios_catalog(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
             serie = "Dialética Concreta"
             categoria = "dialetica"
         else:
-            codigo = stem[:12]
+            codigo = stem
             titulo = sanitize_title(stem)
             serie = "Aulas e Conferências Avulsas"
             categoria = "geral"

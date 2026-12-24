@@ -5,8 +5,11 @@
     "periodico": "Folha da Manhã (atual Folha de S.Paulo)",
     "data": "1954-08-15",
     "autor": "Mário Ferreira dos Santos",
-    "descricao": "Artigo dominical discutindo o papel do filósofo independente em épocas de crise civilizacional e a decadência das ideologias mecanicistas frente à espiritualidade clássica.",
-    "topicos": ["Crise da Cultura", "Filosofia e Vida", "Espiritualismo"]
+    "descricao": "Artigo dominical discutindo o papel do filósofo independente em épocas de crise civilizacional e a decadência das ideologias mecanicistas frente à espiritualidade clássica. O fascículo original não está digitalizado neste acervo.",
+    "topicos": ["Crise da Cultura", "Filosofia e Vida", "Espiritualismo"],
+    "link": "https://acervo.folha.uol.com.br/",
+    "link_rotulo": "Consultar o Acervo Folha",
+    "link_externo": true
   },
   {
     "id": "jornal-diario-noticias-1958",
@@ -14,8 +17,11 @@
     "periodico": "Diário de Notícias",
     "data": "1958-11-03",
     "autor": "Mário Ferreira dos Santos",
-    "descricao": "Síntese dos argumentos de 'Análise Dialética do Marxismo', demonstrando as contradições intrínsecas da dialética hegeliana transposta mecanicamente à matéria por Marx e Engels.",
-    "topicos": ["Marxismo", "Dialética Concreta", "Crítica Filosófica"]
+    "descricao": "Síntese dos argumentos de Análise Dialética do Marxismo, demonstrando as contradições intrínsecas da dialética hegeliana transposta mecanicamente à matéria por Marx e Engels. O recorte de jornal não está digitalizado neste acervo.",
+    "topicos": ["Marxismo", "Dialética Concreta", "Crítica Filosófica"],
+    "link": "/biblioteca/?busca=An%C3%A1lise%20Dial%C3%A9tica%20do%20Marxismo",
+    "link_rotulo": "Ler Análise Dialética do Marxismo",
+    "link_externo": false
   },
   {
     "id": "debate-caio-prado-1952",
@@ -23,8 +29,11 @@
     "periodico": "Registros Históricos e Testemunhos Orais",
     "data": "1952-05-20",
     "autor": "Crônica Histórica",
-    "descricao": "O memorável encontro e debate público onde Mário Ferreira dos Santos redarguiu de improviso o principal teórico comunista brasileiro da época, demonstrando domínio incomparável sobre os próprios textos de Marx e Proudhon.",
-    "topicos": ["História Intelectual", "Caio Prado Júnior", "Anarquismo Social", "Proudhon"]
+    "descricao": "O memorável encontro e debate público onde Mário Ferreira dos Santos redarguiu de improviso o principal teórico comunista brasileiro da época, demonstrando domínio incomparável sobre os próprios textos de Marx e Proudhon. Não há gravação nem ata pública neste acervo.",
+    "topicos": ["História Intelectual", "Caio Prado Júnior", "Anarquismo Social", "Proudhon"],
+    "link": "/mario-ferreira-dos-santos-e-o-nosso-futuro/",
+    "link_rotulo": "Ler o ensaio de Olavo de Carvalho",
+    "link_externo": false
   },
   {
     "id": "inquerito-ladusans-1967",
@@ -33,6 +42,9 @@
     "data": "1967-09-12",
     "autor": "Pe. Stanislavs Ladusãns e Mário Ferreira dos Santos",
     "descricao": "Gravação histórica em que Mário responde minuciosamente ao questionário sobre o estado da filosofia no Brasil, sua teoria da Mathesis e a relação entre Filosofia Concreta e a Escolástica Tomista.",
-    "topicos": ["Tomismo", "Filosofia no Brasil", "Inquérito Nacional"]
+    "topicos": ["Tomismo", "Filosofia no Brasil", "Inquérito Nacional"],
+    "link": "/fonoteca/?aula=MFS32",
+    "link_rotulo": "Ouvir a gravação MFS32",
+    "link_externo": false
   }
 ]

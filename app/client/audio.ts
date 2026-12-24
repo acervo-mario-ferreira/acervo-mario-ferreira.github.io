@@ -4,6 +4,7 @@
  */
 
 import { escapeHtml, formatTime, normalizeText } from '../utils/text';
+import { readParam, writeParams } from './urlState';
 
 const AUDIO_STORAGE_KEY = 'mfs_audio_state';
 
@@ -74,6 +75,8 @@ export class GlobalAudioController {
 
     this.restorePreferences();
     this.bindGlobalEvents();
+    this.bindMediaSession();
+    this.bindKeyboardShortcuts();
   }
 
   private restorePreferences(): void {
@@ -177,19 +180,21 @@ export class GlobalAudioController {
       .filter((t): t is TrackRef => t !== null);
 
     // Verifica query param ?aula=MFS14
-    const params = new URLSearchParams(window.location.search);
-    const aulaParam = params.get('aula');
+    const aulaParam = readParam('aula');
     if (aulaParam) {
       const norm = normalizeText(aulaParam);
       const match = this.playlist.find(
-        (t) => normalizeText(t.code) === norm || normalizeText(t.id).includes(norm)
+        (t) =>
+          normalizeText(t.code) === norm ||
+          normalizeText(t.code).startsWith(`${norm}-`) ||
+          normalizeText(t.id).includes(norm)
       );
       if (match) {
         this.loadTrack(match, true);
       }
     } else if (!this.currentTrack && this.playlist.length > 0) {
       const defaultTrack =
-        this.playlist.find((t) => t.code === 'MFS04') ?? this.playlist[0];
+        this.playlist.find((t) => t.code === 'MFS01') ?? this.playlist[0];
       if (defaultTrack) {
         this.loadTrack(defaultTrack, false);
       }
@@ -268,6 +273,21 @@ export class GlobalAudioController {
     let currentCategory = 'todas';
     let searchQuery = '';
 
+    const initialQuery = readParam('busca');
+    const initialCategory = readParam('categoria');
+    if (initialQuery && searchInput) {
+      searchQuery = initialQuery;
+      searchInput.value = initialQuery;
+    }
+    if (initialCategory && chips.some((chip) => chip.dataset.category === initialCategory)) {
+      currentCategory = initialCategory;
+      chips.forEach((chip) => {
+        const active = chip.dataset.category === currentCategory;
+        chip.classList.toggle('active', active);
+        chip.setAttribute('aria-pressed', String(active));
+      });
+    }
+
     const applyFilters = (): void => {
       const q = normalizeText(searchQuery);
       let visible = 0;
@@ -278,6 +298,12 @@ export class GlobalAudioController {
         const show = matchCat && matchSearch;
         btn.classList.toggle('is-hidden', !show);
         if (show) visible += 1;
+      });
+
+      writeParams({
+        busca: searchQuery || null,
+        categoria: currentCategory === 'todas' ? null : currentCategory,
+        aula: readParam('aula') || null,
       });
 
       const hasFilter = currentCategory !== 'todas' || q.length > 0;
@@ -353,6 +379,7 @@ export class GlobalAudioController {
     this.syncFonotecaPlayerUI();
     this.updateProgressUI(0, 0, 0);
     this.persistState(true);
+    this.syncMediaSession(track);
 
     if (autoPlay) {
       this.miniDismissed = false;
@@ -408,26 +435,79 @@ export class GlobalAudioController {
     this.persistState(true);
   }
 
+  private visiblePlaylist(): TrackRef[] {
+    const buttons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('#playlistContainer .audio-track-item')
+    );
+    if (buttons.length === 0) return this.playlist;
+    const visibleIds = new Set(
+      buttons.filter((btn) => !btn.classList.contains('is-hidden')).map((btn) => btn.dataset.audioId)
+    );
+    const visible = this.playlist.filter((track) => visibleIds.has(track.id));
+    return visible.length > 0 ? visible : this.playlist;
+  }
+
   private prev(): void {
     if (this.audio.currentTime > 4) {
       this.audio.currentTime = 0;
       return;
     }
-    if (!this.currentTrack || this.playlist.length === 0) return;
-    const idx = this.playlist.findIndex((t) => t.id === this.currentTrack?.id);
+    if (!this.currentTrack) return;
+    const list = this.visiblePlaylist();
+    const idx = list.findIndex((t) => t.id === this.currentTrack?.id);
     if (idx > 0) {
-      const prevTrack = this.playlist[idx - 1];
+      const prevTrack = list[idx - 1];
       if (prevTrack) this.loadTrack(prevTrack, true);
     }
   }
 
   private next(): void {
-    if (!this.currentTrack || this.playlist.length === 0) return;
-    const idx = this.playlist.findIndex((t) => t.id === this.currentTrack?.id);
-    if (idx !== -1 && idx + 1 < this.playlist.length) {
-      const nextTrack = this.playlist[idx + 1];
+    if (!this.currentTrack) return;
+    const list = this.visiblePlaylist();
+    const idx = list.findIndex((t) => t.id === this.currentTrack?.id);
+    if (idx !== -1 && idx + 1 < list.length) {
+      const nextTrack = list[idx + 1];
       if (nextTrack) this.loadTrack(nextTrack, true);
     }
+  }
+
+  private bindMediaSession(): void {
+    if (!('mediaSession' in navigator)) return;
+    navigator.mediaSession.setActionHandler('play', () => this.togglePlay());
+    navigator.mediaSession.setActionHandler('pause', () => this.audio.pause());
+    navigator.mediaSession.setActionHandler('previoustrack', () => this.prev());
+    navigator.mediaSession.setActionHandler('nexttrack', () => this.next());
+    navigator.mediaSession.setActionHandler('seekbackward', () => this.seekDelta(-15));
+    navigator.mediaSession.setActionHandler('seekforward', () => this.seekDelta(15));
+  }
+
+  private syncMediaSession(track: TrackRef): void {
+    if (!('mediaSession' in navigator)) return;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: track.title,
+      artist: 'Mário Ferreira dos Santos',
+      album: track.series,
+    });
+  }
+
+  private bindKeyboardShortcuts(): void {
+    window.addEventListener('keydown', (event) => {
+      const tag = (event.target as HTMLElement | null)?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (document.querySelector('dialog[open]')) return;
+      if (!this.currentTrack) return;
+
+      if (event.key === ' ' || event.code === 'Space') {
+        event.preventDefault();
+        this.togglePlay();
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        this.seekDelta(-15);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        this.seekDelta(15);
+      }
+    });
   }
 
   private syncMiniMeta(track: TrackRef): void {

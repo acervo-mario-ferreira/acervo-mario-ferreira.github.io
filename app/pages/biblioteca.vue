@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { BOOK_CATEGORIES, CATALOG_COUNTS, OBRAS } from '~/utils/catalog';
+import { BOOK_CATEGORIES, CATALOG_COUNTS, OBRAS_GRUPOS } from '~/utils/catalog';
 
 usePageSeo({
   title: 'Biblioteca Digital | Acervo Mário Ferreira dos Santos',
   description:
-    'Consulte, pesquise e leia online os 131 volumes digitalizados da obra de Mário Ferreira dos Santos e da Enciclopédia de Ciências Filosóficas.',
+    `Consulte, pesquise e leia online as ${CATALOG_COUNTS.books} obras digitalizadas de Mário Ferreira dos Santos, reunindo ${CATALOG_COUNTS.arquivos} arquivos da Enciclopédia de Ciências Filosóficas e demais textos.`,
   path: '/biblioteca/',
 });
 
@@ -22,7 +22,8 @@ const INITIAL_VISIBLE = 24;
         </nav>
         <h1 class="page-title">Obras Escritas &amp; Textos Digitalizados</h1>
         <p class="page-subtitle">
-          Consulte e leia online os {{ CATALOG_COUNTS.books }} volumes catalogados: Enciclopédia de Ciências Filosóficas, tratados metafísicos, ensaios e clássicos comentados.
+          {{ CATALOG_COUNTS.books }} obras catalogadas, com edições e formatos reunidos em cada ficha.
+          Há {{ CATALOG_COUNTS.arquivos }} arquivos digitalizados no acervo.
         </p>
       </div>
     </section>
@@ -30,15 +31,20 @@ const INITIAL_VISIBLE = 24;
     <section class="section" data-page-module="biblioteca">
       <div class="catalog-controls">
         <div class="search-row">
-          <div class="search-box">
+          <search class="search-box">
             <label for="searchBooksInput" class="sr-only">Pesquisar livros</label>
-            <IconSearch :size="20" />
+            <IconSearch :size="20" class="search-icon" />
             <input
               id="searchBooksInput"
               type="search"
+              name="busca"
               class="search-input"
               placeholder="Pesquisar título, tomo ou assunto (ex: logica, tomo 2, pitagoras)..."
               autocomplete="off"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              enterkeyhint="search"
             >
             <button
               id="btnClearBooksSearch"
@@ -49,7 +55,7 @@ const INITIAL_VISIBLE = 24;
             >
               <IconClose :size="15" />
             </button>
-          </div>
+          </search>
 
           <div class="catalog-toolbar-right">
             <label for="formatBooksSelect" class="sr-only">Filtrar por formato</label>
@@ -94,7 +100,7 @@ const INITIAL_VISIBLE = 24;
 
         <div class="catalog-meta-row">
           <div id="catalogStats" class="catalog-stats" role="status" aria-live="polite">
-            Exibindo {{ INITIAL_VISIBLE }} de {{ CATALOG_COUNTS.books }} volumes do acervo
+            Exibindo {{ INITIAL_VISIBLE }} de {{ CATALOG_COUNTS.books }} obras do acervo
           </div>
           <button id="btnResetBooksFilters" type="button" class="btn-reset-filters is-hidden" hidden>
             Limpar filtros
@@ -104,9 +110,10 @@ const INITIAL_VISIBLE = 24;
 
       <div id="booksGrid" class="books-grid">
         <BookCard
-          v-for="(obra, index) in OBRAS"
-          :key="obra.id"
-          :obra="obra"
+          v-for="(grupo, index) in OBRAS_GRUPOS"
+          :key="grupo.grupo"
+          :obra="grupo.preferida"
+          :edicoes="grupo.edicoes"
           :hidden-initially="index >= INITIAL_VISIBLE"
         />
         <div id="booksEmptyState" class="empty-state is-hidden">

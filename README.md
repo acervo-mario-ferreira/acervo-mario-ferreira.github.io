@@ -12,7 +12,8 @@ Portal de pesquisa, preservação cultural e centro de estudos dedicado à vida 
 O site é desenvolvido com **Nuxt 4 + Bun + TypeScript estrito** e compilado para HTML estático ultraleve com **[`nuxt-lite`](https://github.com/HelenoSalgado/nuxt-lite)** (runtime SPA de ~6 KB, CSS crítico inline e SEO otimizado), com deploy automático via **GitHub Actions** para o **GitHub Pages**:
 
 - **`/` (Home Editorial):** Apresentação, pilares filosóficos, acesso rápido por módulo e obras/conferências em destaque.
-- **`/biblioteca/` (131 Volumes):** Busca instantânea sem acentos, filtros por categoria e formato, ordenação, paginação progressiva e leitor de PDF em `<dialog>` nativo.
+- **`/biblioteca/` (74 obras, 131 arquivos):** Busca instantânea sem acentos, filtros por categoria e formato, ordenação, paginação progressiva e leitor de PDF em `<dialog>` nativo.
+- **`/busca/`:** Pesquisa única em livros, aulas, dissertações e registros de imprensa.
 - **`/fonoteca/` (90 Aulas):** Player histórico com controle de velocidade (`0.75x`–`2.0x`), volume, persistência em `localStorage` e **mini-player global contínuo** que permanece tocando durante a navegação entre páginas.
 - **`/fortuna-critica/`:** Teses, dissertações, imprensa histórica e o ensaio completo *Mário Ferreira dos Santos e o Nosso Futuro* (`/mario-ferreira-dos-santos-e-o-nosso-futuro/`).
 - **`/guia-estudos/`:** Roteiro pedagógico interativo em 4 níveis com abertura direta de PDFs e aulas.

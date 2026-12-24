@@ -54,7 +54,14 @@ def test_study_guide_recommendations_resolve_in_catalogs() -> None:
     norm_audios = [(_normalize(a["codigo"]), _normalize(a["titulo"])) for a in audios]
 
     for nivel in guia:
+        obra_ids = {o["id"] for o in obras}
         for book in nivel["obras_recomendadas"]:
+            obra_id = book.get("obra_id")
+            if obra_id:
+                assert obra_id in obra_ids, (
+                    f"obra_id do guia ausente em obras.json: {obra_id}"
+                )
+                continue
             query = _normalize(book["titulo"].split("(")[0].split("/")[0])
             assert any(query in t for t in norm_obras), (
                 f"Obra recomendada no guia não encontrada em obras.json: {book['titulo']}"
@@ -76,7 +83,10 @@ def test_nuxt_pages_assets_and_workflow_exist() -> None:
         "guia-estudos.vue",
         "cronologia.vue",
         "mario-ferreira-dos-santos-e-o-nosso-futuro.vue",
+        "busca.vue",
+        "404.vue",
     ]
+    assert (APP_DIR / "error.vue").is_file(), "Página de erro 404 ausente: app/error.vue"
     for page in expected_pages:
         assert (APP_DIR / "pages" / page).is_file(), f"Página Nuxt ausente: {page}"
 
@@ -88,3 +98,18 @@ def test_nuxt_pages_assets_and_workflow_exist() -> None:
     nuxt_cfg = (ROOT_DIR / "nuxt.config.ts").read_text(encoding="utf-8")
     assert "'nuxt-lite'" in nuxt_cfg
     assert "color-scheme" in nuxt_cfg
+    assert "tag === 'search'" in nuxt_cfg, (
+        "Vue 3.5 descarta <search> no SSR se a tag não for tratada como elemento nativo"
+    )
+
+
+def test_catalog_search_fields_exist_in_page_sources() -> None:
+    expected = {
+        "biblioteca.vue": "searchBooksInput",
+        "fonoteca.vue": "searchAudioInput",
+        "busca.vue": "searchGlobalInput",
+    }
+    for page, field_id in expected.items():
+        text = (APP_DIR / "pages" / page).read_text(encoding="utf-8")
+        assert f'id="{field_id}"' in text, f"Campo de busca ausente em {page}"
+        assert "<search" in text, f"Landmark <search> ausente em {page}"

@@ -4,6 +4,7 @@
  */
 
 import { normalizeText } from '../utils/text';
+import { readParam, writeParams } from './urlState';
 
 const PAGE_SIZE = 24;
 
@@ -32,7 +33,6 @@ export function bindBibliotecaPage(): void {
   const cards = Array.from(gridEl.querySelectorAll<HTMLElement>('.book-card'));
   const totalBooks = cards.length;
 
-  // Em dispositivos móveis, recolhe o painel de categorias inicialmente para priorizar busca + resultados
   if (disclosure && window.innerWidth <= 860) {
     disclosure.open = false;
   }
@@ -43,13 +43,41 @@ export function bindBibliotecaPage(): void {
   let searchQuery = '';
   let visibleCount = PAGE_SIZE;
 
-  // Suporta ?busca=... na URL
-  const params = new URLSearchParams(window.location.search);
-  const initialQuery = params.get('busca');
+  const initialQuery = readParam('busca');
+  const initialCategory = readParam('categoria');
+  const initialFormat = readParam('formato');
+  const initialSort = readParam('ordem');
+
   if (initialQuery && searchInput) {
     searchQuery = initialQuery;
     searchInput.value = initialQuery;
   }
+  if (initialCategory && chips.some((chip) => chip.dataset.category === initialCategory)) {
+    currentCategory = initialCategory;
+  }
+  if (initialFormat === 'pdf' || initialFormat === 'outros' || initialFormat === 'todos') {
+    currentFormat = initialFormat;
+    if (formatSelect) formatSelect.value = initialFormat;
+  }
+  if (['enciclopedia', 'az', 'za', 'menor', 'maior'].includes(initialSort)) {
+    currentSort = initialSort;
+    if (sortSelect) sortSelect.value = initialSort;
+  }
+
+  chips.forEach((chip) => {
+    const active = chip.dataset.category === currentCategory;
+    chip.classList.toggle('active', active);
+    chip.setAttribute('aria-pressed', String(active));
+  });
+
+  const persistFilters = (): void => {
+    writeParams({
+      busca: searchQuery || null,
+      categoria: currentCategory === 'todas' ? null : currentCategory,
+      formato: currentFormat === 'todos' ? null : currentFormat,
+      ordem: currentSort === 'enciclopedia' ? null : currentSort,
+    });
+  };
 
   const sortCards = (list: HTMLElement[]): HTMLElement[] => {
     const sorted = [...list];
@@ -91,11 +119,13 @@ export function bindBibliotecaPage(): void {
     const matching: HTMLElement[] = [];
     ordered.forEach((card) => {
       const matchCat = currentCategory === 'todas' || card.dataset.category === currentCategory;
-      const isPdf = card.dataset.format === 'pdf';
+      const formats = (card.dataset.formats || card.dataset.format || '').split(',');
+      const hasPdf = formats.includes('pdf');
+      const hasOther = formats.some((format) => format && format !== 'pdf');
       const matchFormat =
         currentFormat === 'todos' ||
-        (currentFormat === 'pdf' && isPdf) ||
-        (currentFormat === 'outros' && !isPdf);
+        (currentFormat === 'pdf' && hasPdf) ||
+        (currentFormat === 'outros' && hasOther);
       const matchQuery = !q || (card.dataset.search || '').includes(q);
 
       if (matchCat && matchFormat && matchQuery) {
@@ -127,7 +157,7 @@ export function bindBibliotecaPage(): void {
     if (statsEl) {
       statsEl.textContent = hasFilter
         ? `${matching.length} ${matching.length === 1 ? 'obra encontrada' : 'obras encontradas'} (de ${totalBooks} no acervo)`
-        : `Exibindo ${shownCount} de ${totalBooks} volumes do acervo`;
+        : `Exibindo ${shownCount} de ${totalBooks} obras do acervo`;
     }
 
     if (loadMoreWrap) {
@@ -141,6 +171,8 @@ export function bindBibliotecaPage(): void {
         loadHintEl.textContent = `Mostrando ${shownCount} de ${matching.length} obras`;
       }
     }
+
+    persistFilters();
   };
 
   const resetFilters = (): void => {
@@ -211,5 +243,5 @@ export function bindBibliotecaPage(): void {
     });
   });
 
-  applyFilters(false);
+  applyFilters(currentSort !== 'enciclopedia');
 }

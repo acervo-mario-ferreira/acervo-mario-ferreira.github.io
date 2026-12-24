@@ -6,6 +6,7 @@
 
 import { GlobalAudioController } from './audio';
 import { bindBibliotecaPage } from './biblioteca';
+import { bindBuscaPage } from './busca';
 import { bindCriticaPage } from './critica';
 import { PdfReaderController } from './reader';
 import { ShellController } from './shell';
@@ -31,6 +32,7 @@ function bootstrap(): void {
     bindBibliotecaPage();
     audio.bindFonotecaPage();
     bindCriticaPage();
+    bindBuscaPage();
   };
 
   // Atalho "/" foca o campo de busca da página atual (Biblioteca ou Fonoteca)
@@ -42,7 +44,8 @@ function bootstrap(): void {
 
     const searchInput =
       document.getElementById('searchBooksInput') ||
-      document.getElementById('searchAudioInput');
+      document.getElementById('searchAudioInput') ||
+      document.getElementById('searchGlobalInput');
     if (searchInput) {
       event.preventDefault();
       searchInput.focus();

@@ -9,7 +9,7 @@ usePageSeo({
   path: '/fonoteca/',
 });
 
-const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
+const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS01') ?? AUDIOS[0];
 </script>
 
 <template>
@@ -30,6 +30,101 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
 
     <section class="section" data-page-module="fonoteca">
       <div class="audio-layout">
+        <!-- Playlist e Filtros -->
+        <div class="audio-list-panel">
+          <div class="catalog-controls">
+            <search class="search-box">
+              <label for="searchAudioInput" class="sr-only">Pesquisar aulas em áudio</label>
+              <IconSearch :size="20" class="search-icon" />
+              <input
+                id="searchAudioInput"
+                type="search"
+                name="busca"
+                class="search-input"
+                placeholder="Buscar tema, série ou código (ex: metafisica, MFS04, matese)..."
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="search"
+              >
+              <button
+                id="btnClearAudioSearch"
+                type="button"
+                class="btn-clear-search is-hidden"
+                aria-label="Limpar busca de áudios"
+                hidden
+              >
+                <IconClose :size="15" />
+              </button>
+            </search>
+
+            <div id="audioCategories" class="category-chips" role="group" aria-label="Séries da Fonoteca">
+              <button
+                v-for="cat in AUDIO_CATEGORIES"
+                :key="cat.slug"
+                type="button"
+                class="chip"
+                :class="{ active: cat.slug === 'todas' }"
+                :data-category="cat.slug"
+                :aria-pressed="cat.slug === 'todas' ? 'true' : 'false'"
+              >
+                {{ cat.label }}
+                <span class="chip-count">{{ cat.count }}</span>
+              </button>
+            </div>
+
+            <div class="catalog-meta-row">
+              <div id="audioStats" class="catalog-stats" role="status" aria-live="polite">
+                Exibindo todas as {{ CATALOG_COUNTS.audios }} gravações históricas
+              </div>
+              <button id="btnResetAudioFilters" type="button" class="btn-reset-filters is-hidden" hidden>
+                Limpar filtros
+              </button>
+            </div>
+          </div>
+
+          <div id="playlistContainer" class="playlist-container" role="list" aria-label="Lista de aulas gravadas">
+            <button
+              v-for="track in AUDIOS"
+              :key="track.id"
+              type="button"
+              role="listitem"
+              class="audio-track-item"
+              :class="{ active: track.id === defaultTrack?.id }"
+              :data-audio-id="track.id"
+              :data-category="track.categoria"
+              :data-audio-code="track.displayCode"
+              :data-audio-raw-code="track.codigo"
+              :data-audio-title="track.displayTitle"
+              :data-audio-series="track.serie"
+              :data-audio-url="track.url_stream"
+              :data-search="normalizeText(`${track.displayTitle} ${track.titulo} ${track.displayCode} ${track.codigo} ${track.serie}`)"
+            >
+              <div class="track-info">
+                <span class="track-indicator">
+                  <IconPlay :size="13" />
+                </span>
+                <div class="track-text">
+                  <span class="track-name">{{ track.displayTitle }}</span>
+                  <span class="track-sub">
+                    <span class="track-code">{{ track.displayCode }}</span>
+                    <span aria-hidden="true">/</span>
+                    <span>{{ track.serie }}</span>
+                  </span>
+                </div>
+              </div>
+              <span class="track-dur">{{ track.duracao_formatada }}</span>
+            </button>
+
+            <div id="audiosEmptyState" class="empty-state is-hidden">
+              <p>Nenhuma aula encontrada com os filtros selecionados.</p>
+              <button id="btnEmptyResetAudios" type="button" class="btn btn-outline btn-sm">
+                Mostrar todas as aulas
+              </button>
+            </div>
+          </div>
+        </div>
         <!-- Player em Destaque -->
         <div class="audio-now-playing" aria-label="Reprodutor de áudio principal">
           <div id="vinylRecord" class="vinyl-record" aria-hidden="true">
@@ -120,96 +215,6 @@ const defaultTrack = AUDIOS.find((a) => a.codigo === 'MFS04') ?? AUDIOS[0];
           </div>
         </div>
 
-        <!-- Playlist e Filtros -->
-        <div class="audio-list-panel">
-          <div class="catalog-controls">
-            <div class="search-box">
-              <label for="searchAudioInput" class="sr-only">Pesquisar aulas em áudio</label>
-              <IconSearch :size="20" />
-              <input
-                id="searchAudioInput"
-                type="search"
-                class="search-input"
-                placeholder="Buscar tema, série ou código (ex: metafisica, MFS04, matese)..."
-                autocomplete="off"
-              >
-              <button
-                id="btnClearAudioSearch"
-                type="button"
-                class="btn-clear-search is-hidden"
-                aria-label="Limpar busca de áudios"
-                hidden
-              >
-                <IconClose :size="15" />
-              </button>
-            </div>
-
-            <div id="audioCategories" class="category-chips" role="group" aria-label="Séries da Fonoteca">
-              <button
-                v-for="cat in AUDIO_CATEGORIES"
-                :key="cat.slug"
-                type="button"
-                class="chip"
-                :class="{ active: cat.slug === 'todas' }"
-                :data-category="cat.slug"
-                :aria-pressed="cat.slug === 'todas' ? 'true' : 'false'"
-              >
-                {{ cat.label }}
-                <span class="chip-count">{{ cat.count }}</span>
-              </button>
-            </div>
-
-            <div class="catalog-meta-row">
-              <div id="audioStats" class="catalog-stats" role="status" aria-live="polite">
-                Exibindo todas as {{ CATALOG_COUNTS.audios }} gravações históricas
-              </div>
-              <button id="btnResetAudioFilters" type="button" class="btn-reset-filters is-hidden" hidden>
-                Limpar filtros
-              </button>
-            </div>
-          </div>
-
-          <div id="playlistContainer" class="playlist-container" role="list" aria-label="Lista de aulas gravadas">
-            <button
-              v-for="track in AUDIOS"
-              :key="track.id"
-              type="button"
-              role="listitem"
-              class="audio-track-item"
-              :class="{ active: track.id === defaultTrack?.id }"
-              :data-audio-id="track.id"
-              :data-category="track.categoria"
-              :data-audio-code="track.displayCode"
-              :data-audio-raw-code="track.codigo"
-              :data-audio-title="track.displayTitle"
-              :data-audio-series="track.serie"
-              :data-audio-url="track.url_stream"
-              :data-search="normalizeText(`${track.displayTitle} ${track.titulo} ${track.displayCode} ${track.codigo} ${track.serie}`)"
-            >
-              <div class="track-info">
-                <span class="track-indicator">
-                  <IconPlay :size="13" />
-                </span>
-                <div class="track-text">
-                  <span class="track-name">{{ track.displayTitle }}</span>
-                  <span class="track-sub">
-                    <span class="track-code">{{ track.displayCode }}</span>
-                    <span aria-hidden="true">/</span>
-                    <span>{{ track.serie }}</span>
-                  </span>
-                </div>
-              </div>
-              <span class="track-dur">{{ track.tamanho_formatado }}</span>
-            </button>
-
-            <div id="audiosEmptyState" class="empty-state is-hidden">
-              <p>Nenhuma aula encontrada com os filtros selecionados.</p>
-              <button id="btnEmptyResetAudios" type="button" class="btn btn-outline btn-sm">
-                Mostrar todas as aulas
-              </button>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   </div>

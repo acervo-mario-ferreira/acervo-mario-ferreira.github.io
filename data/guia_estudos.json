@@ -6,15 +6,23 @@
     "obras_recomendadas": [
       {
         "titulo": "Filosofia e Cosmovisão",
+        "obra_id": "filosofia-e-cosmovisao-pdf",
         "motivo": "Apresenta os grandes problemas filosóficos de modo acessível, preparando o espírito para o estudo sistemático."
       },
       {
         "titulo": "Convite à Filosofia e à História da Filosofia",
+        "obra_id": "convite-a-filosofia-e-a-historia-da-filosofia-pdf",
         "motivo": "Excelente panorama propedêutico sobre a história das ideias ocidentais."
       },
       {
-        "titulo": "Curso de Integração Pessoal / Oratória e Retórica",
+        "titulo": "Curso de Integração Pessoal",
+        "obra_id": "curso-de-integracao-pessoal-pdf",
         "motivo": "Ferramental prático de formação intelectual, disciplina mental e clareza de raciocínio."
+      },
+      {
+        "titulo": "Curso de Oratória e Retórica",
+        "obra_id": "curso-de-oratoria-e-retorica-9-ed-pdf",
+        "motivo": "Treino de exposição clara, argumentação e domínio da palavra em público."
       }
     ],
     "audios_recomendados": ["MFS14 - Aula Explanativa", "MFS08 - Exemplos de Filosofias nos diversos períodos da História"]
@@ -26,14 +34,27 @@
     "obras_recomendadas": [
       {
         "titulo": "Lógica e Dialética",
+        "obra_id": "logica-e-dialetica-livro-completo-pdf",
         "motivo": "Tratado completo de lógica formal clássica, silogística e teoria da argumentação."
       },
       {
-        "titulo": "Métodos Lógicos e Dialéticos (Vols. I, II e III)",
-        "motivo": "A formulação da Decadialética (os dez campos de análise dialética) e da Pentadialética."
+        "titulo": "Métodos Lógicos e Dialéticos, vol. I",
+        "obra_id": "metodos-logicos-e-dialeticos-vol-i-pdf",
+        "motivo": "Primeiro volume da formulação da Decadialética e da Pentadialética."
+      },
+      {
+        "titulo": "Métodos Lógicos e Dialéticos, vol. II",
+        "obra_id": "metodos-logicos-e-dialeticos-vol-ii-pdf",
+        "motivo": "Continuidade do instrumental decadialético aplicado aos campos de análise."
+      },
+      {
+        "titulo": "Métodos Lógicos e Dialéticos, vol. III",
+        "obra_id": "metodos-logicos-e-dialeticos-vol-iii-pdf",
+        "motivo": "Fecho do tratado dos métodos lógicos e dialéticos."
       },
       {
         "titulo": "Teoria Geral das Tensões",
+        "obra_id": "teoria-geral-das-tensoes-pdf",
         "motivo": "Compreensão da dinâmica das oposições polares e estruturas tensionais dos entes."
       }
     ],
@@ -45,15 +66,28 @@
     "publico": "Para pesquisadores focados no núcleo do sistema filosófico e sua refutação do ceticismo e do niilismo.",
     "obras_recomendadas": [
       {
-        "titulo": "Filosofia Concreta (Tomos 1, 2 e 3)",
-        "motivo": "A dedução geométrica apodítica a partir do axioma primeiro: se algo é, algo há. O edifício ontológico completo."
+        "titulo": "Filosofia Concreta, vol. 1",
+        "obra_id": "filosofia-concreta-vol-1-logos-pdf",
+        "motivo": "A dedução geométrica apodítica a partir do axioma primeiro: se algo é, algo há."
+      },
+      {
+        "titulo": "Filosofia Concreta, vol. 2",
+        "obra_id": "filosofia-concreta-vol-2-logos-pdf",
+        "motivo": "Continuidade do edifício ontológico da Filosofia Concreta."
+      },
+      {
+        "titulo": "Filosofia Concreta, vol. 3",
+        "obra_id": "filosofia-concreta-vol-3-logos-pdf",
+        "motivo": "Fecho da demonstração ontológica nos três tomos da Logos."
       },
       {
         "titulo": "Ontologia e Cosmologia",
+        "obra_id": "ontologia-e-cosmologia-2-ed-de-4-pdf",
         "motivo": "Exame das categorias do ser, da substância, acidentes, espaço, tempo e causalidade no cosmos."
       },
       {
-        "titulo": "O Homem perante o Infinito (Teologia Racional)",
+        "titulo": "O Homem perante o Infinito",
+        "obra_id": "o-homem-perante-o-infinito-pdf",
         "motivo": "A demonstração racional da existência de Deus como Ser Necessário e Plenitude Ontológica."
       }
     ],
@@ -66,18 +100,22 @@
     "obras_recomendadas": [
       {
         "titulo": "A Sabedoria dos Princípios",
+        "obra_id": "a-sabedoria-dos-principios-pdf",
         "motivo": "Exposição dos primeiros princípios de inteligibilidade universal."
       },
       {
         "titulo": "A Sabedoria das Leis Eternas",
+        "obra_id": "a-sabedoria-das-leis-eternas-pdf",
         "motivo": "As leis que regem a totalidade dos entes possíveis e reais."
       },
       {
         "titulo": "Pitágoras e o Tema do Número",
+        "obra_id": "pitagoras-e-o-tema-do-numero-pdf",
         "motivo": "A revelação dos números como formas arquetípicas da ordem cósmica."
       },
       {
         "titulo": "Tratado de Simbólica",
+        "obra_id": "tratado-de-simbolica-pdf",
         "motivo": "A decifração dos símbolos universais, da analogia e da metafísica tradicional."
       }
     ],

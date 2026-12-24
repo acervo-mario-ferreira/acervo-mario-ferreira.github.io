@@ -18,7 +18,17 @@ DATA_DIR = BASE_DIR / "data"
 def validate_obras(data: list[dict[str, Any]]) -> list[str]:
     errors: list[str] = []
     seen_ids: set[str] = set()
-    required_fields = ["id", "titulo", "formato", "categoria", "url_download", "tamanho_bytes"]
+    required_fields = [
+        "id",
+        "titulo",
+        "formato",
+        "categoria",
+        "url_download",
+        "tamanho_bytes",
+        "grupo",
+        "edicao",
+        "preferida",
+    ]
 
     for idx, item in enumerate(data):
         item_id = item.get("id")
@@ -40,6 +50,9 @@ def validate_obras(data: list[dict[str, Any]]) -> list[str]:
         if not url.startswith("https://"):
             errors.append(f"Obras[{item_id}]: 'url_download' deve iniciar com https://")
 
+        if not isinstance(item.get("preferida"), bool):
+            errors.append(f"Obras[{item_id}]: 'preferida' deve ser booleano.")
+
     return errors
 
 
@@ -54,6 +67,7 @@ def validate_audios(data: list[dict[str, Any]]) -> list[str]:
         "categoria",
         "url_stream",
         "tamanho_bytes",
+        "duracao_segundos",
     ]
 
     for idx, item in enumerate(data):
@@ -76,6 +90,10 @@ def validate_audios(data: list[dict[str, Any]]) -> list[str]:
         if not url.startswith("https://"):
             errors.append(f"Áudios[{item_id}]: 'url_stream' deve iniciar com https://")
 
+        duration = item.get("duracao_segundos")
+        if not isinstance(duration, int) or duration <= 0:
+            errors.append(f"Áudios[{item_id}]: 'duracao_segundos' deve ser inteiro positivo.")
+
     return errors
 
 
@@ -91,7 +109,7 @@ def validate_artigos(data: list[dict[str, Any]]) -> list[str]:
 
 def validate_jornais(data: list[dict[str, Any]]) -> list[str]:
     errors: list[str] = []
-    required_fields = ["id", "titulo", "periodico", "descricao"]
+    required_fields = ["id", "titulo", "periodico", "descricao", "link", "link_rotulo"]
     for idx, item in enumerate(data):
         for field in required_fields:
             if not item.get(field):

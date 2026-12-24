@@ -5,7 +5,7 @@
     <SiteHeader />
     <MobileDrawer />
 
-    <main id="mainContent" class="page-main" data-page-content role="main">
+    <main id="mainContent" class="page-main" data-page-content role="main" tabindex="-1">
       <slot />
     </main>
 

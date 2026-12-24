@@ -30,6 +30,15 @@ const baseURL = config.public.baseURL as string;
       </nav>
 
       <div class="header-actions">
+        <NuxtLink
+          to="/busca/"
+          class="btn-header-search"
+          data-nav-path="/busca/"
+          aria-label="Buscar no acervo"
+        >
+          <IconSearch :size="20" />
+        </NuxtLink>
+
         <button
           id="btnThemeToggle"
           type="button"

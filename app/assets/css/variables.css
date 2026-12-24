@@ -46,6 +46,9 @@
   --transition: 0.22s cubic-bezier(0.16, 1, 0.3, 1);
   --header-height: 70px;
   --bottom-nav-height: 62px;
+
+  --scrollbar-thumb: #805c19;
+  --scrollbar-track: var(--bg-primary);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -80,6 +83,9 @@
     --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.32);
     --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.44);
     --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.6);
+
+    --scrollbar-thumb: #bba57a;
+    --scrollbar-track: var(--bg-primary);
   }
 }
 
@@ -119,4 +125,7 @@
   --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.32);
   --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.44);
   --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.6);
+
+  --scrollbar-thumb: #bba57a;
+  --scrollbar-track: var(--bg-primary);
 }

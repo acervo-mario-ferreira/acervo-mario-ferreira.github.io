@@ -1,7 +1,7 @@
 [
   {
     "id": "audio-11795239530f-11795239530f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795239530f",
+    "codigo": "REG-01",
     "titulo": "11795239530f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -13,11 +13,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 725,
+    "duracao_formatada": "12:05"
   },
   {
     "id": "audio-11795317920f-11795317920f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795317920f",
+    "codigo": "REG-02",
     "titulo": "11795317920f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -29,11 +31,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 785,
+    "duracao_formatada": "13:05"
   },
   {
     "id": "audio-11795347470f-11795347470f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795347470f",
+    "codigo": "REG-03",
     "titulo": "11795347470f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -45,11 +49,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 694,
+    "duracao_formatada": "11:34"
   },
   {
     "id": "audio-11795352640f-11795352640f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795352640f",
+    "codigo": "REG-04",
     "titulo": "11795352640f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -61,11 +67,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 632,
+    "duracao_formatada": "10:32"
   },
   {
     "id": "audio-11795447180f-11795447180f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795447180f",
+    "codigo": "REG-05",
     "titulo": "11795447180f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -77,11 +85,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 683,
+    "duracao_formatada": "11:23"
   },
   {
     "id": "audio-11795451530f-11795451530f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795451530f",
+    "codigo": "REG-06",
     "titulo": "11795451530f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -93,11 +103,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 728,
+    "duracao_formatada": "12:08"
   },
   {
     "id": "audio-11795456110f-11795456110f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795456110f",
+    "codigo": "REG-07",
     "titulo": "11795456110f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -109,11 +121,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 705,
+    "duracao_formatada": "11:45"
   },
   {
     "id": "audio-11795460940f-11795460940f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795460940f",
+    "codigo": "REG-08",
     "titulo": "11795460940f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -125,11 +139,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 510,
+    "duracao_formatada": "08:30"
   },
   {
     "id": "audio-11795469150f-11795469150f2c68a261ffabcd312cacb945fb1c0",
-    "codigo": "11795469150f",
+    "codigo": "REG-09",
     "titulo": "11795469150f2c68a261ffabcd312cacb945fb1c08",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -141,7 +157,9 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 486,
+    "duracao_formatada": "08:06"
   },
   {
     "id": "audio-as-leis-as-leis",
@@ -157,12 +175,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1380,
+    "duracao_formatada": "23:00"
   },
   {
     "id": "audio-cibernetica-cibernetica",
-    "codigo": "Cibernetica",
-    "titulo": "Cibernetica",
+    "codigo": "Cibernética",
+    "titulo": "Cibernética",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "CD´s/Pass/Cibernetica.mp3",
@@ -173,12 +193,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1795,
+    "duracao_formatada": "29:55"
   },
   {
     "id": "audio-concepcaodel-concepcaodeliberdade-em-sao-tomas-de-aqui",
-    "codigo": "Concepçaodel",
-    "titulo": "Concepçaodeliberdade em são tomas de aquino",
+    "codigo": "São Tomás",
+    "titulo": "Concepção de Liberdade em São Tomás de Aquino",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "CD´s/Pass/Concepçaodeliberdade em são tomas de aquino.mp3",
@@ -189,12 +211,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-conferencia-conferencia-sobre-chardin",
-    "codigo": "Conferencia ",
-    "titulo": "Conferencia sobre Chardin",
+    "codigo": "Chardin",
+    "titulo": "Conferência sobre Chardin",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "CD´s/Pass/Conferencia sobre Chardin.mp3",
@@ -205,11 +229,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1380,
+    "duracao_formatada": "23:00"
   },
   {
     "id": "audio-da-finalidad-da-finalidade",
-    "codigo": "Da Finalidad",
+    "codigo": "Finalidade",
     "titulo": "Da Finalidade",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -221,12 +247,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1090,
+    "duracao_formatada": "18:10"
   },
   {
     "id": "audio-das-ideias-e-das-ideias-eternas",
-    "codigo": "Das Idéias E",
-    "titulo": "Das Idéias Eternas",
+    "codigo": "Ideias Eternas",
+    "titulo": "Das Ideias Eternas",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "CD´s/Pass/Das Idéias Eternas.mp3",
@@ -237,12 +265,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1380,
+    "duracao_formatada": "23:00"
   },
   {
     "id": "audio-encontros-fi-encontros-filosoficos-4",
-    "codigo": "Encontros Fi",
-    "titulo": "Encontros Filosoficos 4",
+    "codigo": "Encontros 4",
+    "titulo": "Encontros Filosóficos 4",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "CD´s/Pass/Encontros Filosoficos 4.mp3",
@@ -253,11 +283,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1376,
+    "duracao_formatada": "22:56"
   },
   {
     "id": "audio-encontros-fi-encontros-filosoficos-3",
-    "codigo": "Encontros Fi",
+    "codigo": "Encontros 3",
     "titulo": "Encontros Filosóficos 3",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -269,11 +301,13 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1380,
+    "duracao_formatada": "23:00"
   },
   {
     "id": "audio-juventude-tr-juventude-transviada",
-    "codigo": "Juventude Tr",
+    "codigo": "Juventude",
     "titulo": "Juventude Transviada",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
@@ -285,12 +319,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1380,
+    "duracao_formatada": "23:00"
   },
   {
     "id": "audio-mfs-1-mfs-1",
-    "codigo": "mfs_1",
-    "titulo": "mfs 1",
+    "codigo": "MFS-A1",
+    "titulo": "MFS 1",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "mfs_1.mp3",
@@ -301,12 +337,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 530,
+    "duracao_formatada": "08:50"
   },
   {
     "id": "audio-mfs-2-mfs-2",
-    "codigo": "mfs_2",
-    "titulo": "mfs 2",
+    "codigo": "MFS-A2",
+    "titulo": "MFS 2",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "mfs_2.mp3",
@@ -317,12 +355,14 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 692,
+    "duracao_formatada": "11:32"
   },
   {
     "id": "audio-mfs-4-mfs-4",
-    "codigo": "mfs_4",
-    "titulo": "mfs 4",
+    "codigo": "MFS-A4",
+    "titulo": "MFS 4",
     "serie": "Aulas e Conferências Avulsas",
     "categoria": "geral",
     "caminho_arquivo": "mfs_4.mp3",
@@ -333,7 +373,9 @@
       "geral",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 800,
+    "duracao_formatada": "13:20"
   },
   {
     "id": "audio-mfs01-filosofia-antiga-e-simbolica",
@@ -349,12 +391,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 181,
+    "duracao_formatada": "03:01"
   },
   {
     "id": "audio-mfs02-palestra-no-centro-convivium-1964-parte-1",
-    "codigo": "MFS02",
-    "titulo": "Palestra no Centro Convivium, 1964 Parte 1",
+    "codigo": "MFS02-1",
+    "titulo": "Palestra no Centro Convivium, 1964 — Parte 1",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS02 - Palestra no Centro Convivium, 1964 Parte 1.mp3",
@@ -365,12 +409,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2412,
+    "duracao_formatada": "40:12"
   },
   {
     "id": "audio-mfs02-palestra-no-centro-convivium-1964-parte-2",
-    "codigo": "MFS02",
-    "titulo": "Palestra no Centro Convivium, 1964 Parte 2",
+    "codigo": "MFS02-2",
+    "titulo": "Palestra no Centro Convivium, 1964 — Parte 2",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS02 - Palestra no Centro Convivium, 1964 Parte 2.mp3",
@@ -381,12 +427,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2436,
+    "duracao_formatada": "40:36"
   },
   {
     "id": "audio-mfs02-palestra-no-centro-convivium-1964-parte-3",
-    "codigo": "MFS02",
-    "titulo": "Palestra no Centro Convivium, 1964 Parte 3",
+    "codigo": "MFS02-3",
+    "titulo": "Palestra no Centro Convivium, 1964 — Parte 3",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS02 - Palestra no Centro Convivium, 1964 Parte 3.mp3",
@@ -397,7 +445,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2445,
+    "duracao_formatada": "40:45"
   },
   {
     "id": "audio-mfs03-simbolica-e-religiao",
@@ -413,12 +463,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 695,
+    "duracao_formatada": "11:35"
   },
   {
     "id": "audio-mfs04-da-abstracao-e-da-metafisica",
     "codigo": "MFS04",
-    "titulo": "Da abstracao e da metafisica",
+    "titulo": "Da Abstração e da Metafísica",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS04 - Da abstracao e da metafisica.mp3",
@@ -429,7 +481,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 445,
+    "duracao_formatada": "07:25"
   },
   {
     "id": "audio-mfs05-simbolica-e-religiao-maconaria-templarios-e-rosa",
@@ -445,7 +499,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 689,
+    "duracao_formatada": "11:29"
   },
   {
     "id": "audio-mfs06-simbolica-e-ordem-religiosa-trecho",
@@ -461,12 +517,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 987,
+    "duracao_formatada": "16:27"
   },
   {
     "id": "audio-mfs07-simbolica-e-ordem-religiosa-hinduismo-budismo-sa",
     "codigo": "MFS07",
-    "titulo": "Simbólica e Ordem Religiosa Hinduísmo, Budismo, Santo Inácio",
+    "titulo": "Simbólica e Ordem Religiosa: Hinduísmo, Budismo, Santo Inácio",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS07 - Simbólica e Ordem Religiosa - Hinduísmo, Budismo, Santo Inácio.mp3",
@@ -477,12 +535,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 993,
+    "duracao_formatada": "16:33"
   },
   {
     "id": "audio-mfs08-exemplos-de-filosofias-nos-diversos-periodos-da-",
     "codigo": "MFS08",
-    "titulo": "Exemplos de Filosofias nos diversos períodos da Historia»",
+    "titulo": "Exemplos de Filosofias nos diversos períodos da História",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS08 - Mário Ferreira Dos Santos - Exemplos de Filosofias nos diversos períodos da Historia».mp3",
@@ -493,12 +553,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 733,
+    "duracao_formatada": "12:13"
   },
   {
     "id": "audio-mfs09-sobre-a-eternidade",
     "codigo": "MFS09",
-    "titulo": "Sobre a eternidade",
+    "titulo": "Sobre a Eternidade",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS09 - Sobre a eternidade.mp3",
@@ -509,7 +571,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 786,
+    "duracao_formatada": "13:06"
   },
   {
     "id": "audio-mfs10-filosofia-concreta",
@@ -525,12 +589,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1326,
+    "duracao_formatada": "22:06"
   },
   {
     "id": "audio-mfs11-filosofia-especulativa-e-filosofia-pratica",
     "codigo": "MFS11",
-    "titulo": "Filosofia Especulativa E Filosofia Prática",
+    "titulo": "Filosofia Especulativa e Filosofia Prática",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS11 - Filosofia Especulativa E Filosofia Prática.mp3",
@@ -541,7 +607,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 3114,
+    "duracao_formatada": "51:54"
   },
   {
     "id": "audio-mfs12-filosofos-portugueses",
@@ -557,7 +625,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 608,
+    "duracao_formatada": "10:08"
   },
   {
     "id": "audio-mfs13-infinito",
@@ -573,7 +643,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 789,
+    "duracao_formatada": "13:09"
   },
   {
     "id": "audio-mfs14-aula-explanativa",
@@ -589,12 +661,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1029,
+    "duracao_formatada": "17:09"
   },
   {
     "id": "audio-mfs15-a-luta-pelo-poder",
     "codigo": "MFS15",
-    "titulo": "A luta pelo poder",
+    "titulo": "A Luta pelo Poder",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS15 - A luta pelo poder.mp3",
@@ -605,7 +679,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 667,
+    "duracao_formatada": "11:07"
   },
   {
     "id": "audio-mfs16-neopositivismo-e-filosofia-concreta",
@@ -621,12 +697,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 727,
+    "duracao_formatada": "12:07"
   },
   {
     "id": "audio-mfs17-palestras-sobre-literatura-indu",
     "codigo": "MFS17",
-    "titulo": "Palestras sobre literatura Indu",
+    "titulo": "Palestras sobre Literatura Hindu",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS17 - Palestras sobre literatura Indu.mp3",
@@ -637,7 +715,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 659,
+    "duracao_formatada": "10:59"
   },
   {
     "id": "audio-mfs18-palestras-sobre-o-infinito",
@@ -653,7 +733,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1054,
+    "duracao_formatada": "17:34"
   },
   {
     "id": "audio-mfs19-palestra-sobre-a-psicologia",
@@ -669,7 +751,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1745,
+    "duracao_formatada": "29:05"
   },
   {
     "id": "audio-mfs20-palestras-sobre-sao-boaventura",
@@ -685,7 +769,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1838,
+    "duracao_formatada": "30:38"
   },
   {
     "id": "audio-mfs21-a-eternidade",
@@ -701,7 +787,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 790,
+    "duracao_formatada": "13:10"
   },
   {
     "id": "audio-mfs22-a-igreja-estoicismo-e-o-epicurismo",
@@ -717,7 +805,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 478,
+    "duracao_formatada": "07:58"
   },
   {
     "id": "audio-mfs23-o-eterno-retorno",
@@ -733,12 +823,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 472,
+    "duracao_formatada": "07:52"
   },
   {
     "id": "audio-mfs24-palestras-sobre-a-analogia-do-ser",
     "codigo": "MFS24",
-    "titulo": "Palestras Sobre a Analogia do Ser",
+    "titulo": "Palestras sobre a Analogia do Ser",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS24 - Palestras Sobre a Analogia do Ser.mp3",
@@ -749,7 +841,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1000,
+    "duracao_formatada": "16:40"
   },
   {
     "id": "audio-mfs25-simbolica-palestra-completa",
@@ -765,12 +859,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 5421,
+    "duracao_formatada": "1:30:21"
   },
   {
     "id": "audio-mfs26-repostas-e-perguntas-diversos",
     "codigo": "MFS26",
-    "titulo": "Repostas e perguntas diversos",
+    "titulo": "Respostas e Perguntas Diversas",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS26 - Repostas e perguntas diversos.mp3",
@@ -781,12 +877,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1979,
+    "duracao_formatada": "32:59"
   },
   {
     "id": "audio-mfs27-sobre-a-incredubilidade",
     "codigo": "MFS27",
-    "titulo": "Sobre a incredubilidade",
+    "titulo": "Sobre a Incredulidade",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS27 - Sobre a incredubilidade.mp3",
@@ -797,12 +895,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 561,
+    "duracao_formatada": "09:21"
   },
   {
     "id": "audio-mfs28-sobre-a-matematica",
     "codigo": "MFS28",
-    "titulo": "Sobre a matematica",
+    "titulo": "Sobre a Matemática",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS28 - Sobre a matematica.mp3",
@@ -813,12 +913,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 725,
+    "duracao_formatada": "12:05"
   },
   {
     "id": "audio-mfs29-sobre-a-verdade",
     "codigo": "MFS29",
-    "titulo": "Sobre a verdade",
+    "titulo": "Sobre a Verdade",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS29 - Sobre a verdade.mp3",
@@ -829,7 +931,9 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 835,
+    "duracao_formatada": "13:55"
   },
   {
     "id": "audio-mfs30-estudos-sobre-os-pensamentos",
@@ -845,12 +949,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1014,
+    "duracao_formatada": "16:54"
   },
   {
     "id": "audio-mfs31-sobre-o-ceticismo",
     "codigo": "MFS31",
-    "titulo": "Sobre o ceticismo",
+    "titulo": "Sobre o Ceticismo",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS31 - Sobre o ceticismo.mp3",
@@ -861,12 +967,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 113,
+    "duracao_formatada": "01:53"
   },
   {
     "id": "audio-mfs32-prof-dr-pe",
     "codigo": "MFS32",
-    "titulo": "Prof. Dr. Pe",
+    "titulo": "Inquérito Filosófico com o Pe. Stanislavs Ladusãns",
     "serie": "Conferências Temáticas (MFS01-32)",
     "categoria": "conferencias",
     "caminho_arquivo": "MFS32 - Prof. Dr. Pe.Stanislavs Ladusãns - Inquérito.mp3",
@@ -877,12 +985,14 @@
       "conferencias",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 3201,
+    "duracao_formatada": "53:21"
   },
   {
     "id": "audio-11-aulaeconomiamoderna-curso-de-economia-moderna-11-au",
-    "codigo": "11ªaulaeconomiamoderna",
-    "titulo": "Curso de Economia Moderna - 11ªaulaeconomiamoderna",
+    "codigo": "ECO-11",
+    "titulo": "11ª aula",
     "serie": "Curso de Economia Moderna",
     "categoria": "economia",
     "caminho_arquivo": "CD´s/Pass/11ªaulaeconomiamoderna.mp3",
@@ -893,12 +1003,14 @@
       "economia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-12-aulaeconomiamoderna-curso-de-economia-moderna-12-au",
-    "codigo": "12ªaulaeconomiamoderna",
-    "titulo": "Curso de Economia Moderna - 12ªaulaeconomiamoderna",
+    "codigo": "ECO-12",
+    "titulo": "12ª aula",
     "serie": "Curso de Economia Moderna",
     "categoria": "economia",
     "caminho_arquivo": "CD´s/Pass/12ªaulaeconomiamoderna.mp3",
@@ -909,12 +1021,14 @@
       "economia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-1-aulaeconomiamoderna-curso-de-economia-moderna-1-aula",
-    "codigo": "1ªaulaeconomiamoderna",
-    "titulo": "Curso de Economia Moderna - 1ªaulaeconomiamoderna",
+    "codigo": "ECO-01",
+    "titulo": "1ª aula",
     "serie": "Curso de Economia Moderna",
     "categoria": "economia",
     "caminho_arquivo": "CD´s/Pass/1ªaulaeconomiamoderna.mp3",
@@ -925,12 +1039,14 @@
       "economia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-2-aulaeconomiamoderna-curso-de-economia-moderna-2-aula",
-    "codigo": "2ªaulaeconomiamoderna",
-    "titulo": "Curso de Economia Moderna - 2ªaulaeconomiamoderna",
+    "codigo": "ECO-02",
+    "titulo": "2ª aula",
     "serie": "Curso de Economia Moderna",
     "categoria": "economia",
     "caminho_arquivo": "CD´s/Pass/2ªaulaeconomiamoderna.mp3",
@@ -941,12 +1057,14 @@
       "economia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-4-aulaeconomiamoderna-curso-de-economia-moderna-4-aula",
-    "codigo": "4ªaulaeconomiamoderna",
-    "titulo": "Curso de Economia Moderna - 4ªaulaeconomiamoderna",
+    "codigo": "ECO-04",
+    "titulo": "4ª aula",
     "serie": "Curso de Economia Moderna",
     "categoria": "economia",
     "caminho_arquivo": "CD´s/Pass/4ªaulaeconomiamoderna.mp3",
@@ -957,12 +1075,14 @@
       "economia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-matese-100-curso-de-matese-matese-100",
     "codigo": "Matese 100",
-    "titulo": "Curso de Matese - Matese 100",
+    "titulo": "Matese 100",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 100.mp3",
@@ -973,12 +1093,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-101-curso-de-matese-matese-101",
     "codigo": "Matese 101",
-    "titulo": "Curso de Matese - Matese 101",
+    "titulo": "Matese 101",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 101.mp3",
@@ -989,12 +1111,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-102-curso-de-matese-matese-102",
     "codigo": "Matese 102",
-    "titulo": "Curso de Matese - Matese 102",
+    "titulo": "Matese 102",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 102.mp3",
@@ -1005,12 +1129,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-103-curso-de-matese-matese-103",
     "codigo": "Matese 103",
-    "titulo": "Curso de Matese - Matese 103",
+    "titulo": "Matese 103",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 103.mp3",
@@ -1021,12 +1147,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-104-curso-de-matese-matese-104",
     "codigo": "Matese 104",
-    "titulo": "Curso de Matese - Matese 104",
+    "titulo": "Matese 104",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 104.mp3",
@@ -1037,12 +1165,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-107-curso-de-matese-matese-107",
     "codigo": "Matese 107",
-    "titulo": "Curso de Matese - Matese 107",
+    "titulo": "Matese 107",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 107.mp3",
@@ -1053,12 +1183,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-108-curso-de-matese-matese-108",
     "codigo": "Matese 108",
-    "titulo": "Curso de Matese - Matese 108",
+    "titulo": "Matese 108",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 108.mp3",
@@ -1069,12 +1201,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-109-curso-de-matese-matese-109",
     "codigo": "Matese 109",
-    "titulo": "Curso de Matese - Matese 109",
+    "titulo": "Matese 109",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 109.mp3",
@@ -1085,12 +1219,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-110-curso-de-matese-matese-110-2",
     "codigo": "Matese 110",
-    "titulo": "Curso de Matese - Matese 110",
+    "titulo": "Matese 110",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 110.mp3",
@@ -1101,12 +1237,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-110-curso-de-matese-matese-110",
     "codigo": "Matese 110+",
-    "titulo": "Curso de Matese - Matese 110+",
+    "titulo": "Matese 110+",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 110+.mp3",
@@ -1117,12 +1255,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-111-curso-de-matese-matese-111",
     "codigo": "Matese 111",
-    "titulo": "Curso de Matese - Matese 111",
+    "titulo": "Matese 111",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 111.mp3",
@@ -1133,12 +1273,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-112-curso-de-matese-matese-112",
     "codigo": "Matese 112",
-    "titulo": "Curso de Matese - Matese 112",
+    "titulo": "Matese 112",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 112.mp3",
@@ -1149,12 +1291,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1097,
+    "duracao_formatada": "18:17"
   },
   {
     "id": "audio-matese-72-curso-de-matese-matese-72",
     "codigo": "Matese 72",
-    "titulo": "Curso de Matese - Matese 72",
+    "titulo": "Matese 72",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 72.mp3",
@@ -1165,12 +1309,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4552,
+    "duracao_formatada": "1:15:52"
   },
   {
     "id": "audio-matese-73-curso-de-matese-matese-73",
     "codigo": "Matese 73",
-    "titulo": "Curso de Matese - Matese 73",
+    "titulo": "Matese 73",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 73.mp3",
@@ -1181,12 +1327,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4552,
+    "duracao_formatada": "1:15:52"
   },
   {
     "id": "audio-matese-74-curso-de-matese-matese-74",
     "codigo": "Matese 74",
-    "titulo": "Curso de Matese - Matese 74",
+    "titulo": "Matese 74",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 74.mp3",
@@ -1197,12 +1345,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4552,
+    "duracao_formatada": "1:15:52"
   },
   {
     "id": "audio-matese-75-curso-de-matese-matese-75",
     "codigo": "Matese 75",
-    "titulo": "Curso de Matese - Matese 75",
+    "titulo": "Matese 75",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 75.mp3",
@@ -1213,12 +1363,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4552,
+    "duracao_formatada": "1:15:52"
   },
   {
     "id": "audio-matese-76-curso-de-matese-matese-76",
     "codigo": "Matese 76",
-    "titulo": "Curso de Matese - Matese 76",
+    "titulo": "Matese 76",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 76.mp3",
@@ -1229,12 +1381,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4552,
+    "duracao_formatada": "1:15:52"
   },
   {
     "id": "audio-matese-78-curso-de-matese-matese-78",
     "codigo": "Matese 78",
-    "titulo": "Curso de Matese - Matese 78",
+    "titulo": "Matese 78",
     "serie": "Curso de Mathesis Megiste",
     "categoria": "matese",
     "caminho_arquivo": "CD´s/Pass/Matese 78.mp3",
@@ -1245,12 +1399,14 @@
       "matese",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4552,
+    "duracao_formatada": "1:15:52"
   },
   {
     "id": "audio-10-aula-psicologia-curso-de-psicologia-10-aula-psicolo",
-    "codigo": "10ªaula Psicologia",
-    "titulo": "Curso de Psicologia - 10ªaula Psicologia",
+    "codigo": "PSI-10",
+    "titulo": "10ª aula",
     "serie": "Curso de Psicologia",
     "categoria": "psicologia",
     "caminho_arquivo": "CD´s/Pass/10ªaula Psicologia.mp3",
@@ -1261,12 +1417,14 @@
       "psicologia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-10-aula-psicologiafita45-curso-de-psicologia-10-aula-p",
-    "codigo": "10º aula Psicologiafita45",
-    "titulo": "Curso de Psicologia - 10º aula Psicologiafita45",
+    "codigo": "PSI-10b",
+    "titulo": "10ª aula, fita 45",
     "serie": "Curso de Psicologia",
     "categoria": "psicologia",
     "caminho_arquivo": "CD´s/Pass/10º aula Psicologiafita45.mp3",
@@ -1277,12 +1435,14 @@
       "psicologia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-11-aulapsicologia-curso-de-psicologia-11-aulapsicologi",
-    "codigo": "11ºaulaPsicologia",
-    "titulo": "Curso de Psicologia - 11ºaulaPsicologia",
+    "codigo": "PSI-11",
+    "titulo": "11ª aula",
     "serie": "Curso de Psicologia",
     "categoria": "psicologia",
     "caminho_arquivo": "CD´s/Pass/11ºaulaPsicologia.mp3",
@@ -1293,12 +1453,14 @@
       "psicologia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-12-aulapsicologia-curso-de-psicologia-12-aulapsicologi",
-    "codigo": "12ªaulaPsicologia",
-    "titulo": "Curso de Psicologia - 12ªaulaPsicologia",
+    "codigo": "PSI-12",
+    "titulo": "12ª aula",
     "serie": "Curso de Psicologia",
     "categoria": "psicologia",
     "caminho_arquivo": "CD´s/Pass/12ªaulaPsicologia.mp3",
@@ -1309,12 +1471,14 @@
       "psicologia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-12-aulapsicologiaa3-curso-de-psicologia-12-aulapsicolo",
-    "codigo": "12ªaulaPsicologiaa3",
-    "titulo": "Curso de Psicologia - 12ªaulaPsicologiaa3",
+    "codigo": "PSI-12b",
+    "titulo": "12ª aula, lado A3",
     "serie": "Curso de Psicologia",
     "categoria": "psicologia",
     "caminho_arquivo": "CD´s/Pass/12ªaulaPsicologiaa3.mp3",
@@ -1325,12 +1489,14 @@
       "psicologia",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2435,
+    "duracao_formatada": "40:35"
   },
   {
     "id": "audio-1-aula-de-dialetica-concreta-da-sociologia-aulas-de-di",
-    "codigo": "1ª aula de dialética concreta da sociologia",
-    "titulo": "Aulas de Dialética Concreta - 1ª aula de dialética concreta da sociologia",
+    "codigo": "DIA-01",
+    "titulo": "1ª aula de dialética concreta da sociologia",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/1ª aula de dialética concreta da sociologia.mp3",
@@ -1341,12 +1507,14 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4513,
+    "duracao_formatada": "1:15:13"
   },
   {
     "id": "audio-2-aula-de-dialetica-concreta-da-sociologia-aulas-de-di",
-    "codigo": "2ª aula de dialética concreta da sociologia",
-    "titulo": "Aulas de Dialética Concreta - 2ª aula de dialética concreta da sociologia",
+    "codigo": "DIA-02",
+    "titulo": "2ª aula de dialética concreta da sociologia",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/2ª aula de dialética concreta da sociologia.mp3",
@@ -1357,12 +1525,14 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 3203,
+    "duracao_formatada": "53:23"
   },
   {
     "id": "audio-aula-de-dialetica-continuacao-aulas-de-dialetica-concr",
-    "codigo": "Aula de dialética (continuação)",
-    "titulo": "Aulas de Dialética Concreta - Aula de dialética (continuação)",
+    "codigo": "DIA-03",
+    "titulo": "Aula de dialética (continuação)",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/Aula de dialética (continuação).mp3",
@@ -1373,12 +1543,14 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 1368,
+    "duracao_formatada": "22:48"
   },
   {
     "id": "audio-dialetica-concreta-sao-bento-aulas-de-dialetica-concre",
-    "codigo": "Dialética concreta (são bento)",
-    "titulo": "Aulas de Dialética Concreta - Dialética concreta (são bento)",
+    "codigo": "DIA-04",
+    "titulo": "Dialética concreta (São Bento)",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/Dialética concreta (são bento).mp3",
@@ -1389,12 +1561,14 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 4314,
+    "duracao_formatada": "1:11:54"
   },
   {
     "id": "audio-dialetica-da-sociologia-aulas-de-dialetica-concreta-di",
-    "codigo": "Dialética da Sociologia",
-    "titulo": "Aulas de Dialética Concreta - Dialética da Sociologia",
+    "codigo": "DIA-05",
+    "titulo": "Dialética da Sociologia",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/Dialética da Sociologia.mp3",
@@ -1405,12 +1579,14 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 3588,
+    "duracao_formatada": "59:48"
   },
   {
     "id": "audio-dialetica-da-sociologia-2-aulas-de-dialetica-concreta-",
-    "codigo": "Dialética da Sociologia 2",
-    "titulo": "Aulas de Dialética Concreta - Dialética da Sociologia 2",
+    "codigo": "DIA-06",
+    "titulo": "Dialética da Sociologia 2",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/Dialética da Sociologia 2.mp3",
@@ -1421,12 +1597,14 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 2147,
+    "duracao_formatada": "35:47"
   },
   {
     "id": "audio-aula-de-dialetica-faculdade-n-s-medianeira-aulas-de-di",
-    "codigo": "aula de dialética faculdade n. s. medianeira",
-    "titulo": "Aulas de Dialética Concreta - aula de dialética faculdade n. s. medianeira",
+    "codigo": "DIA-07",
+    "titulo": "Aula de dialética, Faculdade N. S. Medianeira",
     "serie": "Dialética Concreta",
     "categoria": "dialetica",
     "caminho_arquivo": "CD´s/Pass/aula de dialética faculdade n. s. medianeira.mp3",
@@ -1437,6 +1615,8 @@
       "dialetica",
       "audio",
       "gravacao-historica"
-    ]
+    ],
+    "duracao_segundos": 3063,
+    "duracao_formatada": "51:03"
   }
 ]

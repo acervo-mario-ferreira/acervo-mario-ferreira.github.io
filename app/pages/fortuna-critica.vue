@@ -103,7 +103,24 @@ function isExternalLink(url: string): boolean {
           </div>
 
           <div class="article-footer">
-            <span class="press-archive-note">Registro catalogado — Hemeroteca Histórica</span>
+            <a
+              v-if="jornal.link_externo"
+              class="btn btn-outline btn-sm"
+              :href="jornal.link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>{{ jornal.link_rotulo }}</span>
+              <IconExternalLink :size="14" />
+            </a>
+            <NuxtLink
+              v-else
+              class="btn btn-outline btn-sm"
+              :to="jornal.link"
+            >
+              <span>{{ jornal.link_rotulo }}</span>
+              <IconArrowRight :size="14" />
+            </NuxtLink>
           </div>
         </article>
       </div>

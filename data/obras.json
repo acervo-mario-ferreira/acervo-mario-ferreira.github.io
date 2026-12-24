@@ -12,12 +12,16 @@
     "md5": "UV9utu1hTRMEcflJ7CcgKA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-cosmovisao"
+    ],
+    "grupo": "filosofia-e-cosmovisao",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "logica-e-dialetica-808abe83-pdf",
-    "titulo": "Lógica e Dialética (808ABE83)",
+    "titulo": "Lógica e Dialética",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": 2,
@@ -28,12 +32,16 @@
     "md5": "w0PPS94/9r9isNK7VEdqGA==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "Fragmento digital",
+    "preferida": false
   },
   {
     "id": "logica-e-dialetica-livro-completo-pdf",
-    "titulo": "Lógica e Dialética livro completo",
+    "titulo": "Lógica e Dialética",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": 2,
@@ -44,12 +52,16 @@
     "md5": "qu6WYyYtKJJKOatohuxSqw==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "Livro completo",
+    "preferida": true
   },
   {
     "id": "mfs-vol-02-logica-e-dialetica-enciclopedia-pdf",
-    "titulo": "MFS Vol 02 Lógica e Dialética Enciclopédia",
+    "titulo": "Lógica e Dialética",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": 2,
@@ -60,12 +72,16 @@
     "md5": "PQS2HpJsgWDZIExadDjt2g==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "Enciclopédia, vol. 2",
+    "preferida": false
   },
   {
     "id": "teoria-do-conhecimento-livro-completo-pdf",
-    "titulo": "Teoria do Conhecimento Livro completo",
+    "titulo": "Teoria do Conhecimento",
     "formato": "PDF",
     "categoria": "teoria-mente",
     "tomo_enciclopedia": 3,
@@ -76,8 +92,12 @@
     "md5": "xm64tw3ePQ+PNAdnfjmFng==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "teoria-do-conhecimento"
+    ],
+    "grupo": "teoria-do-conhecimento",
+    "edicao": "Livro completo",
+    "preferida": true
   },
   {
     "id": "ontologia-e-cosmologia-pdf",
@@ -92,12 +112,16 @@
     "md5": "s1vRtRRmHP3b0SubMYIXyg==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "ontologia-e-cosmologia"
+    ],
+    "grupo": "ontologia-e-cosmologia",
+    "edicao": "PDF",
+    "preferida": false
   },
   {
     "id": "ontologia-e-cosmologia-2-ed-de-4-pdf",
-    "titulo": "Ontologia e Cosmologia [2 ed. de 4]",
+    "titulo": "Ontologia e Cosmologia",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 4,
@@ -108,15 +132,19 @@
     "md5": "WQ2a5jTh4WxwxkV+H/X+tQ==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "ontologia-e-cosmologia"
+    ],
+    "grupo": "ontologia-e-cosmologia",
+    "edicao": "2ª edição",
+    "preferida": true
   },
   {
     "id": "convite-a-psicologia-pratica-pdf",
     "titulo": "Convite à Psicologia Prática",
     "formato": "PDF",
     "categoria": "teoria-mente",
-    "tomo_enciclopedia": 5,
+    "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/Mário Ferreira dos Santos - Convite à Psicologia Prática.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/M%C3%A1rio%20Ferreira%20dos%20Santos%20-%20Convite%20%C3%A0%20Psicologia%20Pr%C3%A1tica.pdf",
     "tamanho_bytes": 11207327,
@@ -124,8 +152,12 @@
     "md5": "If1u+vhHjUx3Qh8UZ7cYCg==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "convite-a-psicologia-pratica"
+    ],
+    "grupo": "convite-a-psicologia-pratica",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "psicologia-pdf",
@@ -140,12 +172,16 @@
     "md5": "Kwfx+PWwVarsOSP/PHz8Xw==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "psicologia"
+    ],
+    "grupo": "psicologia",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "psicologia-3-pdf",
-    "titulo": "Psicologia (3)",
+    "titulo": "Psicologia",
     "formato": "PDF",
     "categoria": "teoria-mente",
     "tomo_enciclopedia": 5,
@@ -156,12 +192,16 @@
     "md5": "wGEfSaR49r3RN4GF0dYWpw==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "psicologia"
+    ],
+    "grupo": "psicologia",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "sociologia-fundamental-e-etica-fundamental-livro-completo-pdf",
-    "titulo": "Sociologia Fundamental E Ética Fundamental Livro Completo",
+    "titulo": "Sociologia Fundamental e Ética Fundamental",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": 6,
@@ -172,8 +212,12 @@
     "md5": "YQAHRlWkSkqKswCcROH1FA==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "sociologia-fundamental-e-etica-fundamental"
+    ],
+    "grupo": "sociologia-fundamental-e-etica-fundamental",
+    "edicao": "Livro completo",
+    "preferida": true
   },
   {
     "id": "filosofia-da-crise-pdf",
@@ -188,12 +232,16 @@
     "md5": "M4ly61lkh8raCXNWJdmUQQ==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-da-crise"
+    ],
+    "grupo": "filosofia-da-crise",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofia-da-crise-pdf-2",
-    "titulo": "Filosofia da crise",
+    "titulo": "Filosofia da Crise",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": 7,
@@ -204,12 +252,16 @@
     "md5": "+nLDIfADZIO8d6qnKSS2Jw==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-da-crise"
+    ],
+    "grupo": "filosofia-da-crise",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "tratado-de-economia-volume-i-pdf",
-    "titulo": "Tratado De Economia Volume I",
+    "titulo": "Tratado de Economia, vol. I",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": 8,
@@ -220,12 +272,16 @@
     "md5": "kWQ83NxuRDnHeTCCM7VLnA==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "tratado-de-economia-vol-i"
+    ],
+    "grupo": "tratado-de-economia-vol-i",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "tratado-de-economia-2-livro-completo-pdf",
-    "titulo": "Tratado de Economia 2º livro completo",
+    "titulo": "Tratado de Economia, vol. II",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": 8,
@@ -236,8 +292,12 @@
     "md5": "jMI9U0cI5dFIIKDnllKchQ==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "tratado-de-economia-vol-ii"
+    ],
+    "grupo": "tratado-de-economia-vol-ii",
+    "edicao": "Livro completo",
+    "preferida": false
   },
   {
     "id": "tratado-de-economia-vol-i-pdf",
@@ -252,8 +312,12 @@
     "md5": "+FUQzovdaTV9VQVnKKLWWg==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "tratado-de-economia-vol-i"
+    ],
+    "grupo": "tratado-de-economia-vol-i",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "tratado-de-economia-vol-ii-pdf",
@@ -268,12 +332,16 @@
     "md5": "K3IoK1EYAFVWydT90TUNzA==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "tratado-de-economia-vol-ii"
+    ],
+    "grupo": "tratado-de-economia-vol-ii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "o-homem-perante-o-infinito-pdf",
-    "titulo": "O Homem Perante o Infinito",
+    "titulo": "O Homem perante o Infinito",
     "formato": "PDF",
     "categoria": "teologia-religiao",
     "tomo_enciclopedia": 9,
@@ -284,12 +352,16 @@
     "md5": "UjE8JWrAh6BKaVpZpEClVg==",
     "tags": [
       "teologia-religiao",
-      "pdf"
-    ]
+      "pdf",
+      "o-homem-perante-o-infinito"
+    ],
+    "grupo": "o-homem-perante-o-infinito",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "o-homem-perante-o-infinito-teologia-livro-completo-pdf",
-    "titulo": "O Homem perante o Infinito (Teologia) livro completo",
+    "titulo": "O Homem perante o Infinito",
     "formato": "PDF",
     "categoria": "teologia-religiao",
     "tomo_enciclopedia": 9,
@@ -300,12 +372,16 @@
     "md5": "ceIQn24ep/sXpC60XMxp1g==",
     "tags": [
       "teologia-religiao",
-      "pdf"
-    ]
+      "pdf",
+      "o-homem-perante-o-infinito"
+    ],
+    "grupo": "o-homem-perante-o-infinito",
+    "edicao": "Teologia, livro completo",
+    "preferida": false
   },
   {
     "id": "filosofia-concreta-tomo-ii-pdf",
-    "titulo": "Filosofia Concreta Tomo II",
+    "titulo": "Filosofia Concreta, vol. 2",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 10,
@@ -316,15 +392,19 @@
     "md5": "F5F4YYedCVvHD3iMiXO/Uw==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-vol-2"
+    ],
+    "grupo": "filosofia-concreta-vol-2",
+    "edicao": "Tomo II",
+    "preferida": false
   },
   {
     "id": "filosofia-concreta-dos-valores-pdf",
     "titulo": "Filosofia Concreta dos Valores",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
-    "tomo_enciclopedia": 10,
+    "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/09. [MFS] Filosofia Concreta dos Valores.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/09.%20%5BMFS%5D%20Filosofia%20Concreta%20dos%20Valores.pdf",
     "tamanho_bytes": 5012245,
@@ -332,12 +412,16 @@
     "md5": "LrUEeul9PWbz2yHAxJClHA==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-dos-valores"
+    ],
+    "grupo": "filosofia-concreta-dos-valores",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofia-concreta-vol-1-logos-pdf",
-    "titulo": "Filosofia Concreta, vol. 1 (Logos)",
+    "titulo": "Filosofia Concreta, vol. 1",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 10,
@@ -348,12 +432,16 @@
     "md5": "+YUHewyfIsqu1aGZf6Gueg==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-vol-1"
+    ],
+    "grupo": "filosofia-concreta-vol-1",
+    "edicao": "Logos",
+    "preferida": true
   },
   {
     "id": "filosofia-concreta-vol-2-logos-pdf",
-    "titulo": "Filosofia Concreta, vol. 2 (Logos)",
+    "titulo": "Filosofia Concreta, vol. 2",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 10,
@@ -364,12 +452,16 @@
     "md5": "whKsujJKyGmZz1DKuh0tow==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-vol-2"
+    ],
+    "grupo": "filosofia-concreta-vol-2",
+    "edicao": "Logos",
+    "preferida": true
   },
   {
     "id": "filosofia-concreta-vol-3-logos-pdf",
-    "titulo": "Filosofia Concreta, vol. 3 (Logos)",
+    "titulo": "Filosofia Concreta, vol. 3",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 10,
@@ -380,12 +472,16 @@
     "md5": "vkQ/2K056iYpt5NSALJpmw==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-vol-3"
+    ],
+    "grupo": "filosofia-concreta-vol-3",
+    "edicao": "Logos",
+    "preferida": true
   },
   {
     "id": "filosofia-concreta-tomo-1-pdf",
-    "titulo": "Filosofia concreta (tomo 1)",
+    "titulo": "Filosofia Concreta, vol. 1",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 10,
@@ -396,12 +492,16 @@
     "md5": "tge21epI/zpO9VWgn1ugSw==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-vol-1"
+    ],
+    "grupo": "filosofia-concreta-vol-1",
+    "edicao": "Tomo 1",
+    "preferida": false
   },
   {
     "id": "filosofia-concreta-tomo-3-pdf",
-    "titulo": "Filosofia concreta (tomo 3)",
+    "titulo": "Filosofia Concreta, vol. 3",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": 10,
@@ -412,12 +512,16 @@
     "md5": "LRsr9gAtymb54ln8ZNFRiQ==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-concreta-vol-3"
+    ],
+    "grupo": "filosofia-concreta-vol-3",
+    "edicao": "Tomo 3",
+    "preferida": false
   },
   {
     "id": "a-casa-das-paredes-geladas-logos-pdf",
-    "titulo": "A Casa das Paredes Geladas (Logos)",
+    "titulo": "A Casa das Paredes Geladas",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -428,8 +532,12 @@
     "md5": "cIL/Zg3nq8JTWGhvJ8StIQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "a-casa-das-paredes-geladas"
+    ],
+    "grupo": "a-casa-das-paredes-geladas",
+    "edicao": "Logos",
+    "preferida": true
   },
   {
     "id": "a-sabedoria-da-unidade-pdf",
@@ -444,8 +552,12 @@
     "md5": "fcNsx6BAkZoLJu2d5vgwVQ==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "a-sabedoria-da-unidade"
+    ],
+    "grupo": "a-sabedoria-da-unidade",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "a-sabedoria-das-leis-eternas-pdf",
@@ -460,12 +572,16 @@
     "md5": "DLMc7vPsP0/xTozKZ5owpQ==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "a-sabedoria-das-leis-eternas"
+    ],
+    "grupo": "a-sabedoria-das-leis-eternas",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "a-sabedoria-do-ser-e-do-nada-v-i-pdf",
-    "titulo": "A Sabedoria do Ser e do Nada V. I",
+    "titulo": "A Sabedoria do Ser e do Nada, vol. I",
     "formato": "PDF",
     "categoria": "mathesis-megiste",
     "tomo_enciclopedia": null,
@@ -476,12 +592,16 @@
     "md5": "RHG9SQKNpBvc+xc+coPW2g==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "a-sabedoria-do-ser-e-do-nada-vol-i"
+    ],
+    "grupo": "a-sabedoria-do-ser-e-do-nada-vol-i",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "a-sabedoria-do-ser-e-do-nada-v-ii-pdf",
-    "titulo": "A Sabedoria do Ser e do Nada V. II",
+    "titulo": "A Sabedoria do Ser e do Nada, vol. II",
     "formato": "PDF",
     "categoria": "mathesis-megiste",
     "tomo_enciclopedia": null,
@@ -492,12 +612,16 @@
     "md5": "yEHe1ECOHeZpX8pC2mHzEg==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "a-sabedoria-do-ser-e-do-nada-vol-ii"
+    ],
+    "grupo": "a-sabedoria-do-ser-e-do-nada-vol-ii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "a-sabedoria-do-ser-e-do-nada-volumes-i-ii-pdf",
-    "titulo": "A Sabedoria do Ser e do Nada Volumes I, II",
+    "titulo": "A Sabedoria do Ser e do Nada, vols. I e II",
     "formato": "PDF",
     "categoria": "mathesis-megiste",
     "tomo_enciclopedia": null,
@@ -508,8 +632,12 @@
     "md5": "EwBJG9IouwPuXbrY2DrSEQ==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "a-sabedoria-do-ser-e-do-nada-vols-i-ii"
+    ],
+    "grupo": "a-sabedoria-do-ser-e-do-nada-vols-i-ii",
+    "edicao": "Volumes reunidos",
+    "preferida": true
   },
   {
     "id": "a-sabedoria-dos-principios-pdf",
@@ -524,14 +652,18 @@
     "md5": "8q9nEKqMgeaQJ7XJ8YrPEQ==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "a-sabedoria-dos-principios"
+    ],
+    "grupo": "a-sabedoria-dos-principios",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "ale-m-do-bem-e-do-mal-prelu-dio-de-uma-filosofia-do-futuro-pdf",
-    "titulo": "Além do bem e do mal Prelúdio de uma filosofia do futuro",
+    "titulo": "Além do Bem e do Mal",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/Além do bem e do mal - Prelúdio de uma filosofia do futuro.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/Ale%CC%81m%20do%20bem%20e%20do%20mal%20-%20Prelu%CC%81dio%20de%20uma%20filosofia%20do%20futuro.pdf",
@@ -539,9 +671,13 @@
     "tamanho_formatado": "498 KB",
     "md5": "KVtaOMavTyE6cRVRKbEaxw==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "traducoes-comentadas",
+      "pdf",
+      "alem-do-bem-e-do-mal"
+    ],
+    "grupo": "alem-do-bem-e-do-mal",
+    "edicao": "Prelúdio de uma filosofia do futuro",
+    "preferida": true
   },
   {
     "id": "antologia-de-famosos-discursos-brasileiros-pdf",
@@ -556,8 +692,12 @@
     "md5": "+dXeuWcZluXTTlx5ZwFC0g==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "antologia-de-famosos-discursos-brasileiros"
+    ],
+    "grupo": "antologia-de-famosos-discursos-brasileiros",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "analise-dialetica-do-marxismo-pdf",
@@ -572,12 +712,16 @@
     "md5": "PFrlo3zt0v+Jmy36BkCYaA==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "analise-dialetica-do-marxismo"
+    ],
+    "grupo": "analise-dialetica-do-marxismo",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "analise-de-temas-sociais-02-pdf",
-    "titulo": "Análise de Temas Sociais 02",
+    "titulo": "Análise de Temas Sociais, vol. II",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -588,12 +732,16 @@
     "md5": "Ro3HNbDRyAA3pL9jJnAymw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "analise-de-temas-sociais-vol-ii"
+    ],
+    "grupo": "analise-de-temas-sociais-vol-ii",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "analise-de-temas-sociais-03-pdf",
-    "titulo": "Análise de Temas Sociais 03",
+    "titulo": "Análise de Temas Sociais, vol. III",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -604,12 +752,16 @@
     "md5": "MjAhTEg/iLycptUAaxVhVw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "analise-de-temas-sociais-vol-iii"
+    ],
+    "grupo": "analise-de-temas-sociais-vol-iii",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "analise-de-temas-sociais-vol-i-pdf",
-    "titulo": "Análise de Temas Sociais Vol I",
+    "titulo": "Análise de Temas Sociais, vol. I",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -620,12 +772,16 @@
     "md5": "TlN/XIFQOe3LhN0mkQ+gVA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "analise-de-temas-sociais-vol-i"
+    ],
+    "grupo": "analise-de-temas-sociais-vol-i",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "analise-de-temas-sociais-vol-ii-pdf",
-    "titulo": "Análise de Temas Sociais Vol II",
+    "titulo": "Análise de Temas Sociais, vol. II",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -636,12 +792,16 @@
     "md5": "Ro3HNbDRyAA3pL9jJnAymw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "analise-de-temas-sociais-vol-ii"
+    ],
+    "grupo": "analise-de-temas-sociais-vol-ii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "analise-de-temas-sociais-vol-iii-pdf",
-    "titulo": "Análise de Temas Sociais Vol III",
+    "titulo": "Análise de Temas Sociais, vol. III",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -652,14 +812,18 @@
     "md5": "MjAhTEg/iLycptUAaxVhVw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "analise-de-temas-sociais-vol-iii"
+    ],
+    "grupo": "analise-de-temas-sociais-vol-iii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "aristoteles-e-as-mutacoes-pdf",
-    "titulo": "Aristoteles e as Mutações",
+    "titulo": "Aristóteles e as Mutações",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/17. [MFS] Aristoteles e as Mutações.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/17.%20%5BMFS%5D%20Aristoteles%20e%20as%20Muta%C3%A7%C3%B5es.pdf",
@@ -667,13 +831,17 @@
     "tamanho_formatado": "147.4 MB",
     "md5": "qVnWDMnIMdv3Mp9ZY2aX6g==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "traducoes-comentadas",
+      "pdf",
+      "aristoteles-e-as-mutacoes"
+    ],
+    "grupo": "aristoteles-e-as-mutacoes",
+    "edicao": "Digitalização em alta resolução",
+    "preferida": false
   },
   {
     "id": "aristoteles-das-categorias-traducao-notas-e-comentarios-de-mfs-2ed-pdf",
-    "titulo": "Aristóteles Das Categorias Tradução Notas e Comentários de MFS 2ed",
+    "titulo": "Das Categorias, de Aristóteles",
     "formato": "PDF",
     "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
@@ -684,8 +852,12 @@
     "md5": "VTMmGkv9ZdVI+HmU0OuTpw==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "das-categorias-de-aristoteles"
+    ],
+    "grupo": "das-categorias-de-aristoteles",
+    "edicao": "Tradução, notas e comentários, 2ª ed.",
+    "preferida": true
   },
   {
     "id": "aristoteles-e-as-mutacoes-pdf-2",
@@ -700,8 +872,12 @@
     "md5": "X/vSQ3k5+yse+LqJPJmaOg==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "aristoteles-e-as-mutacoes"
+    ],
+    "grupo": "aristoteles-e-as-mutacoes",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "aspectos-dos-ciclos-culturais-pdf",
@@ -716,8 +892,12 @@
     "md5": "zQZMpNuH535YekWPOOr6Gg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "aspectos-dos-ciclos-culturais"
+    ],
+    "grupo": "aspectos-dos-ciclos-culturais",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "assim-deus-falou-aos-homens-e-apologos-pdf",
@@ -732,8 +912,12 @@
     "md5": "3BVtNyxyf8i7l7GmWjtglA==",
     "tags": [
       "teologia-religiao",
-      "pdf"
-    ]
+      "pdf",
+      "assim-deus-falou-aos-homens-e-apologos"
+    ],
+    "grupo": "assim-deus-falou-aos-homens-e-apologos",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "brasil-um-pais-sem-esperanca-pdf",
@@ -748,8 +932,12 @@
     "md5": "z9RjxFPGJ0SjSMwsLW8BwA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "brasil-um-pais-sem-esperanca"
+    ],
+    "grupo": "brasil-um-pais-sem-esperanca",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "certas-subtilezas-humanas-pdf",
@@ -764,12 +952,16 @@
     "md5": "gtwyGWq+P+AjlnTivBEOMQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "certas-subtilezas-humanas"
+    ],
+    "grupo": "certas-subtilezas-humanas",
+    "edicao": "PDF",
+    "preferida": false
   },
   {
     "id": "certas-subtilezas-humanas-aforismos-e-pensamentos-pdf",
-    "titulo": "Certas Subtilezas Humanas, Aforismos e Pensamentos",
+    "titulo": "Certas Subtilezas Humanas",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -780,8 +972,12 @@
     "md5": "ow7c0afh/zDoBipRfEPIBw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "certas-subtilezas-humanas"
+    ],
+    "grupo": "certas-subtilezas-humanas",
+    "edicao": "Aforismos e pensamentos",
+    "preferida": true
   },
   {
     "id": "convite-a-filosofia-e-a-historia-da-filosofia-pdf",
@@ -796,8 +992,12 @@
     "md5": "+aBh/1qb9ICdR6oxhIJNCQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "convite-a-filosofia-e-a-historia-da-filosofia"
+    ],
+    "grupo": "convite-a-filosofia-e-a-historia-da-filosofia",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "convite-a-historia-vol-1-pdf",
@@ -812,8 +1012,12 @@
     "md5": "37WDTPJEYRpXHycgi9sKKw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "convite-a-historia-vol-1"
+    ],
+    "grupo": "convite-a-historia-vol-1",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "convite-a-historia-vol-2-pdf",
@@ -828,12 +1032,16 @@
     "md5": "7o90FBRKG/hiExOMvVpkCg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "convite-a-historia-vol-2"
+    ],
+    "grupo": "convite-a-historia-vol-2",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "cristianismo-a-religiao-do-homem-pdf",
-    "titulo": "Cristianismo, A Religião do Homem",
+    "titulo": "Cristianismo, a Religião do Homem",
     "formato": "PDF",
     "categoria": "teologia-religiao",
     "tomo_enciclopedia": null,
@@ -844,12 +1052,16 @@
     "md5": "vfHExEb6L1et8cTuwSFj6w==",
     "tags": [
       "teologia-religiao",
-      "pdf"
-    ]
+      "pdf",
+      "cristianismo-a-religiao-do-homem"
+    ],
+    "grupo": "cristianismo-a-religiao-do-homem",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "curso-de-oratoria-e-retorica-pdf-3",
-    "titulo": "Curso De Oratória E Retórica",
+    "titulo": "Curso de Oratória e Retórica",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": null,
@@ -860,8 +1072,12 @@
     "md5": "JE63MBLxf97Wjueai+tuKg==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-oratoria-e-retorica"
+    ],
+    "grupo": "curso-de-oratoria-e-retorica",
+    "edicao": "PDF (outra cópia)",
+    "preferida": false
   },
   {
     "id": "curso-de-integracao-pessoal-pdf",
@@ -876,8 +1092,12 @@
     "md5": "Juea9apVTLFuLnRdikjSNA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-integracao-pessoal"
+    ],
+    "grupo": "curso-de-integracao-pessoal",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "curso-de-integracao-social-pdf",
@@ -892,8 +1112,12 @@
     "md5": "OXg331dlsJWnx9Dukcw06g==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-integracao-social"
+    ],
+    "grupo": "curso-de-integracao-social",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "curso-de-oratoria-e-retorica-pdf",
@@ -908,12 +1132,16 @@
     "md5": "nmNYmaqfgcBqGtXKGIY52w==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-oratoria-e-retorica"
+    ],
+    "grupo": "curso-de-oratoria-e-retorica",
+    "edicao": "PDF",
+    "preferida": false
   },
   {
     "id": "curso-de-oratoria-e-retorica-9-ed-pdf",
-    "titulo": "Curso de Oratória e Retórica, 9 ed.",
+    "titulo": "Curso de Oratória e Retórica",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": null,
@@ -924,12 +1152,16 @@
     "md5": "GjBoxGJkzpbM9JlUFfZDNA==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-oratoria-e-retorica"
+    ],
+    "grupo": "curso-de-oratoria-e-retorica",
+    "edicao": "9ª edição",
+    "preferida": true
   },
   {
     "id": "curso-de-oratoria-e-retorica-pdf-2",
-    "titulo": "Curso de oratória e retórica",
+    "titulo": "Curso de Oratória e Retórica",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": null,
@@ -940,14 +1172,18 @@
     "md5": "nmNYmaqfgcBqGtXKGIY52w==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-oratoria-e-retorica"
+    ],
+    "grupo": "curso-de-oratoria-e-retorica",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "das-categorias-pdf",
-    "titulo": "Das Categorias",
+    "titulo": "Das Categorias, de Aristóteles",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/58. [MFS] Das Categorias.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/58.%20%5BMFS%5D%20Das%20Categorias.pdf",
@@ -955,9 +1191,13 @@
     "tamanho_formatado": "1.5 MB",
     "md5": "fkETy0aVERgwOAASAfG0Qg==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "traducoes-comentadas",
+      "pdf",
+      "das-categorias-de-aristoteles"
+    ],
+    "grupo": "das-categorias-de-aristoteles",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "das-categorias-de-aristoteles-pdf",
@@ -972,8 +1212,12 @@
     "md5": "nBfypf3J94XeVfSMRPPdlQ==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "das-categorias-de-aristoteles"
+    ],
+    "grupo": "das-categorias-de-aristoteles",
+    "edicao": "PDF",
+    "preferida": false
   },
   {
     "id": "dialetica-concreta-pdf",
@@ -988,12 +1232,16 @@
     "md5": "0trmJ6a1pdinJM9X+Ip7ig==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "dialetica-concreta"
+    ],
+    "grupo": "dialetica-concreta",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "enciclopedia-1-pdf",
-    "titulo": "Enciclopédia (1)",
+    "titulo": "Enciclopédia, volume 1",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1004,8 +1252,12 @@
     "md5": "6lrkwIeQZWTMtQXDir0uKw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "enciclopedia-volume-1"
+    ],
+    "grupo": "enciclopedia-volume-1",
+    "edicao": "Fragmento digital",
+    "preferida": true
   },
   {
     "id": "erros-na-filosofia-da-natureza-pdf",
@@ -1020,12 +1272,16 @@
     "md5": "Wibd9aw7WRzb/6IE3u6GXg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "erros-na-filosofia-da-natureza"
+    ],
+    "grupo": "erros-na-filosofia-da-natureza",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "erros-na-filosofia-da-natureza-pdf-2",
-    "titulo": "Erros na filosofia da natureza",
+    "titulo": "Erros na Filosofia da Natureza",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1036,12 +1292,16 @@
     "md5": "hefNQh+/HiwyofzH9FzkhA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "erros-na-filosofia-da-natureza"
+    ],
+    "grupo": "erros-na-filosofia-da-natureza",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "filosofia-e-historia-da-cultura-1-livro-completo-pdf",
-    "titulo": "Filosofia E História Da Cultura 1º Livro Completo",
+    "titulo": "Filosofia e História da Cultura, vol. I",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1052,12 +1312,16 @@
     "md5": "SzeC8tBYDCbT3b9h2BfBHA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-i"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-i",
+    "edicao": "Livro completo",
+    "preferida": false
   },
   {
     "id": "filosofia-e-historia-da-cultura-2-livro-completo-pdf",
-    "titulo": "Filosofia E História Da Cultura 2º Livro Completo",
+    "titulo": "Filosofia e História da Cultura, vol. II",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1068,12 +1332,16 @@
     "md5": "CORi0eiiCRojiy6AvFc2mQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-ii"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-ii",
+    "edicao": "Livro completo",
+    "preferida": false
   },
   {
     "id": "filosofia-e-historia-da-cultura-3-livro-completo-pdf",
-    "titulo": "Filosofia E História Da Cultura 3º Livro Completo",
+    "titulo": "Filosofia e História da Cultura, vol. III",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1084,12 +1352,16 @@
     "md5": "Tv6JNhwxB/dPLUj106uaxg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-iii"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-iii",
+    "edicao": "Livro completo",
+    "preferida": false
   },
   {
     "id": "filosofia-e-historia-da-cultura-vol-i-pdf",
-    "titulo": "Filosofia e História da Cultura Vol I",
+    "titulo": "Filosofia e História da Cultura, vol. I",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1100,12 +1372,16 @@
     "md5": "Ki2gHajkGcdhIq6ekkdvUw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-i"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-i",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofia-e-historia-da-cultura-vol-ii-pdf",
-    "titulo": "Filosofia e História da Cultura Vol II",
+    "titulo": "Filosofia e História da Cultura, vol. II",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1116,12 +1392,16 @@
     "md5": "gr8247ygLSjUaDwPJpKRJQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-ii"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-ii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofia-e-historia-da-cultura-vol-iii-pdf",
-    "titulo": "Filosofia e História da Cultura Vol III",
+    "titulo": "Filosofia e História da Cultura, vol. III",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1132,15 +1412,19 @@
     "md5": "CJNQhUNXG1qas2pO2r0sNg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-iii"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-iii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofia-e-cosmovisa-o-pdf",
-    "titulo": "Filosofia e cosmovisão",
+    "titulo": "Filosofia e Cosmovisão",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
-    "tomo_enciclopedia": null,
+    "tomo_enciclopedia": 1,
     "caminho_arquivo": "Textos/MFS-Filosofia e cosmovisão.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/MFS-Filosofia%20e%20cosmovisa%CC%83o.pdf",
     "tamanho_bytes": 6162809,
@@ -1148,12 +1432,16 @@
     "md5": "DX+Kz634OXfLQ1a/Sv3lTQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-cosmovisao"
+    ],
+    "grupo": "filosofia-e-cosmovisao",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "filosofia-e-histo-ria-da-cultura-vol-i-pdf",
-    "titulo": "Filosofia e história da cultura (vol. I)",
+    "titulo": "Filosofia e História da Cultura, vol. I",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1164,8 +1452,12 @@
     "md5": "+OoY4ZNGnjxncV8mD5XsQw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-i"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-i",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "filosofias-da-afirmacao-e-da-negacao-pdf",
@@ -1180,12 +1472,16 @@
     "md5": "IJ1iWjRG0RtYTsXbIyjl3g==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofias-da-afirmacao-e-da-negacao"
+    ],
+    "grupo": "filosofias-da-afirmacao-e-da-negacao",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofias-da-afirmac-a-o-e-da-negac-a-o-pdf",
-    "titulo": "Filosofias da afirmação e da negação",
+    "titulo": "Filosofias da Afirmação e da Negação",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1196,8 +1492,12 @@
     "md5": "VwwBf8Ijfj0vq+pKU623QA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofias-da-afirmacao-e-da-negacao"
+    ],
+    "grupo": "filosofias-da-afirmacao-e-da-negacao",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "grandezas-e-miserias-da-logistica-pdf",
@@ -1212,14 +1512,18 @@
     "md5": "hdsRoZ5gt5kvTH8dRI3k4g==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "grandezas-e-miserias-da-logistica"
+    ],
+    "grupo": "grandezas-e-miserias-da-logistica",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "invasao-vertical-dos-barbaros-pdf-2",
-    "titulo": "Invasao Vertical dos Barbaros",
+    "titulo": "Invasão Vertical dos Bárbaros",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "cultura-sociedade",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/Invasao Vertical dos Barbaros.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/Invasao%20Vertical%20dos%20Barbaros.pdf",
@@ -1227,9 +1531,13 @@
     "tamanho_formatado": "949 KB",
     "md5": "8kjTJZZAjPIeBVn0hTVdzA==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "cultura-sociedade",
+      "pdf",
+      "invasao-vertical-dos-barbaros"
+    ],
+    "grupo": "invasao-vertical-dos-barbaros",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "invasao-vertical-dos-barbaros-pdf",
@@ -1244,14 +1552,18 @@
     "md5": "yb53BcDMJeTtkOsGhqeggg==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "invasao-vertical-dos-barbaros"
+    ],
+    "grupo": "invasao-vertical-dos-barbaros",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "isagoge-de-porfirio-pdf",
-    "titulo": "Isagóge de Porfirio",
+    "titulo": "Isagoge, de Porfírio",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/19. [MFS] Isagóge de Porfirio.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/19.%20%5BMFS%5D%20Isag%C3%B3ge%20de%20Porfirio.pdf",
@@ -1259,13 +1571,17 @@
     "tamanho_formatado": "1.5 MB",
     "md5": "JSVyVJMA9sTjIKQzvfE5kw==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "traducoes-comentadas",
+      "pdf",
+      "isagoge-de-porfirio"
+    ],
+    "grupo": "isagoge-de-porfirio",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "livro-sobre-deus-doc",
-    "titulo": "Livro sobre DEUS",
+    "titulo": "Livro sobre Deus",
     "formato": "DOC",
     "categoria": "teologia-religiao",
     "tomo_enciclopedia": null,
@@ -1276,15 +1592,19 @@
     "md5": "qHb55t5E1YTLJjs8icQbEQ==",
     "tags": [
       "teologia-religiao",
-      "doc"
-    ]
+      "doc",
+      "livro-sobre-deus"
+    ],
+    "grupo": "livro-sobre-deus",
+    "edicao": "DOC",
+    "preferida": true
   },
   {
     "id": "logica-e-dialetica-pdf",
-    "titulo": "Logica e Dialetica",
+    "titulo": "Lógica e Dialética",
     "formato": "PDF",
     "categoria": "logica-dialetica",
-    "tomo_enciclopedia": null,
+    "tomo_enciclopedia": 2,
     "caminho_arquivo": "Textos/04. [MFS] Logica e Dialetica.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/04.%20%5BMFS%5D%20Logica%20e%20Dialetica.pdf",
     "tamanho_bytes": 8592257,
@@ -1292,15 +1612,19 @@
     "md5": "7mIAz0ZpcACxzDoIVm0Ujw==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "PDF",
+    "preferida": false
   },
   {
     "id": "logica-e-dialetica-pdf-2",
-    "titulo": "Logica e Dialetica",
+    "titulo": "Lógica e Dialética",
     "formato": "PDF",
     "categoria": "logica-dialetica",
-    "tomo_enciclopedia": null,
+    "tomo_enciclopedia": 2,
     "caminho_arquivo": "Textos/24. [MFS] Logica e Dialetica.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/24.%20%5BMFS%5D%20Logica%20e%20Dialetica.pdf",
     "tamanho_bytes": 8592257,
@@ -1308,15 +1632,19 @@
     "md5": "7mIAz0ZpcACxzDoIVm0Ujw==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "logica-e-dialetica-mario-ferreira-dos-santos-epub",
-    "titulo": "Logica e Dialetica Mario Ferreira dos Santos",
+    "titulo": "Lógica e Dialética",
     "formato": "EPUB",
     "categoria": "logica-dialetica",
-    "tomo_enciclopedia": null,
+    "tomo_enciclopedia": 2,
     "caminho_arquivo": "Textos/Logica e Dialetica - Mario Ferreira dos Santos.epub",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/Logica%20e%20Dialetica%20-%20Mario%20Ferreira%20dos%20Santos.epub",
     "tamanho_bytes": 263752,
@@ -1324,15 +1652,19 @@
     "md5": "IKIggj7uTAZx9doFfoG4Zg==",
     "tags": [
       "logica-dialetica",
-      "epub"
-    ]
+      "epub",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "EPUB",
+    "preferida": false
   },
   {
     "id": "logica-e-dialetica-mario-ferreira-dos-santos-mobi",
-    "titulo": "Logica e Dialetica Mario Ferreira dos Santos",
+    "titulo": "Lógica e Dialética",
     "formato": "MOBI",
     "categoria": "logica-dialetica",
-    "tomo_enciclopedia": null,
+    "tomo_enciclopedia": 2,
     "caminho_arquivo": "Textos/Logica e Dialetica - Mario Ferreira dos Santos.mobi",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/Logica%20e%20Dialetica%20-%20Mario%20Ferreira%20dos%20Santos.mobi",
     "tamanho_bytes": 818306,
@@ -1340,15 +1672,19 @@
     "md5": "1gCzpS/X3sujS+R4QktuPg==",
     "tags": [
       "logica-dialetica",
-      "mobi"
-    ]
+      "mobi",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "MOBI",
+    "preferida": false
   },
   {
     "id": "logica-dialetica-e-decadialetica-pdf",
-    "titulo": "Logica, Dialetica e Decadialetica",
+    "titulo": "Lógica e Dialética",
     "formato": "PDF",
     "categoria": "logica-dialetica",
-    "tomo_enciclopedia": null,
+    "tomo_enciclopedia": 2,
     "caminho_arquivo": "Textos/26. [MFS] Logica, Dialetica e Decadialetica.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/26.%20%5BMFS%5D%20Logica%2C%20Dialetica%20e%20Decadialetica.pdf",
     "tamanho_bytes": 8592257,
@@ -1356,12 +1692,16 @@
     "md5": "7mIAz0ZpcACxzDoIVm0Ujw==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "logica-e-dialetica"
+    ],
+    "grupo": "logica-e-dialetica",
+    "edicao": "Lógica, Dialética e Decadialética",
+    "preferida": false
   },
   {
     "id": "mfs-demonstracao-do-principio-de-odt",
-    "titulo": "MFS demonstração do principio de",
+    "titulo": "Demonstração do princípio",
     "formato": "ODT",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1372,14 +1712,18 @@
     "md5": "IWEdj26vUmInJvdecIXm5Q==",
     "tags": [
       "ensaios-gerais",
-      "odt"
-    ]
+      "odt",
+      "demonstracao-do-principio"
+    ],
+    "grupo": "demonstracao-do-principio",
+    "edicao": "ODT, título incompleto no arquivo",
+    "preferida": true
   },
   {
     "id": "ma-todos-la-gicos-e-diala-cticos-iii-pdf",
-    "titulo": "MÃ©todos LÃ³gicos e DialÃ©cticos III",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. III",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/mario ferreira dos santos - MÃ©todos LÃ³gicos e DialÃ©cticos III.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/mario%20ferreira%20dos%20santos%20-%20M%C3%83%C2%A9todos%20L%C3%83%C2%B3gicos%20e%20Dial%C3%83%C2%A9cticos%20III.pdf",
@@ -1387,13 +1731,17 @@
     "tamanho_formatado": "8.5 MB",
     "md5": "E9XjAbwnWFA8KqWPf5jEQw==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "logica-dialetica",
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-iii"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-iii",
+    "edicao": "Dialécticos III",
+    "preferida": false
   },
   {
     "id": "metodos-logicos-e-dialecticos-i-pdf",
-    "titulo": "Métodos Lógicos e Dialécticos I",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. I",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1404,12 +1752,16 @@
     "md5": "jubqPrYdOORxh0gGQ8+zVA==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-i"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-i",
+    "edicao": "Dialécticos I",
+    "preferida": false
   },
   {
     "id": "metodos-logicos-e-dialecticos-ii-pdf",
-    "titulo": "Métodos Lógicos e Dialécticos II",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. II",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1420,12 +1772,16 @@
     "md5": "DlFaUTdAxbyAitcnVIYKZg==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-ii"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-ii",
+    "edicao": "Dialécticos II",
+    "preferida": false
   },
   {
     "id": "metodos-logicos-e-dialeticos-vol-i-pdf",
-    "titulo": "Métodos Lógicos e Dialéticos Vol I",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. I",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1436,12 +1792,16 @@
     "md5": "jubqPrYdOORxh0gGQ8+zVA==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-i"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-i",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "metodos-logicos-e-dialeticos-vol-i-pdf-2",
-    "titulo": "Métodos Lógicos e Dialéticos Vol I",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. I",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1452,12 +1812,16 @@
     "md5": "jubqPrYdOORxh0gGQ8+zVA==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-i"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-i",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "metodos-logicos-e-dialeticos-vol-ii-pdf",
-    "titulo": "Métodos Lógicos e Dialéticos Vol II",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. II",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1468,12 +1832,16 @@
     "md5": "DlFaUTdAxbyAitcnVIYKZg==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-ii"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-ii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "metodos-logicos-e-dialeticos-vol-ii-pdf-2",
-    "titulo": "Métodos Lógicos e Dialéticos Vol II",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. II",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1484,12 +1852,16 @@
     "md5": "DlFaUTdAxbyAitcnVIYKZg==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-ii"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-ii",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "metodos-logicos-e-dialeticos-vol-iii-pdf",
-    "titulo": "Métodos Lógicos e Dialéticos Vol III",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. III",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1500,12 +1872,16 @@
     "md5": "E9XjAbwnWFA8KqWPf5jEQw==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-iii"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-iii",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "metodos-logicos-e-dialeticos-vol-iii-pdf-2",
-    "titulo": "Métodos Lógicos e Dialéticos Vol III",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. III",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1516,12 +1892,16 @@
     "md5": "E9XjAbwnWFA8KqWPf5jEQw==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-iii"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-iii",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "metodos-logicos-e-dialeticos-i-pdf",
-    "titulo": "Métodos lógicos e dialéticos I",
+    "titulo": "Métodos Lógicos e Dialéticos, vol. I",
     "formato": "PDF",
     "categoria": "logica-dialetica",
     "tomo_enciclopedia": null,
@@ -1532,12 +1912,16 @@
     "md5": "Qz9wWP7Kp4Ptr/A6VOf4UQ==",
     "tags": [
       "logica-dialetica",
-      "pdf"
-    ]
+      "pdf",
+      "metodos-logicos-e-dialeticos-vol-i"
+    ],
+    "grupo": "metodos-logicos-e-dialeticos-vol-i",
+    "edicao": "PDF (outra cópia)",
+    "preferida": false
   },
   {
     "id": "noologia-pdf",
-    "titulo": "Noologia",
+    "titulo": "Noologia Geral",
     "formato": "PDF",
     "categoria": "teoria-mente",
     "tomo_enciclopedia": null,
@@ -1548,8 +1932,12 @@
     "md5": "HugtOs/kXq4x1J0r9XxOIw==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "noologia-geral"
+    ],
+    "grupo": "noologia-geral",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "noologia-geral-pdf",
@@ -1564,12 +1952,16 @@
     "md5": "rZhA8RZQ8oa9Aat4uRqHXg==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "noologia-geral"
+    ],
+    "grupo": "noologia-geral",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "noologia-geral-livro-completo-pdf",
-    "titulo": "Noologia Geral livro completo",
+    "titulo": "Noologia Geral",
     "formato": "PDF",
     "categoria": "teoria-mente",
     "tomo_enciclopedia": null,
@@ -1580,8 +1972,12 @@
     "md5": "HugtOs/kXq4x1J0r9XxOIw==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "noologia-geral"
+    ],
+    "grupo": "noologia-geral",
+    "edicao": "Livro completo",
+    "preferida": false
   },
   {
     "id": "o-apocalipse-de-sao-joao-pdf",
@@ -1596,8 +1992,12 @@
     "md5": "gI0csh7DY3tenKaLqLpOFA==",
     "tags": [
       "teologia-religiao",
-      "pdf"
-    ]
+      "pdf",
+      "o-apocalipse-de-sao-joao"
+    ],
+    "grupo": "o-apocalipse-de-sao-joao",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "o-homem-que-nasceu-postumo-pdf",
@@ -1612,8 +2012,12 @@
     "md5": "DoMHEOgJEKjT1wekCRZ52Q==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "o-homem-que-nasceu-postumo"
+    ],
+    "grupo": "o-homem-que-nasceu-postumo",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "o-problema-social-pdf",
@@ -1628,8 +2032,12 @@
     "md5": "ijsI1Aq2bylzsMN4TmMH8w==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "o-problema-social"
+    ],
+    "grupo": "o-problema-social",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "o-um-e-o-multiplo-em-platao-pdf",
@@ -1644,12 +2052,16 @@
     "md5": "e+wbUE5alnwcxsrJxj2zOg==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "o-um-e-o-multiplo-em-platao"
+    ],
+    "grupo": "o-um-e-o-multiplo-em-platao",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "o-homem-que-nasceu-postumo-pdf-2",
-    "titulo": "O homem que nasceu póstumo",
+    "titulo": "O Homem que Nasceu Póstumo",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1660,12 +2072,16 @@
     "md5": "VEX6MFGrWprG8iiM3T4bLg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "o-homem-que-nasceu-postumo"
+    ],
+    "grupo": "o-homem-que-nasceu-postumo",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "origem-dos-grandes-erros-filosoficos-pdf-2",
-    "titulo": "Origem dos Grandes Erros Filosoficos",
+    "titulo": "Origem dos Grandes Erros Filosóficos",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1676,8 +2092,12 @@
     "md5": "7cpY6Jpftf0QKOwCbw6Hqg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "origem-dos-grandes-erros-filosoficos"
+    ],
+    "grupo": "origem-dos-grandes-erros-filosoficos",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "origem-dos-grandes-erros-filosoficos-pdf",
@@ -1692,12 +2112,16 @@
     "md5": "9RPjRzhD+wkxAJXvOVHHnQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "origem-dos-grandes-erros-filosoficos"
+    ],
+    "grupo": "origem-dos-grandes-erros-filosoficos",
+    "edicao": "Fragmento digital",
+    "preferida": false
   },
   {
     "id": "origem-dos-grandes-erros-filosoficos-pdf-3",
-    "titulo": "Origem dos grandes erros filosóficos",
+    "titulo": "Origem dos Grandes Erros Filosóficos",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1708,8 +2132,12 @@
     "md5": "WNcVxou7hryTisJnyRsHQA==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "origem-dos-grandes-erros-filosoficos"
+    ],
+    "grupo": "origem-dos-grandes-erros-filosoficos",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "pitagoras-e-o-tema-do-numero-pdf",
@@ -1724,8 +2152,12 @@
     "md5": "f27RzrCkQ8apwUSq/mJsbg==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "pitagoras-e-o-tema-do-numero"
+    ],
+    "grupo": "pitagoras-e-o-tema-do-numero",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "pitagoras-e-o-tema-do-numero-pdf-2",
@@ -1740,8 +2172,12 @@
     "md5": "f27RzrCkQ8apwUSq/mJsbg==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "pitagoras-e-o-tema-do-numero"
+    ],
+    "grupo": "pitagoras-e-o-tema-do-numero",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "pitagoras-e-o-tema-do-numero-pdf-3",
@@ -1756,12 +2192,16 @@
     "md5": "m/EV9xaAYmuzW12w/10nqg==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "pitagoras-e-o-tema-do-numero"
+    ],
+    "grupo": "pitagoras-e-o-tema-do-numero",
+    "edicao": "Digitalização em alta resolução",
+    "preferida": false
   },
   {
     "id": "platao-protagoras-pdf",
-    "titulo": "Platão Protágoras",
+    "titulo": "Protágoras, de Platão",
     "formato": "PDF",
     "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
@@ -1772,12 +2212,16 @@
     "md5": "7yGWGxVH/niXBCL9gpxpDQ==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "protagoras-de-platao"
+    ],
+    "grupo": "protagoras-de-platao",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "platao-protagoras-pdf-2",
-    "titulo": "Platão Protágoras",
+    "titulo": "Protágoras, de Platão",
     "formato": "PDF",
     "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
@@ -1788,12 +2232,16 @@
     "md5": "7yGWGxVH/niXBCL9gpxpDQ==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "protagoras-de-platao"
+    ],
+    "grupo": "protagoras-de-platao",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "porfirio-isagoge-pdf",
-    "titulo": "Porfírio Isagoge",
+    "titulo": "Isagoge, de Porfírio",
     "formato": "PDF",
     "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
@@ -1804,12 +2252,16 @@
     "md5": "AzvEnxfmJ4YTpCplye8b2A==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "isagoge-de-porfirio"
+    ],
+    "grupo": "isagoge-de-porfirio",
+    "edicao": "PDF",
+    "preferida": false
   },
   {
     "id": "porfirio-isagoge-traducao-notas-e-comentarios-de-mario-ferreira-dos-santos-edicao-contra-os-academicos-pdf",
-    "titulo": "Porfírio Isagoge Tradução Notas e Comentários de Mário Ferreira dos Santos Edição Contra os Acadêmicos",
+    "titulo": "Isagoge, de Porfírio",
     "formato": "PDF",
     "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
@@ -1820,12 +2272,16 @@
     "md5": "n9ShoaGxF/JWUUsG68zHEQ==",
     "tags": [
       "traducoes-comentadas",
-      "pdf"
-    ]
+      "pdf",
+      "isagoge-de-porfirio"
+    ],
+    "grupo": "isagoge-de-porfirio",
+    "edicao": "Tradução, notas e comentários",
+    "preferida": true
   },
   {
     "id": "porfirio-isagoge-doc",
-    "titulo": "Porfírio – Isagoge",
+    "titulo": "Isagoge, de Porfírio",
     "formato": "DOC",
     "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
@@ -1836,12 +2292,16 @@
     "md5": "WcFjNawEbsY0dFdGXs9Zgg==",
     "tags": [
       "traducoes-comentadas",
-      "doc"
-    ]
+      "doc",
+      "isagoge-de-porfirio"
+    ],
+    "grupo": "isagoge-de-porfirio",
+    "edicao": "DOC",
+    "preferida": false
   },
   {
     "id": "praticas-de-oratoria-pdf",
-    "titulo": "Praticas de Oratoria",
+    "titulo": "Curso de Oratória e Retórica",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": null,
@@ -1852,14 +2312,18 @@
     "md5": "/1NoSJjm/FXB9qmgGkc4Tw==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "curso-de-oratoria-e-retorica"
+    ],
+    "grupo": "curso-de-oratoria-e-retorica",
+    "edicao": "Práticas de Oratória",
+    "preferida": false
   },
   {
     "id": "protagoras-pdf",
-    "titulo": "Protagoras",
+    "titulo": "Protágoras, de Platão",
     "formato": "PDF",
-    "categoria": "ensaios-gerais",
+    "categoria": "traducoes-comentadas",
     "tomo_enciclopedia": null,
     "caminho_arquivo": "Textos/21. [MFS] Protagoras.pdf",
     "url_download": "https://storage.googleapis.com/marioferreiradossantos/Textos/21.%20%5BMFS%5D%20Protagoras.pdf",
@@ -1867,9 +2331,13 @@
     "tamanho_formatado": "39.7 MB",
     "md5": "HLYDaHE1HqQbLi47eET9lQ==",
     "tags": [
-      "ensaios-gerais",
-      "pdf"
-    ]
+      "traducoes-comentadas",
+      "pdf",
+      "protagoras-de-platao"
+    ],
+    "grupo": "protagoras-de-platao",
+    "edicao": "Digitalização em alta resolução",
+    "preferida": false
   },
   {
     "id": "paginas-varias-pdf",
@@ -1884,8 +2352,12 @@
     "md5": "7y9PPmkVksx/+rse0XIE1Q==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "paginas-varias"
+    ],
+    "grupo": "paginas-varias",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "teoria-geral-das-tensoes-pdf",
@@ -1900,8 +2372,12 @@
     "md5": "E9wF3R1wolhI2OmoHyBq5A==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "teoria-geral-das-tensoes"
+    ],
+    "grupo": "teoria-geral-das-tensoes",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "tratado-de-simbolica-pdf",
@@ -1916,12 +2392,16 @@
     "md5": "dhMBO7F+nylLB44xRMxGZQ==",
     "tags": [
       "teoria-mente",
-      "pdf"
-    ]
+      "pdf",
+      "tratado-de-simbolica"
+    ],
+    "grupo": "tratado-de-simbolica",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "tecnica-do-discurso-moderno-livro-completo-pdf",
-    "titulo": "Técnica do Discurso Moderno livro completo",
+    "titulo": "Técnica do Discurso Moderno",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1932,12 +2412,16 @@
     "md5": "K2nGdw8vgufQZjnobJ6FBg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "tecnica-do-discurso-moderno"
+    ],
+    "grupo": "tecnica-do-discurso-moderno",
+    "edicao": "Livro completo",
+    "preferida": false
   },
   {
     "id": "tecnica-do-discurso-moderno-pdf",
-    "titulo": "Técnica do discurso moderno",
+    "titulo": "Técnica do Discurso Moderno",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -1948,8 +2432,12 @@
     "md5": "ItPT6op7ea32Muzedkawtw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "tecnica-do-discurso-moderno"
+    ],
+    "grupo": "tecnica-do-discurso-moderno",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "verdade-uma-investigacao-contra-os-academicos-pdf",
@@ -1964,8 +2452,12 @@
     "md5": "ePwdtJduSqv8lr11hTURxg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "verdade-uma-investigacao"
+    ],
+    "grupo": "verdade-uma-investigacao",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "versos-aureos-de-pitagoras-pdf",
@@ -1980,8 +2472,12 @@
     "md5": "1NEfL1I/djOd25gULL6ToA==",
     "tags": [
       "mathesis-megiste",
-      "pdf"
-    ]
+      "pdf",
+      "versos-aureos-de-pitagoras"
+    ],
+    "grupo": "versos-aureos-de-pitagoras",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "vida-nao-e-argumento-pdf",
@@ -1996,12 +2492,16 @@
     "md5": "FOVH5OfQO414rPzxguqPHw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "vida-nao-e-argumento"
+    ],
+    "grupo": "vida-nao-e-argumento",
+    "edicao": "PDF",
+    "preferida": true
   },
   {
     "id": "filosofia-e-hista-ria-da-cultura-01-pdf",
-    "titulo": "filosofia e histÃ³ria da cultura 01",
+    "titulo": "Filosofia e História da Cultura, vol. I",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -2012,12 +2512,16 @@
     "md5": "Ki2gHajkGcdhIq6ekkdvUw==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-i"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-i",
+    "edicao": "PDF (outra cópia)",
+    "preferida": false
   },
   {
     "id": "mario-ferreira-dos-santos-docx",
-    "titulo": "mario ferreira dos santos",
+    "titulo": "Texto avulso sobre Mário Ferreira dos Santos",
     "formato": "DOCX",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -2028,12 +2532,16 @@
     "md5": "UnegpoFLVxoiL1dAIxUtGQ==",
     "tags": [
       "ensaios-gerais",
-      "docx"
-    ]
+      "docx",
+      "texto-avulso-mario-ferreira-dos-santos"
+    ],
+    "grupo": "texto-avulso-mario-ferreira-dos-santos",
+    "edicao": "DOCX",
+    "preferida": true
   },
   {
     "id": "mario-ferreira-dos-santos-filosofia-e-histria-da-cultura-02-pdf",
-    "titulo": "mario ferreira dos santos filosofia e histria da cultura 02",
+    "titulo": "Filosofia e História da Cultura, vol. II",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -2044,12 +2552,16 @@
     "md5": "gr8247ygLSjUaDwPJpKRJQ==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "filosofia-e-historia-da-cultura-vol-ii"
+    ],
+    "grupo": "filosofia-e-historia-da-cultura-vol-ii",
+    "edicao": "PDF (cópia)",
+    "preferida": false
   },
   {
     "id": "mario-ferreira-dos-santos-o-problema-social-vol-ix-pdf",
-    "titulo": "mario ferreira dos santos o problema social vol IX",
+    "titulo": "O Problema Social",
     "formato": "PDF",
     "categoria": "cultura-sociedade",
     "tomo_enciclopedia": null,
@@ -2060,12 +2572,16 @@
     "md5": "eNdpe/IAceW/OIdwrFBLfQ==",
     "tags": [
       "cultura-sociedade",
-      "pdf"
-    ]
+      "pdf",
+      "o-problema-social"
+    ],
+    "grupo": "o-problema-social",
+    "edicao": "Vol. IX",
+    "preferida": false
   },
   {
     "id": "sentido-da-filosofia-pdf",
-    "titulo": "sentido da filosofia",
+    "titulo": "Sentido da Filosofia",
     "formato": "PDF",
     "categoria": "ensaios-gerais",
     "tomo_enciclopedia": null,
@@ -2076,12 +2592,16 @@
     "md5": "Kr1WmcOuwKxUy8yXuVdeDg==",
     "tags": [
       "ensaios-gerais",
-      "pdf"
-    ]
+      "pdf",
+      "sentido-da-filosofia"
+    ],
+    "grupo": "sentido-da-filosofia",
+    "edicao": "Fragmento digital",
+    "preferida": true
   },
   {
     "id": "valores-filosofia-pdf",
-    "titulo": "valores filosofia",
+    "titulo": "Valores",
     "formato": "PDF",
     "categoria": "filosofia-concreta",
     "tomo_enciclopedia": null,
@@ -2092,7 +2612,11 @@
     "md5": "84QUaEN8zWreWlk4i+HHGA==",
     "tags": [
       "filosofia-concreta",
-      "pdf"
-    ]
+      "pdf",
+      "valores-filosofia"
+    ],
+    "grupo": "valores-filosofia",
+    "edicao": "Fragmento digital",
+    "preferida": true
   }
 ]

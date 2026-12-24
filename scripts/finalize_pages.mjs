@@ -6,6 +6,7 @@
  * 3. Preserva o stylesheet do Google Fonts (removido pela purga de <link rel="stylesheet"> do nuxt-lite).
  * 4. Decodifica entidades HTML (&amp;, &rarr;, &larr;, &nbsp;) em nós de texto de `_payload.json`
  *    para que `document.createTextNode` do runtime SPA exiba o texto exato.
+ * 5. Copia a página `/404/` gerada para `404.html`, que o GitHub Pages serve em endereços inexistentes.
  */
 
 import fs from 'node:fs';
@@ -92,6 +93,40 @@ for (const file of payloadFiles) {
     payload.meta.description = decodeHtmlEntities(payload.meta.description);
   }
   fs.writeFileSync(file, JSON.stringify(payload), 'utf-8');
+}
+
+const notFoundPath = path.join(distDir, '404.html');
+const generatedNotFound = path.join(distDir, '404', 'index.html');
+if (fs.existsSync(generatedNotFound)) {
+  const generatedHtml = fs.readFileSync(generatedNotFound, 'utf-8');
+  if (generatedHtml.includes('Página não encontrada')) {
+    fs.writeFileSync(notFoundPath, generatedHtml, 'utf-8');
+  }
+}
+
+const notFoundHtml = fs.existsSync(notFoundPath) ? fs.readFileSync(notFoundPath, 'utf-8') : '';
+if (!notFoundHtml.includes('Página não encontrada') || !notFoundHtml.includes('data-nl-critical')) {
+  const fallback = `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página não encontrada | Acervo Mário Ferreira dos Santos</title>
+  <style>
+    body { font-family: Georgia, serif; margin: 2rem auto; max-width: 40rem; padding: 0 1rem; line-height: 1.5; color: #1c1915; background: #f7f3ea; }
+    a { color: #6b4f1d; }
+  </style>
+</head>
+<body>
+  <main id="mainContent">
+    <h1>Página não encontrada</h1>
+    <p>O endereço pode ter mudado ou o arquivo não faz parte deste acervo.</p>
+    <p><a href="${baseURL}">Página inicial</a> · <a href="${baseURL}busca/">Busca</a> · <a href="${baseURL}biblioteca/">Biblioteca</a> · <a href="${baseURL}fonoteca/">Fonoteca</a></p>
+  </main>
+</body>
+</html>
+`;
+  fs.writeFileSync(notFoundPath, fallback, 'utf-8');
 }
 
 process.stdout.write(

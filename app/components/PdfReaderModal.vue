@@ -74,7 +74,17 @@
           <div class="spinner" aria-hidden="true" />
           <span>Carregando documento PDF...</span>
         </div>
-        <iframe id="pdfModalFrame" class="modal-frame" title="Visualizador de PDF" />
+        <iframe id="pdfModalFrame" class="modal-frame" title="Visualizador de PDF" tabindex="0" />
+        <button
+          id="btnModalExitFullscreen"
+          type="button"
+          class="btn-exit-fullscreen"
+          hidden
+          aria-label="Sair da tela cheia"
+          title="Sair da tela cheia (Esc)"
+        >
+          Sair da tela cheia
+        </button>
       </div>
     </div>
   </dialog>

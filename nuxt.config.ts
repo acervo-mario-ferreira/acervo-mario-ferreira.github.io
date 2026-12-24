@@ -13,6 +13,13 @@ export default defineNuxtConfig({
 
   ssr: true,
 
+  // Vue 3.5 ainda trata <search> como componente; sem isto o SSR descarta o campo.
+  vue: {
+    compilerOptions: {
+      isCustomElement: (tag) => tag === 'search',
+    },
+  },
+
   devtools: {
     enabled: false,
   },
@@ -98,6 +105,9 @@ export default defineNuxtConfig({
         '/guia-estudos/',
         '/cronologia/',
         '/mario-ferreira-dos-santos-e-o-nosso-futuro/',
+        '/busca/',
+        '/404/',
+        '/404.html',
       ],
     },
   },
@@ -129,6 +139,9 @@ export default defineNuxtConfig({
       'chip-count',
       'empty-state',
       'btn-reset-filters',
+      'search-hit',
+      'book-editions',
+      'btn-header-search',
       'page-enter-active',
       'page-leave-active',
       'page-enter-from',

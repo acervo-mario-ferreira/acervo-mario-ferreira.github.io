@@ -45,6 +45,10 @@ def test_obras_catalog_structure() -> None:
         assert o["url_download"].startswith("https://")
         assert isinstance(o["tamanho_bytes"], int)
         assert o["tamanho_bytes"] > 0
+        assert o["grupo"]
+        assert o["edicao"]
+        assert isinstance(o["preferida"], bool)
+        assert "Ã" not in o["titulo"]
 
 
 def test_audios_catalog_structure() -> None:
@@ -62,6 +66,8 @@ def test_audios_catalog_structure() -> None:
         assert a["url_stream"].startswith("https://")
         assert isinstance(a["tamanho_bytes"], int)
         assert a["tamanho_bytes"] > 0
+        assert isinstance(a["duracao_segundos"], int)
+        assert a["duracao_segundos"] > 0
 
 
 def test_artigos_and_jornais_structure() -> None:
@@ -72,6 +78,7 @@ def test_artigos_and_jornais_structure() -> None:
         assert art["autor"]
         assert art["instituicao"]
         assert art["resumo"]
+        assert art["link"]
 
     jornais = load("jornais.json")
     assert len(jornais) >= 3
@@ -79,6 +86,8 @@ def test_artigos_and_jornais_structure() -> None:
         assert j["titulo"]
         assert j["periodico"]
         assert j["descricao"]
+        assert j["link"]
+        assert j["link_rotulo"]
 
 
 def test_guia_estudos_structure() -> None:
@@ -89,3 +98,5 @@ def test_guia_estudos_structure() -> None:
         assert nivel["titulo"]
         assert len(nivel["obras_recomendadas"]) > 0
         assert len(nivel["audios_recomendados"]) > 0
+        for obra in nivel["obras_recomendadas"]:
+            assert obra["obra_id"]

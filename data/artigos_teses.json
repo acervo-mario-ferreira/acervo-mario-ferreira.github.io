@@ -1,51 +1,51 @@
 [
   {
-    "id": "tese-vargas-pucsp-2015",
+    "id": "artigo-vargas-nures-2007",
     "titulo": "Contribuições filosóficas de Mário Ferreira dos Santos à metodologia da pesquisa sobre religião",
     "autor": "Carlos Eduardo de Carvalho Vargas",
-    "ano": 2015,
+    "ano": 2007,
     "tipo": "Artigo em Periódico Científico",
-    "instituicao": "Pontifícia Universidade Católica de São Paulo (PUC-SP)",
-    "publicacao": "Revista NURES (Núcleo de Estudos de Religião e Sociedade), n. 30",
+    "instituicao": "Faculdades Integradas Santa Cruz, Curitiba",
+    "publicacao": "Revista NURES (Núcleo de Estudos de Religião e Sociedade), n. 5",
     "resumo": "Examina as bases epistemológicas da Filosofia Concreta, da Mathesis Megiste e da noção de tímese parabólica formulada por Mário Ferreira dos Santos, demonstrando sua aplicabilidade ao estudo rigoroso do fenômeno religioso sem reducionismos sociologizantes.",
     "palavras_chave": ["Filosofia Concreta", "Mathesis Megiste", "Religião", "Tímese Parabólica", "Epistemologia"],
-    "link": "https://revistas.pucsp.br/index.php/nures/article/view/24911"
+    "link": "https://revistas.pucsp.br/index.php/nures/article/view/7204"
   },
   {
-    "id": "dissertacao-basso-mackenzie-2021",
+    "id": "dissertacao-basso-mackenzie-2026",
     "titulo": "O pensamento educacional de Mário Ferreira dos Santos: filosofia concreta e formação integral do ser",
     "autor": "Daniel Alessandro Alves Basso",
-    "ano": 2021,
+    "ano": 2026,
     "tipo": "Dissertação de Mestrado",
     "instituicao": "Universidade Presbiteriana Mackenzie",
     "publicacao": "Programa de Pós-Graduação em Educação, Arte e História da Cultura",
     "resumo": "Investiga a proposta pedagógica implícita e explícita na vasta obra de Mário Ferreira dos Santos. Analisa a crítica do filósofo à massificação educacional moderna e sua defesa do autodidatismo e da formação integral do ser humano sob a ótica da Filosofia Concreta.",
     "palavras_chave": ["Educação", "Filosofia Concreta", "Autodidatismo", "Formação Integral", "Pedagogia"],
-    "link": "https://dspace.mackenzie.br/handle/10899/29676"
+    "link": "https://dspace.mackenzie.br/items/9710ccc4-f784-436f-a4ef-27d3a0b23371"
   },
   {
-    "id": "dissertacao-matese-ufpb-2018",
+    "id": "dissertacao-moura-ufpb-2016",
     "titulo": "A via simbólica na fundamentação da matese de Mário Ferreira dos Santos",
-    "autor": "Marcus Vinicius Ramos",
-    "ano": 2018,
+    "autor": "Roger Moura dos Santos",
+    "ano": 2016,
     "tipo": "Dissertação de Mestrado",
     "instituicao": "Universidade Federal da Paraíba (UFPB)",
     "publicacao": "Programa de Pós-Graduação em Filosofia",
     "resumo": "Analisa o Tratado de Simbólica e a fundamentação da Mathesis Megiste na tradição platônico-pitagórica, examinando a passagem da dialética dos conceitos para a contemplação das estruturas numéricas e arquetípicas da realidade.",
     "palavras_chave": ["Mathesis Megiste", "Simbólica", "Pitagorismo", "Metafísica", "Platonismo"],
-    "link": "https://repositorio.ufpb.br"
+    "link": "https://repositorio.ufpb.br/jspui/handle/tede/9570"
   },
   {
-    "id": "dissertacao-dialetica-ufsc-2014",
+    "id": "dissertacao-pacheco-ufsc-2019",
     "titulo": "A dialéctica-ontológica de Mário Ferreira dos Santos",
-    "autor": "Rodrigo de Jesus Santos",
-    "ano": 2014,
+    "autor": "Elvis Amsterdã do Nascimento Pachêco",
+    "ano": 2019,
     "tipo": "Dissertação de Mestrado",
     "instituicao": "Universidade Federal de Santa Catarina (UFSC)",
     "publicacao": "Departamento de Filosofia",
-    "resumo": "Investigação sistemática do método decadentílico e pentadialético exposto em Métodos Lógicos e Dialéticos e Filosofia Concreta, examinando como Mário articula a intuição intelectual com a demonstração geométrica apodítica.",
+    "resumo": "Investigação sistemática do método decadialético e pentadialético exposto em Métodos Lógicos e Dialéticos e Filosofia Concreta, examinando como Mário articula a intuição intelectual com a demonstração geométrica apodítica.",
     "palavras_chave": ["Decadialética", "Ontologia", "Filosofia Positiva", "Lógica", "Dialética Concreta"],
-    "link": "https://repositorio.ufsc.br"
+    "link": "https://repositorio.ufsc.br/handle/123456789/214983"
   },
   {
     "id": "ensaio-olavo-dicta-2009",

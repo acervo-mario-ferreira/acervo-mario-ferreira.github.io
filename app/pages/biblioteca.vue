@@ -22,7 +22,7 @@ const INITIAL_VISIBLE = 24;
         </nav>
         <h1 class="page-title">Obras Escritas &amp; Textos Digitalizados</h1>
         <p class="page-subtitle">
-          {{ CATALOG_COUNTS.books }} obras catalogadas, com edições e formatos reunidos em cada ficha.
+          {{ CATALOG_COUNTS.books }} obras catalogadas.
           Há {{ CATALOG_COUNTS.arquivos }} arquivos digitalizados no acervo.
         </p>
       </div>

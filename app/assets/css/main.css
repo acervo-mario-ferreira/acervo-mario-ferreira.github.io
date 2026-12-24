@@ -1181,43 +1181,6 @@ button, input, select {
   flex: 1;
 }
 
-.book-editions {
-  margin-top: 0.85rem;
-  border-top: 1px solid var(--border-light);
-  padding-top: 0.7rem;
-}
-
-.book-editions summary {
-  cursor: pointer;
-  font-weight: 600;
-  color: var(--accent-gold);
-  min-height: 44px;
-  display: flex;
-  align-items: center;
-}
-
-.book-editions ul {
-  list-style: none;
-  margin: 0.55rem 0 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
-.book-editions li {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.45rem;
-  color: var(--text-secondary);
-}
-
-.book-edition-actions {
-  display: inline-flex;
-  gap: 0.35rem;
-}
-
 .search-results {
   display: flex;
   flex-direction: column;
@@ -1987,17 +1950,18 @@ button, input, select {
   line-height: 1.65;
 }
 
-/* Modal Leitor de PDF Nativo (<dialog>) */
+/* Leitor de PDF em tela cheia (<dialog>) */
 .pdf-dialog {
   border: none;
   padding: 0;
   background: transparent;
-  width: min(1140px, calc(100vw - 2rem));
-  height: 88dvh;
+  width: 100%;
+  height: 100dvh;
   max-width: none;
   max-height: none;
-  margin: auto;
-  overflow: visible;
+  margin: 0;
+  inset: 0;
+  overflow: hidden;
 }
 
 .pdf-dialog:modal {
@@ -2011,13 +1975,8 @@ button, input, select {
   overscroll-behavior: contain;
 }
 
-html:has(.pdf-dialog.fullscreen-active) {
-  overflow: hidden;
-  scrollbar-gutter: auto;
-}
-
 .pdf-dialog.fullscreen-active {
-  width: 100vw;
+  width: 100%;
   height: 100dvh;
   max-width: none;
   max-height: none;
@@ -2027,13 +1986,13 @@ html:has(.pdf-dialog.fullscreen-active) {
 
 .modal-window {
   background: var(--bg-card);
-  border: 1px solid var(--border-medium);
-  border-radius: var(--radius-lg);
+  border: none;
+  border-radius: 0;
   width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
-  box-shadow: var(--shadow-lg);
+  box-shadow: none;
   overflow: hidden;
 }
 
@@ -2042,13 +2001,16 @@ html:has(.pdf-dialog.fullscreen-active) {
   border: none;
 }
 
-.pdf-dialog.fullscreen-active .modal-header,
-.pdf-dialog.fullscreen-active .modal-mobile-hint {
+.pdf-dialog.fullscreen-active .modal-header {
   display: none;
 }
 
 .pdf-dialog.fullscreen-active .modal-body,
-.pdf-dialog.fullscreen-active .modal-frame {
+.pdf-dialog.fullscreen-active .modal-frame-stage {
+  height: 100%;
+}
+
+.pdf-dialog.fullscreen-active .modal-frame-stage:not(.pdf-rotate-90):not(.pdf-rotate-270) .modal-frame {
   height: 100%;
 }
 
@@ -2060,13 +2022,13 @@ body:has(.pdf-dialog.fullscreen-active) .top-header {
 }
 
 .modal-header {
-  padding: 0.75rem 1.2rem;
+  padding: 0.55rem 0.9rem;
   border-bottom: 1px solid var(--border-light);
   display: flex;
   align-items: center;
   justify-content: space-between;
   background: var(--bg-secondary);
-  gap: 0.85rem;
+  gap: 0.75rem;
 }
 
 .modal-title-wrapper {
@@ -2099,29 +2061,19 @@ body:has(.pdf-dialog.fullscreen-active) .top-header {
   flex-shrink: 0;
 }
 
-.modal-mobile-hint {
-  display: none;
-  padding: 0.5rem 1rem;
-  font-size: 0.82rem;
-  background: var(--accent-gold-light);
-  color: var(--text-primary);
-  border-bottom: 1px solid var(--border-light);
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-}
-
-.modal-mobile-hint-actions {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-}
-
 .modal-body {
   position: relative;
   flex: 1;
   min-height: 0;
+  overflow: hidden;
+  background: #1a1e24;
+}
+
+.modal-frame-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
   background: #1a1e24;
 }
 
@@ -2158,14 +2110,67 @@ body:has(.pdf-dialog.fullscreen-active) .top-header {
   border: none;
   display: block;
   background: #1a1e24;
+  translate: 0;
+  rotate: 0deg;
+  scale: 1;
 }
 
-.btn-exit-fullscreen {
+.modal-frame-stage.pdf-rotate-90 .modal-frame,
+.modal-frame-stage.pdf-rotate-270 .modal-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100cqh;
+  height: 100cqw;
+  translate: -50% -50%;
+}
+
+.modal-frame-stage.pdf-rotate-90 .modal-frame {
+  rotate: 90deg;
+}
+
+.modal-frame-stage.pdf-rotate-180 .modal-frame {
+  rotate: 180deg;
+}
+
+.modal-frame-stage.pdf-rotate-270 .modal-frame {
+  rotate: 270deg;
+}
+
+.modal-frame[hidden],
+.modal-fallback[hidden],
+.modal-frame-stage[hidden] {
+  display: none;
+}
+
+.modal-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  color: #f0ece4;
+  background: #1a1e24;
+}
+
+.modal-fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.btn-exit-fullscreen,
+.btn-rotate-fullscreen {
   position: absolute;
   top: 0.75rem;
-  right: 0.75rem;
   z-index: 4;
   min-height: 44px;
+  min-width: 44px;
   padding: 0.45rem 0.85rem;
   border: 1px solid rgba(228, 221, 207, 0.45);
   border-radius: var(--radius-sm);
@@ -2176,11 +2181,21 @@ body:has(.pdf-dialog.fullscreen-active) .top-header {
   cursor: pointer;
 }
 
-.btn-exit-fullscreen[hidden] {
+.btn-exit-fullscreen {
+  right: 0.75rem;
+}
+
+.btn-rotate-fullscreen {
+  left: 0.75rem;
+}
+
+.btn-exit-fullscreen[hidden],
+.btn-rotate-fullscreen[hidden] {
   display: none;
 }
 
-.btn-exit-fullscreen:focus-visible {
+.btn-exit-fullscreen:focus-visible,
+.btn-rotate-fullscreen:focus-visible {
   outline: 2px solid #deb057;
   outline-offset: 2px;
 }
@@ -2511,9 +2526,6 @@ body.has-mini-player .btn-back-to-top {
     gap: 1.75rem;
   }
 
-  .modal-mobile-hint {
-    display: flex;
-  }
 }
 
 @media (max-width: 600px) {
@@ -2573,20 +2585,15 @@ body.has-mini-player .btn-back-to-top {
     gap: 0.45rem;
   }
 
-  .pdf-dialog {
-    width: 100vw;
-    height: 100dvh;
-  }
-
   .modal-window {
     border-radius: 0;
     border: none;
   }
 
   .modal-header {
-    padding: 0.65rem 0.85rem;
-    flex-wrap: wrap;
-    gap: 0.5rem;
+    padding: 0.45rem 0.7rem;
+    flex-wrap: nowrap;
+    gap: 0.45rem;
   }
 
   .modal-title {
@@ -2594,8 +2601,14 @@ body.has-mini-player .btn-back-to-top {
   }
 
   .modal-actions {
-    width: 100%;
+    width: auto;
     justify-content: flex-end;
+    gap: 0.3rem;
+  }
+
+  .modal-actions .btn-sm {
+    padding-inline: 0.55rem;
+    min-width: 44px;
   }
 
   .modal-actions .btn-text-hide-sm {

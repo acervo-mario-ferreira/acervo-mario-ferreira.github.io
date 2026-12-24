@@ -29,7 +29,6 @@ const badgeLabel = computed(() =>
     : categoryLabel.value
 );
 const formats = computed(() => [...new Set(editions.value.map((item) => item.formato.toLowerCase()))].join(','));
-const otherEditions = computed(() => editions.value.filter((item) => item.id !== downloadTarget.value.id));
 
 const searchBlob = computed(() =>
   normalizeText(
@@ -69,10 +68,6 @@ const searchBlob = computed(() =>
         <span>{{ downloadTarget.tamanho_formatado }}</span>
         <span aria-hidden="true">/</span>
         <span>{{ categoryLabel }}</span>
-        <template v-if="editions.length > 1">
-          <span aria-hidden="true">/</span>
-          <span>{{ editions.length }} edições</span>
-        </template>
       </p>
     </div>
 
@@ -114,35 +109,5 @@ const searchBlob = computed(() =>
         </a>
       </template>
     </div>
-
-    <details v-if="otherEditions.length > 0" class="book-editions">
-      <summary>Outras edições e formatos</summary>
-      <ul>
-        <li v-for="edicao in otherEditions" :key="edicao.id">
-          <span>{{ edicao.edicao }} · {{ edicao.formato }} · {{ edicao.tamanho_formatado }}</span>
-          <span class="book-edition-actions">
-            <button
-              v-if="edicao.formato === 'PDF'"
-              type="button"
-              class="btn btn-outline btn-sm"
-              :data-open-pdf-url="edicao.url_download"
-              :data-open-pdf-title="`${obra.titulo} (${edicao.edicao})`"
-              :data-open-pdf-size="edicao.tamanho_bytes"
-            >
-              Ler
-            </button>
-            <a
-              class="btn btn-outline btn-sm"
-              :href="edicao.url_download"
-              download
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Baixar
-            </a>
-          </span>
-        </li>
-      </ul>
-    </details>
   </article>
 </template>

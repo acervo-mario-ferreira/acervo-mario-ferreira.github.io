@@ -1,7 +1,7 @@
 /**
- * Controlador global do leitor de PDF nativo (<dialog id="pdfModal">).
- * Seleciona automaticamente o Google Docs Viewer em dispositivos móveis ou navegadores
- * sem visualizador nativo inline (`navigator.pdfViewerEnabled === false`), com alternância manual.
+ * Leitor de PDF em tela cheia.
+ * Usa o visualizador nativo do navegador, sem miniaturas nem a barra com o caminho do arquivo.
+ * O Google Docs Viewer saiu: no celular ele reduzia a página a um bloco ilegível.
  */
 
 const ICON_ENTER_FS =
@@ -9,28 +9,37 @@ const ICON_ENTER_FS =
 const ICON_EXIT_FS =
   '<path d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"/>';
 
-const GOOGLE_VIEWER_MAX_BYTES = 25 * 1024 * 1024;
-
-type ViewerMode = 'native' | 'google';
-
-export function buildPdfViewerUrl(rawUrl: string, mode: ViewerMode): string {
-  if (mode === 'google') {
-    return `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(rawUrl)}`;
-  }
-  return `${rawUrl}#view=FitH`;
+export function buildPdfViewerUrl(rawUrl: string): string {
+  const base = rawUrl.split('#')[0] ?? rawUrl;
+  return `${base}#toolbar=0&navpanes=0&scrollbar=1&view=FitH`;
 }
+
+export function canEmbedPdf(): boolean {
+  const enabled = (navigator as Navigator & { pdfViewerEnabled?: boolean }).pdfViewerEnabled;
+  if (typeof enabled === 'boolean') return enabled;
+  return !/iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+}
+
+export function nextPdfRotation(current: number): number {
+  return (current + 90) % 360;
+}
+
+const ROTATION_CLASSES = ['pdf-rotate-90', 'pdf-rotate-180', 'pdf-rotate-270'] as const;
 
 export class PdfReaderController {
   private readonly dialog: HTMLDialogElement | null;
   private readonly modalWindow: HTMLElement | null;
   private readonly frame: HTMLIFrameElement | null;
+  private readonly stage: HTMLElement | null;
   private readonly loadingEl: HTMLElement | null;
+  private readonly fallbackEl: HTMLElement | null;
   private readonly titleEl: HTMLElement | null;
-  private readonly hintTextEl: HTMLElement | null;
   private readonly downloadLink: HTMLAnchorElement | null;
   private readonly openTabLink: HTMLAnchorElement | null;
-  private readonly switchViewerBtn: HTMLElement | null;
-  private readonly switchViewerText: HTMLElement | null;
+  private readonly fallbackOpenLink: HTMLAnchorElement | null;
+  private readonly fallbackDownloadLink: HTMLAnchorElement | null;
+  private readonly btnRotate: HTMLElement | null;
+  private readonly btnRotateFullscreen: HTMLElement | null;
   private readonly btnFullscreen: HTMLElement | null;
   private readonly iconFullscreen: HTMLElement | null;
   private readonly textFullscreen: HTMLElement | null;
@@ -40,20 +49,22 @@ export class PdfReaderController {
   private isFullscreen = false;
   private loadingTimer: number | null = null;
   private currentUrl = '';
-  private currentSizeBytes = 0;
-  private viewerMode: ViewerMode = 'native';
+  private rotation = 0;
 
   constructor() {
     this.dialog = document.getElementById('pdfModal') as HTMLDialogElement | null;
     this.modalWindow = document.getElementById('pdfModalWindow');
     this.frame = document.getElementById('pdfModalFrame') as HTMLIFrameElement | null;
+    this.stage = document.getElementById('pdfModalStage');
     this.loadingEl = document.getElementById('pdfModalLoading');
+    this.fallbackEl = document.getElementById('pdfModalFallback');
     this.titleEl = document.getElementById('pdfModalTitle');
-    this.hintTextEl = document.getElementById('pdfModalHintText');
     this.downloadLink = document.getElementById('pdfModalDownload') as HTMLAnchorElement | null;
     this.openTabLink = document.getElementById('btnModalOpenTab') as HTMLAnchorElement | null;
-    this.switchViewerBtn = document.getElementById('btnModalSwitchViewer');
-    this.switchViewerText = document.getElementById('textSwitchViewer');
+    this.fallbackOpenLink = document.getElementById('pdfModalFallbackOpen') as HTMLAnchorElement | null;
+    this.fallbackDownloadLink = document.getElementById('pdfModalFallbackDownload') as HTMLAnchorElement | null;
+    this.btnRotate = document.getElementById('btnModalRotate');
+    this.btnRotateFullscreen = document.getElementById('btnModalRotateFullscreen');
     this.btnFullscreen = document.getElementById('btnModalFullscreen');
     this.iconFullscreen = document.getElementById('iconFullscreen');
     this.textFullscreen = document.getElementById('textFullscreen');
@@ -63,106 +74,114 @@ export class PdfReaderController {
     this.bindEvents();
   }
 
-  private detectPreferredMode(sizeBytes: number): ViewerMode {
-    const coarsePointer = window.matchMedia?.('(pointer: coarse)').matches ?? false;
-    const isMobileUa = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
-    const nativeSupported =
-      'pdfViewerEnabled' in navigator ? Boolean(navigator.pdfViewerEnabled) : !isMobileUa;
-
-    // Em celulares ou sem suporte nativo a PDF embutido, usa Google Docs Viewer (exceto PDFs > 25MB)
-    if (!nativeSupported || coarsePointer || isMobileUa) {
-      return sizeBytes > GOOGLE_VIEWER_MAX_BYTES ? 'native' : 'google';
-    }
-    return 'native';
-  }
-
-  public open(url: string, title: string, sizeBytes = 0): void {
+  public open(url: string, title: string): void {
     if (!this.dialog || !this.frame) return;
 
     this.currentUrl = url;
-    this.currentSizeBytes = sizeBytes;
-    this.viewerMode = this.detectPreferredMode(sizeBytes);
-
     if (this.titleEl) this.titleEl.textContent = title;
     if (this.downloadLink) this.downloadLink.href = url;
     if (this.openTabLink) this.openTabLink.href = url;
+    if (this.fallbackOpenLink) this.fallbackOpenLink.href = url;
+    if (this.fallbackDownloadLink) this.fallbackDownloadLink.href = url;
+    if (this.frame) this.frame.title = title;
 
-    this.loadCurrentMode();
+    this.resetRotation();
+    this.loadDocument();
 
     if (!this.dialog.open) {
       this.dialog.showModal();
     }
   }
 
-  private loadCurrentMode(): void {
+  private loadDocument(): void {
     if (!this.frame || !this.currentUrl) return;
 
-    if (this.loadingEl) {
-      this.loadingEl.hidden = false;
-      this.loadingEl.classList.remove('is-hidden');
+    const embed = canEmbedPdf();
+    this.setHidden(this.fallbackEl, embed);
+    this.setHidden(this.frame, !embed);
+    this.setHidden(this.stage, !embed);
+    this.setRotateControlsVisible(embed);
+
+    if (!embed) {
+      this.hideLoading();
+      this.frame.src = 'about:blank';
+      return;
     }
 
-    if (this.loadingTimer !== null) {
-      window.clearTimeout(this.loadingTimer);
-    }
-    this.loadingTimer = window.setTimeout(() => {
-      if (this.loadingEl) {
-        this.loadingEl.hidden = true;
-        this.loadingEl.classList.add('is-hidden');
-      }
-    }, 4000);
-
-    if (this.switchViewerText) {
-      this.switchViewerText.textContent =
-        this.viewerMode === 'google' ? 'Leitor Nativo' : 'Leitor Alternativo';
-    }
-
-    if (this.hintTextEl) {
-      if (this.currentSizeBytes > GOOGLE_VIEWER_MAX_BYTES) {
-        this.hintTextEl.textContent = 'Arquivo >25 MB: use Nova Aba ou Baixar se necessário.';
-      } else if (this.viewerMode === 'google') {
-        this.hintTextEl.textContent = 'Modo compatível (mobile)';
-      } else {
-        this.hintTextEl.textContent = 'Modo nativo do navegador';
-      }
-    }
-
-    this.frame.src = buildPdfViewerUrl(this.currentUrl, this.viewerMode);
+    this.showLoading();
+    if (this.loadingTimer !== null) window.clearTimeout(this.loadingTimer);
+    this.loadingTimer = window.setTimeout(() => this.hideLoading(), 12000);
+    this.frame.src = buildPdfViewerUrl(this.currentUrl);
   }
 
-  private switchViewerMode(): void {
-    if (!this.currentUrl) return;
-    this.viewerMode = this.viewerMode === 'google' ? 'native' : 'google';
-    this.loadCurrentMode();
+  private setHidden(el: HTMLElement | null, hidden: boolean): void {
+    if (!el) return;
+    el.hidden = hidden;
+    el.classList.toggle('is-hidden', hidden);
+  }
+
+  private showLoading(): void {
+    this.setHidden(this.loadingEl, false);
+  }
+
+  private hideLoading(): void {
+    if (this.loadingTimer !== null) {
+      window.clearTimeout(this.loadingTimer);
+      this.loadingTimer = null;
+    }
+    this.setHidden(this.loadingEl, true);
+  }
+
+  private setRotateControlsVisible(visible: boolean): void {
+    this.setHidden(this.btnRotate, !visible);
+    this.setHidden(this.btnRotateFullscreen, !visible || !this.isFullscreen);
+  }
+
+  private resetRotation(): void {
+    this.rotation = 0;
+    this.applyRotation();
+  }
+
+  private rotatePage(): void {
+    this.rotation = nextPdfRotation(this.rotation);
+    this.applyRotation();
+  }
+
+  private applyRotation(): void {
+    if (!this.stage) return;
+    this.stage.classList.remove(...ROTATION_CLASSES);
+    if (this.rotation !== 0) {
+      this.stage.classList.add(`pdf-rotate-${this.rotation}`);
+    }
+    const label =
+      this.rotation === 0
+        ? 'Girar a página 90 graus'
+        : `Girar a página 90 graus. Orientação atual: ${this.rotation} graus`;
+    this.btnRotate?.setAttribute('aria-label', label);
+    this.btnRotateFullscreen?.setAttribute('aria-label', label);
   }
 
   public close(): void {
     if (!this.dialog) return;
-    if (this.isFullscreen) {
-      this.exitFullscreen();
-    }
-    if (this.dialog.open) {
-      this.dialog.close();
-    }
+    if (this.isFullscreen) this.exitFullscreen();
+    if (this.dialog.open) this.dialog.close();
   }
 
   private toggleFullscreen(): void {
-    if (this.isFullscreen) {
-      this.exitFullscreen();
-    } else {
-      this.enterFullscreen();
-    }
+    if (this.isFullscreen) this.exitFullscreen();
+    else this.enterFullscreen();
   }
 
   private enterFullscreen(): void {
     this.isFullscreen = true;
     this.dialog?.classList.add('fullscreen-active');
     this.modalWindow?.requestFullscreen?.().catch(() => {
-      // Fallback CSS ativo
+      // O CSS de tela cheia continua valendo se o navegador recusar.
     });
-    if (this.textFullscreen) this.textFullscreen.textContent = 'Restaurar';
+    if (this.textFullscreen) this.textFullscreen.textContent = 'Mostrar barra';
     if (this.iconFullscreen) this.iconFullscreen.innerHTML = ICON_EXIT_FS;
-    if (this.btnExitFullscreen) this.btnExitFullscreen.hidden = false;
+    this.setHidden(this.btnExitFullscreen, false);
+    this.setRotateControlsVisible(canEmbedPdf());
     this.btnExitFullscreen?.focus();
   }
 
@@ -172,9 +191,10 @@ export class PdfReaderController {
     if (document.fullscreenElement) {
       document.exitFullscreen?.().catch(() => {});
     }
-    if (this.textFullscreen) this.textFullscreen.textContent = 'Tela Cheia';
+    if (this.textFullscreen) this.textFullscreen.textContent = 'Só o PDF';
     if (this.iconFullscreen) this.iconFullscreen.innerHTML = ICON_ENTER_FS;
-    if (this.btnExitFullscreen) this.btnExitFullscreen.hidden = true;
+    this.setHidden(this.btnExitFullscreen, true);
+    this.setRotateControlsVisible(canEmbedPdf());
     this.btnFullscreen?.focus();
   }
 
@@ -187,24 +207,20 @@ export class PdfReaderController {
       if (!trigger) return;
       const url = trigger.dataset.openPdfUrl;
       const title = trigger.dataset.openPdfTitle || 'Leitura de Obra';
-      const sizeBytes = Number(trigger.dataset.openPdfSize || 0);
       if (url) {
         event.preventDefault();
-        this.open(url, title, Number.isFinite(sizeBytes) ? sizeBytes : 0);
+        this.open(url, title);
       }
     });
 
     this.btnClose?.addEventListener('click', () => this.close());
+    this.btnRotate?.addEventListener('click', () => this.rotatePage());
+    this.btnRotateFullscreen?.addEventListener('click', () => this.rotatePage());
     this.btnFullscreen?.addEventListener('click', () => this.toggleFullscreen());
     this.btnExitFullscreen?.addEventListener('click', () => this.exitFullscreen());
-    this.switchViewerBtn?.addEventListener('click', () => this.switchViewerMode());
 
     this.frame?.addEventListener('load', () => {
-      if (this.loadingTimer !== null) window.clearTimeout(this.loadingTimer);
-      if (this.loadingEl) {
-        this.loadingEl.hidden = true;
-        this.loadingEl.classList.add('is-hidden');
-      }
+      if (this.frame?.src && this.frame.src !== 'about:blank') this.hideLoading();
     });
 
     this.dialog.addEventListener('cancel', (event) => {
@@ -214,7 +230,8 @@ export class PdfReaderController {
     });
 
     this.dialog.addEventListener('close', () => {
-      if (this.loadingTimer !== null) window.clearTimeout(this.loadingTimer);
+      this.hideLoading();
+      this.resetRotation();
       if (this.isFullscreen) this.exitFullscreen();
       if (this.frame) this.frame.src = 'about:blank';
     });
@@ -255,6 +272,10 @@ export class PdfReaderController {
         if (event.key === 'f' || event.key === 'F') {
           event.preventDefault();
           this.toggleFullscreen();
+        }
+        if (event.key === 'r' || event.key === 'R') {
+          event.preventDefault();
+          this.rotatePage();
         }
         if (event.key === 'Escape' && this.isFullscreen) {
           event.preventDefault();
